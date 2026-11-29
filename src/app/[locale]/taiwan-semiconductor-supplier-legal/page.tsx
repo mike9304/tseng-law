@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { withSeoPageCopy } from '@/lib/seo-page-copy';
 import IntentLandingPage from '@/components/IntentLandingPage';
 import { getIntentPage } from '@/data/intent-pages';
 import { normalizeSiteLocale, siteLocales, type SiteLocale } from '@/lib/locales';
@@ -6,7 +7,7 @@ import { buildSeoMetadata } from '@/lib/seo';
 
 const slug = 'taiwan-semiconductor-supplier-legal' as const;
 
-export async function generateMetadata(props: { params: Promise<{ locale: SiteLocale }> }): Promise<Metadata> {
+async function buildPageMetadata(props: { params: Promise<{ locale: SiteLocale }> }): Promise<Metadata> {
   const params = await props.params;
   const locale = normalizeSiteLocale(params.locale);
   const page = getIntentPage(locale, slug);
@@ -31,4 +32,9 @@ export default async function TaiwanSemiconductorSupplierLegalPage(props: { para
   const locale = normalizeSiteLocale(params.locale);
 
   return <IntentLandingPage locale={locale} slug={slug} />;
+}
+
+export async function generateMetadata(props: Parameters<typeof buildPageMetadata>[0]): Promise<Metadata> {
+  const { locale } = await props.params;
+  return withSeoPageCopy(await buildPageMetadata(props), `/${locale}/taiwan-semiconductor-supplier-legal`);
 }

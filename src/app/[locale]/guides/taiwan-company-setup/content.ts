@@ -159,7 +159,8 @@ export const guideContent: Record<SiteLocale, GuideContent> = {
       { form: '미처분이익잉여금세', values: ['5%', '없음', '해당 없음'] },
       { form: '합자(타인 지분 참여)', values: ['가능', '불가 (한국 모기업 100%)', '불가'] },
       { form: '대만 상장', values: ['가능 (주식회사)', '불가', '불가'] },
-      { form: 'R&D 세액공제', values: ['최대 30%', '없음', '없음'] },
+      // 산업혁신조례(產業創新條例) 제10조: 공제율은 15% 또는 10%이고, 30%는 그해 납부할 영리사업소득세액 대비 공제 한도다.
+      { form: 'R&D 세액공제', values: ['지출액의 15% 이내를 그해에, 또는 10% 이내를 그해부터 3년간 공제. 각 연도 영리사업소득세 납부세액의 30% 한도', '없음', '없음'] },
     ],
     costHeading: '비용·기간 요약',
     costIntro:
@@ -295,7 +296,7 @@ export const guideContent: Record<SiteLocale, GuideContent> = {
       { form: '未分配盈餘稅', values: ['5%', '無', '不適用'] },
       { form: '合資（其他股東參與投資）', values: ['可以', '不可（外國總公司100%持有）', '不可'] },
       { form: '在台上市', values: ['可以（股份有限公司）', '不可', '不可'] },
-      { form: '研發投資抵減', values: ['最高30%', '無', '無'] },
+      { form: '研發投資抵減', values: ['支出金額15%限度內抵減當年度，或10%限度內自當年度起三年內抵減；各年度以應納營利事業所得稅額30%為限', '無', '無'] },
     ],
     costHeading: '資本額、稅率與時程摘要',
     costIntro:
@@ -414,7 +415,7 @@ export const guideContent: Record<SiteLocale, GuideContent> = {
       { form: 'Undistributed-earnings tax', values: ['5%', 'None', 'N/A'] },
       { form: 'Joint venture (others as shareholders)', values: ['Allowed', 'Not allowed (a branch has no shareholders)', 'Not allowed'] },
       { form: 'Listing in Taiwan', values: ['Allowed (company limited by shares)', 'Not allowed', 'Not allowed'] },
-      { form: 'R&D tax credit', values: ['Up to 30%', 'None', 'None'] },
+      { form: 'R&D tax credit', values: ['Up to 15% of spending in the year it is incurred, or up to 10% over three years counting that year; capped each year at 30% of the profit-seeking enterprise income tax payable', 'None', 'None'] },
     ],
     costHeading: 'Figures already published in our columns',
     costIntro:
@@ -591,7 +592,7 @@ export const guideContent: Record<SiteLocale, GuideContent> = {
       { form: '未処分利益留保金税', values: ['5%', 'なし', '該当なし'] },
       { form: '合弁（第三者の持分参加）', values: ['可能', '不可（支店に株主はいない）', '不可'] },
       { form: '台湾での上場', values: ['可能（株式会社）', '不可', '不可'] },
-      { form: 'R&D税額控除', values: ['最大30%', 'なし', 'なし'] },
+      { form: 'R&D税額控除', values: ['支出額の15%以内を当年度に、または10%以内を当年度から3年間で控除。各年度の営利事業所得税額の30%が上限', 'なし', 'なし'] },
     ],
     costHeading: '費用・期間まとめ',
     costIntro:

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { withSeoPageCopy } from '@/lib/seo-page-copy';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound, permanentRedirect } from 'next/navigation';
@@ -132,7 +133,7 @@ export async function generateStaticParams() {
   ];
 }
 
-export async function generateMetadata(
+async function buildPageMetadata(
   props: {
     params: Promise<{ locale: SiteLocale; slug: string }>;
   }
@@ -438,4 +439,9 @@ export default async function LawyerProfilePage(
   return locale === 'en'
     ? <EnPageShell page="lawyer-profile"><div className={enStyles.profile}>{content}</div></EnPageShell>
     : content;
+}
+
+export async function generateMetadata(props: Parameters<typeof buildPageMetadata>[0]): Promise<Metadata> {
+  const { locale, slug } = await props.params;
+  return withSeoPageCopy(await buildPageMetadata(props), `/${locale}/lawyers/${slug}`);
 }

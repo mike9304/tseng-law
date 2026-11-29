@@ -7,6 +7,7 @@ import HomeAttorneySplit from '@/components/HomeAttorneySplit';
 import InsightsArchiveSection from '@/components/InsightsArchiveSection';
 import { attorneyProfiles } from '@/data/attorney-profiles';
 import { teamContent } from '@/data/team-members';
+import { siteLandingLink } from '@/lib/column-guide-links';
 import {
   buildArticleJsonLd,
   buildCollectionPageJsonLd,
@@ -172,15 +173,11 @@ describe('Japanese column locale integrity', () => {
       'utf8',
     );
 
-    const expectedJapaneseGuides = [
-      "locale === 'ja' ? '台湾会社設立'",
-      "locale === 'ja' ? '台湾訴訟'",
-      "locale === 'ja' ? '台湾弁護士'",
-    ];
-
-    for (const guide of expectedJapaneseGuides) {
-      expect(detailSource).toContain(guide);
-    }
+    // The labels and routes live in one helper shared by the column and issue pages.
+    expect(siteLandingLink('ja', 'company')).toEqual({ href: '/ja/taiwan-company-setup-lawyer', label: '台湾会社設立' });
+    expect(siteLandingLink('ja', 'litigation')).toEqual({ href: '/ja/taiwan-litigation-lawyer', label: '台湾訴訟' });
+    expect(siteLandingLink('ja', 'lawyer')).toEqual({ href: '/ja/taiwan-lawyer', label: '台湾弁護士' });
+    expect(detailSource).toContain("siteLandingLink(locale, 'litigation')");
     expect(detailSource).not.toContain("href: '/ja/services#investment'");
   });
 

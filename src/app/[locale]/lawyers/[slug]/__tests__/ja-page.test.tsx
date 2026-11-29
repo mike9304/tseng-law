@@ -1,5 +1,6 @@
 import { renderToStaticMarkup } from 'react-dom/server';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { resolveSeoPageText } from '@/lib/seo-page-copy';
 
 import { attorneyProfiles } from '@/data/attorney-profiles';
 import { DEFAULT_BUILDER_SITE_ID } from '@/lib/builder/constants';
@@ -79,15 +80,17 @@ describe('Japanese lawyer-profile integration', () => {
       params: Promise.resolve({ locale: 'ja', slug: 'wei-tseng' }),
     });
 
-    expect(metadata.title).toBe(profile.title);
-    expect(metadata.description).toBe(profile.description);
+    const expected = resolveSeoPageText('/ja/lawyers/wei-tseng', profile);
+
+    expect(metadata.title).toEqual(expected.title);
+    expect(metadata.description).toBe(expected.description);
     expect(metadata.alternates?.canonical).toBe(
       `${SITE_URL}/ja/lawyers/wei-tseng`,
     );
     expect(metadata.other?.['content-language']).toBe('ja');
     expect(metadata.openGraph).toMatchObject({
-      title: profile.title,
-      description: profile.description,
+      title: expected.socialTitle,
+      description: expected.description,
       url: `${SITE_URL}/ja/lawyers/wei-tseng`,
       locale: 'ja_JP',
     });

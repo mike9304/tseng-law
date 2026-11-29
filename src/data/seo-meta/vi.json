@@ -1,0 +1,701 @@
+{
+  "/vi/about": {
+    "description": "Hovering International Law Firm thành lập năm 2016 tại Đài Loan, tư vấn doanh nghiệp và giải quyết tranh chấp. Xem cơ cấu, cách làm việc và đội ngũ.",
+    "title": "Giới thiệu văn phòng luật sư tại Đài Loan | Hovering Law"
+  },
+  "/vi/columns": {
+    "title": "Bài viết về pháp luật Đài Loan theo chủ đề | Hovering Law"
+  },
+  "/vi/columns/baby-taiwan-nationality-birth-registration": {
+    "description": "Sinh ở Đài Loan không tự động cho con quốc tịch Đài Loan: quốc tịch, khai sinh và hộ tịch phải xét riêng, theo quốc tịch cha mẹ và quan hệ cha mẹ–con.",
+    "title": "Con của cha mẹ Việt–Đài: quốc tịch, khai sinh và hộ tịch"
+  },
+  "/vi/columns/issues": {
+    "description": "Tin tức Đài Loan và Việt Nam đặt ra vấn đề pháp lý về hình sự, lao động, thuế, cư trú, gia đình và thừa kế. Nội dung mỗi bài phản ánh thời điểm đăng.",
+    "title": "Pháp luật qua tin tức Đài Loan và Việt Nam | Hovering Law"
+  },
+  "/vi/columns/issues/avc-vietnam-expansion-meeting-planning": {
+    "description": "AVC trình bày với Bắc Ninh kế hoạch đầu tư thêm khoảng 500 triệu USD năm 2027. Bài báo không nhắc cấp mới hay điều chỉnh giấy chứng nhận đăng ký đầu tư.",
+    "title": "AVC bàn với Bắc Ninh về kế hoạch đầu tư thêm vào Việt Nam"
+  },
+  "/vi/columns/issues/bi-truy-na-khi-qua-han-cu-tru-dai-loan": {
+    "description": "Quá hạn cư trú không tự kết thúc vụ án; với vụ án đã vào thủ tục tư pháp, Sở Di dân phải báo cơ quan tư pháp mười ngày trước khi cưỡng chế trục xuất.",
+    "title": "Quá hạn cư trú, bị truy nã ở Đài Loan: về nước ngay được?"
+  },
+  "/vi/columns/issues/caregiver-transfer-consent": {
+    "description": "Khi chuyển chủ giữa thời hạn giấy phép, sự đồng ý phải đi cùng căn cứ chuyển đổi, điều kiện của chủ mới và các mốc thông báo, xin phép. Chữ ký chưa đủ.",
+    "title": "Khán hộ công Việt chuyển chủ ở Đài Loan: ai phải đồng ý?"
+  },
+  "/vi/columns/issues/choi-hui-o-dai-loan-luat-hop-hoi-khi-be-hui": {
+    "description": "Bộ luật Dân sự Đài Loan có chín điều về hụi. Bể hụi là chuyện dân sự, nhưng chủ hụi mạo danh hụi viên để hốt hụi có thể bị truy cứu về tội lừa đảo.",
+    "title": "Chơi hụi (合會) ở Đài Loan: Bộ luật Dân sự, bể hụi và lừa đảo"
+  },
+  "/vi/columns/issues/chuyen-tien-ngam-quan-viet-dai-nam-ban-an": {
+    "description": "Tòa sơ thẩm Đài Nam xét xử chủ quán và một nhân viên về tội kinh doanh chuyển tiền trái phép. Lao động nước ngoài có thể gửi tiền qua kênh được cấp phép.",
+    "title": "Chuyển tiền ngầm ở Đài Nam và kênh chuyển tiền nhỏ hợp pháp"
+  },
+  "/vi/columns/issues/decree-283-work-permit-fines-inside-vietnam": {
+    "description": "Người nước ngoài dùng giấy phép lao động đã hết hạn để làm việc tại Việt Nam bị phạt từ 15 đến 25 triệu đồng và có thể bị trục xuất theo Nghị định 283.",
+    "title": "Nghị định 283 xử phạt vi phạm giấy phép lao động thế nào?"
+  },
+  "/vi/columns/issues/family-office-outside-kaohsiung-vietnamese": {
+    "description": "Khi tư vấn gia sản, ngân hàng phải được khách hàng đồng ý trước bằng văn bản mới được chia sẻ thông tin của khách hàng với đơn vị hợp tác cung cấp dịch vụ.",
+    "title": "Hợp đồng tư vấn gia sản với ngân hàng Đài Loan cần ghi gì?"
+  },
+  "/vi/columns/issues/giam-tru-thue-viet-nam-luong-dai-loan": {
+    "description": "Từ 1/1/2026, mức giảm trừ gia cảnh cho người nộp thuế ở Việt Nam là 15,5 triệu đồng/tháng. Lương từ công việc tại Đài Loan vẫn là thu nhập có nguồn tại đó.",
+    "title": "Giảm trừ 15,5 triệu đồng và thuế lương làm việc tại Đài Loan"
+  },
+  "/vi/columns/issues/hanh-khach-xe-may-lai-xe-dung-ma-tuy": {
+    "description": "Người từ 18 tuổi ngồi cùng xe với tài xế dùng ma túy có thể bị phạt 6.000–15.000 Đài tệ. Luật có ngoại lệ và hành khách có thể bác bỏ suy đoán có lỗi vô ý.",
+    "title": "Ngồi cùng xe với người lái dùng ma túy từ 31/10: ai bị phạt?"
+  },
+  "/vi/columns/issues/hop-dong-thuc-hien-giay-to-ho-chieu-viet-nam": {
+    "description": "Hồ sơ xin thuê lao động loại 1 mang hộ chiếu Việt Nam sang Đài Loan thực hiện hợp đồng quá 90 ngày phải có bản tường trình và kế hoạch thực hiện hợp đồng."
+  },
+  "/vi/columns/issues/kaohsiung-construction-accident-contractor-compensation": {
+    "description": "Bốn người tử vong tại công trường TSMC ở Cao Hùng. Trong chuỗi nhà thầu, bên nào có thể phải bồi thường và khi nào chủ công trình phải chịu trách nhiệm?"
+  },
+  "/vi/columns/issues/kl-18-extraterritorial-fraud-vietnamese": {
+    "description": "Người đã thụ án ở nước ngoài về hành vi lừa đảo tăng nặng vẫn có thể bị xét xử tại Đài Loan. Tòa có thể miễn thi hành toàn bộ hoặc một phần hình phạt.",
+    "title": "Đã bị xét xử lừa đảo ở nước ngoài, có bị xử tiếp ở Đài Loan?"
+  },
+  "/vi/columns/issues/lao-dong-nuoc-ngoai-tin-thac-co-phieu-nhan-vien": {
+    "description": "Từ 15/10/2026 nhân viên nước ngoài của công ty niêm yết được tham gia tín thác cổ phiếu nhân viên; quy tắc mới của Sở Giao dịch dự kiến từ 21/12/2026.",
+    "title": "Lao động nước ngoài và tín thác cổ phiếu nhân viên Đài Loan"
+  },
+  "/vi/columns/issues/muc-luong-huu-thap-nhat-nam-dong-bhxh-dai-loan": {
+    "description": "Dự thảo giữ mức lương hưu sàn cho một số nhóm đã tham gia BHXH trước ngày luật sửa đổi có hiệu lực và có ít nhất 20 năm đóng BHXH bắt buộc của Việt Nam.",
+    "title": "Lương hưu thấp nhất trong dự thảo và năm làm ở Đài Loan"
+  },
+  "/vi/columns/issues/nguoi-viet-co-the-cu-tru-mo-tai-khoan-chung-khoan-dai-loan": {
+    "description": "Người Việt sống ở Đài Loan có thẻ cư trú phải nhờ công ty chứng khoán đăng ký với Sở Giao dịch trước khi mở tài khoản. Thuế cổ tức tùy tình trạng cư trú.",
+    "title": "Người Việt có thẻ cư trú mở tài khoản chứng khoán ở Đài Loan"
+  },
+  "/vi/columns/issues/tai-xe-say-ruou-bo-chay-gia-dinh-nan-nhan-boi-thuong": {
+    "description": "Xe có bảo hiểm bắt buộc: công ty bảo hiểm vẫn phải chi trả cho gia đình nạn nhân dù người lái say rượu; không tìm được xe thì có Quỹ bồi thường đặc biệt."
+  },
+  "/vi/columns/issues/taiwan-2027-minimum-wage-pending-approval": {
+    "description": "Đề xuất lương tối thiểu 30.900 Đài tệ/tháng, 205 Đài tệ/giờ từ 1/1/2027. Chưa được Hành chính viện phê duyệt và Bộ Lao động công bố thì vẫn áp dụng mức cũ.",
+    "title": "Đề xuất lương tối thiểu 30.900 Đài tệ, mức cũ còn áp dụng"
+  },
+  "/vi/columns/issues/taiwan-after-hours-messages-work-time-records": {
+    "description": "Mẫu Bộ Lao động yêu cầu thỏa thuận trước cách và thời điểm liên hệ khi có việc khẩn ngoài giờ. Mẫu không phải nội quy nhà máy và không định nghĩa khẩn cấp.",
+    "title": "Đài Loan: mẫu nội quy về liên hệ khẩn cấp sau giờ làm việc"
+  },
+  "/vi/columns/issues/taiwan-broker-held-arc-phone-number-fraud-acquittal": {
+    "description": "Đứng tên thuê bao chưa đủ để chứng minh người đó cố ý giúp sức lừa đảo. Tòa sơ thẩm tuyên trắng án, còn bản tin không cho biết bản án đã có hiệu lực chưa.",
+    "title": "Khi nào chủ thuê bao bị coi là giúp sức cho hành vi lừa đảo?"
+  },
+  "/vi/columns/issues/taiwan-caregiver-health-check-transport-occupational-claim-evidence": {
+    "description": "Xe chở lao động nước ngoài gặp nạn ở Bình Đông tối 27/10. Người chỉ định chuyến đi khám, tuyến đường và chứng cứ thương tích ảnh hưởng việc xét bảo hiểm."
+  },
+  "/vi/columns/issues/taiwan-caregiver-transfer-before-criminal-conviction": {
+    "description": "Bản án có tội không phải điều kiện chung để xin chuyển chủ; Điều 59 Luật Dịch vụ việc làm cho phép chuyển chủ khi cơ quan có thẩm quyền chấp thuận."
+  },
+  "/vi/columns/issues/taiwan-coffee-festival-nutrition-label-exemption": {
+    "description": "Cà phê túi lọc chỉ chứa cà phê, không có tuyên bố về dinh dưỡng, có thể được miễn bảng dinh dưỡng. Diện miễn này không xóa các nghĩa vụ ghi nhãn còn lại.",
+    "title": "Cà phê Việt ở lễ hội Vân Lâm: khi nào miễn bảng dinh dưỡng"
+  },
+  "/vi/columns/issues/taiwan-concrete-formwork-pouring-inspection-repair": {
+    "description": "Quy định Đài Loan buộc dừng đổ bê tông khi hệ cốp pha bất thường, chỉ tiếp tục sau khi sửa xong; bản tin ngày 11 tháng 11 ghi nhận sự cố ở Đài Đông.",
+    "title": "Sự cố cốp pha ở Đài Loan: điều kiện để tiếp tục đổ bê tông"
+  },
+  "/vi/columns/issues/taiwan-construction-safety-card-training-start-date": {
+    "description": "Từ 22/10/2026, khóa huấn luyện an toàn xây dựng ở Đài Loan có thẻ điện tử. Điều 11-2 có hiệu lực từ 1/7/2027; nghĩa vụ huấn luyện hiện hành vẫn áp dụng.",
+    "title": "Thẻ an toàn điện tử công trường Đài Loan và mốc 1/7/2027"
+  },
+  "/vi/columns/issues/taiwan-dengue-student-health-investigation-school-housing": {
+    "description": "Sinh viên mắc hoặc nghi mắc sốt xuất huyết phải hợp tác với cơ quan y tế. Chỉ cơ quan có thẩm quyền mới được hạn chế việc học hay chỗ ở khi cần phòng dịch.",
+    "title": "Sinh viên mắc sốt xuất huyết ở Đài Loan: việc học và chỗ ở"
+  },
+  "/vi/columns/issues/taiwan-domestic-violence-notification-criminal-complaint": {
+    "description": "Cảnh sát hoàn tất thông báo bạo lực gia đình dù người phụ nữ không muốn yêu cầu xử lý hình sự. Khi thuộc Điều 50, thông báo không xác định ai có tội.",
+    "title": "Khi nào cảnh sát Đài Loan phải báo tin về bạo lực gia đình?"
+  },
+  "/vi/columns/issues/taiwan-dormitory-dog-meat-investigation-liability": {
+    "description": "Hồ sơ thịt chó ở ký túc xá Đài Nam đã chuyển cho công tố (CNA 13/10). Luật Đài Loan phân biệt mua, ăn với giết mổ; xét theo hành vi và lỗi từng người.",
+    "title": "Vụ thịt chó ở Đài Nam: mua, ăn và giết mổ bị xử lý thế nào?"
+  },
+  "/vi/columns/issues/taiwan-driver-claims-brake-failure-victim-claim-importer": {
+    "description": "Khi ô tô tông vào xe máy đang đỗ, chủ xe máy có thể yêu cầu tài xế bồi thường dù tài xế nói xe mất phanh. Vụ việc ở Đài Nam vẫn đang được điều tra."
+  },
+  "/vi/columns/issues/taiwan-drug-driving-penalties-oct-31-borrowed-vehicle": {
+    "description": "Xe mượn có thể bị tịch thu khi người lái dương tính với ma túy. Nếu chủ xe không bị phạt, việc tịch thu tùy vào lỗi cố ý hoặc sơ suất nghiêm trọng của họ."
+  },
+  "/vi/columns/issues/taiwan-election-dinner-vote-buying-boundary": {
+    "description": "Một người tổ chức hoạt động cho tân di dân ở Đài Đông bị điều tra vì nghi dùng bữa ăn hỗ trợ ứng viên. Chỉ có mặt tại bữa ăn chưa đủ để kết luận phạm tội."
+  },
+  "/vi/columns/issues/taiwan-election-polling-phone-switched-off-exception": {
+    "description": "Cử tri ở Đài Loan được mang điện thoại đã tắt nguồn vào điểm bỏ phiếu. Dùng thiết bị chụp hình để dò xét nội dung phiếu đã đánh dấu chịu chế tài riêng."
+  },
+  "/vi/columns/issues/taiwan-employer-childcare-measures-subsidy-not-cash-entitlement": {
+    "description": "Doanh nghiệp có từ 100 lao động phải có phòng cho con bú hoặc vắt sữa và có cơ sở hay biện pháp chăm sóc trẻ phù hợp. Nhà nước cấp hỗ trợ cho doanh nghiệp."
+  },
+  "/vi/columns/issues/taiwan-engineered-stone-dust-health-examination": {
+    "description": "Xưởng đá nhân tạo phải kiểm soát bụi tại nguồn; khẩu trang không thay thiết bị phòng ngừa, và chi phí khám sức khỏe theo Điều 20 do chủ thuê chịu.",
+    "title": "Xưởng đá nhân tạo ở Đài Loan: chống bụi và khám sức khỏe"
+  },
+  "/vi/columns/issues/taiwan-factory-safety-complaint-retaliation-proof": {
+    "description": "Khi bị cho là giảm lương để trả đũa, chủ thuê phải chứng minh việc giảm lương không liên quan đến việc khiếu nại về an toàn lao động hay hỗ trợ khiếu nại."
+  },
+  "/vi/columns/issues/taiwan-fake-binance-compensation-registration-scam": {
+    "description": "Đến 13:16 ngày 1/11/2026 (giờ Đài Bắc), Binance chưa công bố thủ tục bắt buộc đăng ký nhận bồi thường. Lời mời nộp phí để nhận lại tiền có thể là lừa đảo.",
+    "title": "Link bồi thường Binance sau vụ hack: lừa đảo, luật Đài Loan"
+  },
+  "/vi/columns/issues/taiwan-fake-women-reemployment-seminar-personal-data": {
+    "description": "Bộ Lao động phủ nhận việc giao bên ngoài tổ chức lớp hay làm hồ sơ thay trong chương trình hỗ trợ phụ nữ trở lại làm việc; cần biết ai thu dữ liệu đăng ký.",
+    "title": "Ai lấy dữ liệu qua lớp mạo danh chương trình hỗ trợ phụ nữ?"
+  },
+  "/vi/columns/issues/taiwan-false-missing-worker-report-three-workdays": {
+    "description": "Vắng mặt ba ngày làm việc liên tiếp và mất liên lạc là căn cứ thu hồi giấy phép thuê lao động tại Đài Loan. Người lao động bị báo sai có quyền khiếu nại.",
+    "title": "Bị báo mất liên lạc sai sự thật ở Đài Loan: quyền khiếu nại"
+  },
+  "/vi/columns/issues/taiwan-false-typhoon-images-disaster-rumours": {
+    "description": "Cảnh sát Đài Trung xử lý sáu người liên quan ảnh giả trong bão Champi. Luật Đài Loan xét khả năng gây hại và yếu tố cố ý; chỉ chia sẻ chưa đủ kết luận.",
+    "title": "Chia sẻ lại ảnh giả về bão Champi có thể bị xử lý không?"
+  },
+  "/vi/columns/issues/taiwan-forged-id-caregiver-job-application": {
+    "description": "Một lao động Việt Nam bị cáo buộc mua căn cước giả và bị truy tố. Luật Hộ tịch xử lý cả người sử dụng, nhưng việc mua, dùng và lỗi phải chứng minh riêng.",
+    "title": "Căn cước giả xin việc chăm sóc ở Đài Loan: ai bị xử lý?"
+  },
+  "/vi/columns/issues/taiwan-group-violence-onsite-encouragement-liability": {
+    "description": "Điều 150 và Điều 283 Bộ luật Hình sự Đài Loan xét trách nhiệm theo hành vi, hoàn cảnh và hậu quả; từ bản tin vụ Tịch Chỉ chưa thể kết luận ai phạm tội.",
+    "title": "Cổ vũ đánh nhau ở Đài Loan: không ra tay có bị truy cứu?"
+  },
+  "/vi/columns/issues/taiwan-harbor-water-work-lifejacket-safety": {
+    "description": "Khi làm việc trên mặt nước mà có nguy cơ ngã xuống nước, phải có áo phao, người theo dõi và thiết bị cứu sinh. Bản tin không nêu vì sao thuyền viên ngã."
+  },
+  "/vi/columns/issues/taiwan-labor-insurance-old-age-benefit-rumor-migrant-workers": {
+    "description": "Ảnh làm thủ tục bị diễn giải thành đã nhận một triệu Đài tệ. Trợ cấp tuổi già của bảo hiểm lao động còn tùy tuổi, thời gian tham gia và loại trợ cấp."
+  },
+  "/vi/columns/issues/taiwan-labor-insurance-organ-removal-disability-claim": {
+    "description": "Người tham gia bảo hiểm lao động bị cắt bỏ nội tạng có thể nộp hồ sơ trợ cấp suy giảm chức năng ngay sau khi ra viện nếu tổn thất đáp ứng tiêu chuẩn.",
+    "title": "Cắt bỏ nội tạng vì ung thư ở Đài Loan: trợ cấp bảo hiểm"
+  },
+  "/vi/columns/issues/taiwan-maternity-leave-14-weeks-migrant-factory-workers": {
+    "description": "Nghỉ thai sản tăng từ 8 lên 14 tuần, nhưng ngày hiệu lực chờ Hành chính viện ấn định; chủ sử dụng lao động trả lương phần tăng thêm rồi xin trợ cấp.",
+    "title": "Làm nhà máy ở Đài Loan: khi nào được nghỉ thai sản 14 tuần?"
+  },
+  "/vi/columns/issues/taiwan-micro-electric-two-wheeler-registration": {
+    "description": "Xe điện hai bánh cỡ nhỏ ở Đài Loan cần đăng ký, nhận và gắn biển số theo luật hiện hành; tem kiểm định không thay thế. Bảo hiểm là nghĩa vụ của chủ xe."
+  },
+  "/vi/columns/issues/taiwan-migrant-departure-bank-account-final-wages": {
+    "description": "Tài khoản của lao động di trú có thể bị kiểm soát khi họ rời Đài Loan sau khi kết thúc việc làm. Nhà máy vẫn phải trả lương còn nợ dù tài khoản tạm ngừng.",
+    "title": "Hết hợp đồng về Việt Nam: tài khoản Đài Loan, lương cuối kỳ"
+  },
+  "/vi/columns/issues/taiwan-migrant-health-check-deadline-worker-copy": {
+    "description": "Với lao động nhóm 2, kỳ khám sức khỏe tính theo hồ sơ tuyển dụng hoặc nhập cảnh. Lịch khám sáng thứ Bảy tại Gia Nghĩa không làm thay đổi thời hạn này.",
+    "title": "Khám thứ Bảy ở Gia Nghĩa: hạn khám sức khỏe có lùi không?"
+  },
+  "/vi/columns/issues/taiwan-migrant-side-job-work-permit-penalty-proposal": {
+    "description": "Lao động có giấy phép của một chủ mà tự nhận việc cho chủ khác khi chưa được phép có thể bị phạt 30.000–150.000 Đài tệ, thu hồi giấy phép, buộc xuất cảnh.",
+    "title": "Làm thêm cho chủ khác ở Đài Loan: giấy phép hiện có chưa đủ"
+  },
+  "/vi/columns/issues/taiwan-migrant-worker-replacement-contract-wages": {
+    "description": "Theo PTS, một lao động Indonesia được yêu cầu ký hợp đồng mới với mức lương giờ thấp hơn sau khi đến Đài Loan. Hiệu lực của hai hợp đồng cần được xem xét."
+  },
+  "/vi/columns/issues/taiwan-missing-worker-self-surrender-overstay": {
+    "description": "PTS ngày 4/9/2026 gắn việc lao động bỏ trốn ra trình diện với mức phạt mới của Việt Nam. Tự trình diện không tự động được giảm một nửa tiền phạt quá hạn."
+  },
+  "/vi/columns/issues/taiwan-national-day-work-holiday-pay": {
+    "description": "Bộ Lao động hướng dẫn lương dịp Quốc khánh: với người thuộc Luật Tiêu chuẩn lao động, số tiền tùy ngày lễ hoặc ngày nghỉ đã xếp và thỏa thuận nghỉ bù."
+  },
+  "/vi/columns/issues/taiwan-nationality-discrimination-complaint-language-deadline": {
+    "description": "Điều 62 Luật Xuất nhập cảnh và di dân cấm phân biệt đối xử vì quốc tịch đối với người cư trú tại Đài Loan. Hồ sơ tiếng Việt có thể cần bản dịch tiếng Hoa.",
+    "title": "Phân biệt vì quốc tịch ở Đài Loan: khiếu nại và thời hạn"
+  },
+  "/vi/columns/issues/taiwan-naturalized-residents-local-election-voter-eligibility": {
+    "description": "Người Việt nhập quốc tịch Đài Loan cần đủ tuổi, đủ thời gian đăng ký hộ tịch và có tên trong danh sách cử tri để bỏ phiếu; mỗi người tự bỏ phiếu."
+  },
+  "/vi/columns/issues/taiwan-new-resident-nhi-premium-subsidy": {
+    "description": "Người mới định cư đang tham gia bảo hiểm y tế có thể được hỗ trợ phần phí tự đóng nếu thuộc hộ đã được công nhận là hộ thu nhập thấp hoặc trung bình thấp."
+  },
+  "/vi/columns/issues/taiwan-online-medicine-sales-drug-licence": {
+    "description": "Theo CNA ngày 22/10, cáo trạng nêu việc rao bán thuốc kê đơn cho lao động nước ngoài qua TikTok. Luật Đài Loan không cho phép bán thuốc kê đơn qua mạng."
+  },
+  "/vi/columns/issues/taiwan-outdoor-worker-heat-protection": {
+    "description": "Luật hiện hành đã đặt nghĩa vụ về nước uống, nơi nghỉ và tổ chức công việc lên người sử dụng lao động. Quyền tự dừng việc cần có nguy hiểm tức thời.",
+    "title": "Nắng nóng ở công trường Đài Loan: nơi nghỉ, quyền dừng việc"
+  },
+  "/vi/columns/issues/taiwan-overseas-technical-worker-english-test-recognition": {
+    "description": "Bộ Lao động xét bài thi ngoài danh sách cho lao động kỹ thuật khách sạn từ nước ngoài dựa vào đối chiếu chính thức kỹ năng nghe hoặc nói với CEFR A2."
+  },
+  "/vi/columns/issues/taiwan-pension-nine-percent-proposal-employer-contribution": {
+    "description": "Các tổ chức lao động đề nghị nâng phần đóng hưu trí bắt buộc của chủ sử dụng lao động từ mức tối thiểu 6% lên 9%. Đây mới là đề xuất, chưa phải mức mới.",
+    "title": "Đề xuất nâng mức đóng hưu trí của chủ thuê ở Đài Loan lên 9%"
+  },
+  "/vi/columns/issues/taiwan-police-roadside-identity-check-three-hours": {
+    "description": "Chỉ khi rõ ràng không xác minh được danh tính bằng cách hỏi và yêu cầu giấy tờ, cảnh sát mới đưa người về đồn; giới hạn ba giờ tính từ lúc bị dừng.",
+    "title": "Cảnh sát kiểm tra danh tính ở Đài Loan: ba giờ từ lúc nào?"
+  },
+  "/vi/columns/issues/taiwan-pregnant-migrant-caregiver-dismissal-protection": {
+    "description": "Tại Đài Loan, việc khôi phục xét nghiệm thai đối với lao động nước ngoài mới là đề xuất. Luật cấm chủ lao động cho người lao động nghỉ việc vì mang thai."
+  },
+  "/vi/columns/issues/taiwan-pregnant-migrant-employer-transfer-suspension": {
+    "description": "Người mang thai có thể xin tạm hoãn khi sức khỏe không ổn định, nhưng phải được chấp thuận. Việc rút ngắn thủ tục mới là dự kiến và chưa có ngày áp dụng.",
+    "title": "Lao động mang thai ở Đài Loan: tạm hoãn hạn chuyển chủ mới"
+  },
+  "/vi/columns/issues/taiwan-prepaid-sim-transfer-online-romance": {
+    "description": "Một người ở Bình Đông bị yêu cầu gửi SIM rồi nộp 10.000 Đài tệ để mở lại số điện thoại. Luật Đài Loan có thủ tục riêng về chuyển SIM và khôi phục số."
+  },
+  "/vi/columns/issues/taiwan-reduced-hours-wage-subsidy-vietnamese-spouses": {
+    "description": "Ba ngành được hỗ trợ giảm giờ từ 1/11/2026 đến hết 4/2027. Người Việt có vợ hoặc chồng là công dân có hộ tịch Đài Loan có thể thuộc bảo hiểm việc làm.",
+    "title": "Hỗ trợ giảm giờ tại Đài Loan: điều kiện vợ chồng người Việt"
+  },
+  "/vi/columns/issues/taiwan-transporting-housing-missing-migrant-workers-penalty": {
+    "description": "Cho lao động mất liên lạc ở nhờ để làm việc trái phép có thể bị phạt tiền. Người môi giới việc làm trái phép nhằm kiếm lời có thể bị phạt tù ngay lần đầu.",
+    "title": "Chở hay cho lao động mất liên lạc ở nhờ: bị phạt khi nào?"
+  },
+  "/vi/columns/issues/taiwan-unemployed-parents-student-living-assistance": {
+    "description": "Tại Đài Loan, con của cha mẹ người Việt thất nghiệp vẫn có thể được hỗ trợ sinh hoạt nếu đáp ứng điều kiện về thất nghiệp của cha mẹ và việc học của con.",
+    "title": "Cha mẹ thất nghiệp ở Đài Loan: hỗ trợ sinh hoạt cho con"
+  },
+  "/vi/columns/issues/taiwan-unemployment-waiting-period-seven-day-amendment": {
+    "description": "Viện Lập pháp thông qua việc rút thời gian chờ trợ cấp thất nghiệp từ 14 xuống 7 ngày; ngày thi hành do Hành chính viện ấn định sau khi Tổng thống công bố."
+  },
+  "/vi/columns/issues/taiwan-vietnam-marriage-leave-effective-date": {
+    "description": "Lao động quốc tịch Đài Loan cưới người Việt: ngày hôn nhân có hiệu lực ở Việt Nam có thể là mốc tính hạn nghỉ cưới, dù chưa đăng ký hộ tịch ở Đài Loan.",
+    "title": "Cưới ở Việt Nam, hạn nghỉ cưới ở Đài Loan tính từ ngày nào?"
+  },
+  "/vi/columns/issues/taiwan-vietnam-remittance-license-cash-exchange-robbery": {
+    "description": "Đài Loan có quy định riêng về cấp phép cho công ty chuyển lương ra nước ngoài cho lao động di trú. Công ty phải công khai giấy phép và cách bảo vệ tiền.",
+    "title": "Gửi lương Đài Loan về Việt Nam: công ty chuyển tiền có phép"
+  },
+  "/vi/columns/issues/taiwan-vietnam-student-admission-letter-language-fees": {
+    "description": "Khi nhận du học sinh, trường đại học ở Đài Loan phải ghi ngôn ngữ giảng dạy và quy định thu, hoàn học phí trong thư nhập học bằng tiếng Trung và tiếng Anh.",
+    "title": "Thư nhập học Đài Loan: ngôn ngữ giảng dạy, học phí, học bổng"
+  },
+  "/vi/columns/issues/taiwan-vietnam-worker-stroke-occupational-disease-evidence": {
+    "description": "Dân trí 25/11/2026: gia đình Hà Tĩnh nhận 40 triệu đồng sau khi con đột quỵ và qua đời ở Đài Loan. Khoản đó không kết luận bệnh do công việc gây ra.",
+    "title": "Đột quỵ của lao động Việt ở Đài Loan: hồ sơ bệnh nghề nghiệp"
+  },
+  "/vi/columns/issues/taiwan-vietnamese-children-school-equality-rumour": {
+    "description": "Hình ảnh lan truyền dùng tỷ lệ của một nhóm học sinh để nói về toàn bộ học sinh Đài Nam; bài kiểm chứng không tự cho thấy đã xảy ra bắt nạt tại trường.",
+    "title": "Tin sai về học sinh gốc Việt ở Đài Nam: bình đẳng giáo dục"
+  },
+  "/vi/columns/issues/taiwan-vietnamese-students-arc-address-change": {
+    "description": "Sinh viên Việt chuyển chỗ ở tại Đài Loan phải đăng ký địa chỉ mới trong 30 ngày từ ngày sau ngày thay đổi, dù ARC còn hạn. Khung phạt: 2.000–10.000 Đài tệ."
+  },
+  "/vi/columns/issues/taiwan-worker-request-no-occupational-insurance": {
+    "description": "Có chủ không đăng ký bảo hiểm vì lao động xin đứng ngoài, rồi phải hoàn trợ cấp đã chi. Với diện bắt buộc, thỏa thuận riêng không xóa nghĩa vụ đăng ký.",
+    "title": "Đài Loan: xin không đóng bảo hiểm tai nạn, chủ phải đăng ký"
+  },
+  "/vi/columns/issues/tu-choi-thua-ke-rut-tien-tang-le-dai-nam": {
+    "description": "Tòa sơ thẩm Đài Nam cho rằng người con đã rút 331.500 Đài tệ từ tài khoản của mẹ để lo hậu sự thì không thể từ chối thừa kế; bản án còn có thể kháng cáo.",
+    "title": "Rút tiền của mẹ lo tang lễ rồi xin từ chối thừa kế ở Đài Nam"
+  },
+  "/vi/columns/issues/tu-vong-tren-duong-di-lam-ho-so-bao-hiem-tu-viet-nam": {
+    "description": "Tai nạn xe máy khi đi làm chưa tự động là tai nạn nghề nghiệp, cũng không bị loại vì không có xe khác. Thân nhân ở Việt Nam có thể ủy quyền nộp hồ sơ."
+  },
+  "/vi/columns/issues/vang-mieng-khai-hai-quan-dai-loan-viet-nam": {
+    "description": "Mang vàng trị giá trên 20.000 USD ra khỏi Đài Loan phải khai hải quan và xin phép xuất khẩu. Người dùng hộ chiếu không được mang vàng miếng vào Việt Nam.",
+    "title": "Vàng miếng từ Đài Loan về Việt Nam: khai hải quan, hộ chiếu"
+  },
+  "/vi/columns/issues/vietnam-graduate-taiwan-residence-extension-work": {
+    "description": "Nộp đơn trước khi thẻ hết hạn. Được chấp thuận, thêm một năm, có thể xin thêm một lần, tối đa hai năm. Bằng cao đẳng trở lên chưa đủ để làm không cần phép.",
+    "title": "Sinh viên Việt tốt nghiệp Đài Loan: gia hạn cư trú và đi làm"
+  },
+  "/vi/columns/issues/vietnam-stainless-steel-taiwan-antidumping-preliminary-injury": {
+    "description": "Bộ Kinh tế Đài Loan nhận định sơ bộ về thiệt hại trong vụ điều tra một số sản phẩm inox dẹt cán nguội từ Việt Nam. Bộ Tài chính chưa quyết định áp thuế."
+  },
+  "/vi/columns/issues/vietnamese-skilled-worker-permanent-residence": {
+    "description": "Sau khi chuyển sang diện kỹ thuật, người xin thường trú ở Đài Loan cần đối chiếu từng giấy phép, số ngày cư trú và giấy tờ chứng minh khả năng tự lập.",
+    "title": "Nhân lực kỹ thuật xin thường trú ở Đài Loan: năm nào tính"
+  },
+  "/vi/columns/issues/vietnamese-workers-fraud-accounts-cash-withdrawals": {
+    "description": "12 lao động Việt bị phạt tù vì rút tiền lừa đảo, theo báo chí. Giao tài khoản, rút tiền hộ có thể kéo theo trách nhiệm hình sự, ảnh hưởng quyền cư trú.",
+    "title": "Rút tiền hộ ở Đài Loan có thể khiến lao động Việt vướng án"
+  },
+  "/vi/columns/issues/xe-cong-vu-dam-xe-may-boi-thuong-nha-nuoc": {
+    "description": "Người bị thương có thể yêu cầu bảo hiểm bắt buộc chi trả khi xe công vụ gây tai nạn. Tùy trường hợp, họ còn có thể làm đơn yêu cầu Nhà nước bồi thường.",
+    "title": "Xe áp giải của tòa đâm xe máy ở Đài Loan: đòi bồi thường"
+  },
+  "/vi/columns/issues/xe-dien-tu-choi-kiem-tra-ma-tuy-tam-giu-tich-thu": {
+    "description": "Từ 31/10/2026, từ chối kiểm tra ma túy khi đi xe điện hai bánh cỡ nhỏ bị phạt 24.000 Đài tệ và xe bị tạm giữ. Đề xuất tịch thu xe chưa có hiệu lực."
+  },
+  "/vi/columns/issues/xe-may-dang-do-bi-tong-do-doi-tien-sua-xe": {
+    "description": "Bảo hiểm bắt buộc không trả thiệt hại xe, nên chủ xe máy bị tông đổ ở Tam Trùng phải đòi trực tiếp hoặc qua bảo hiểm tự nguyện; người lái bị lập biên bản.",
+    "title": "Xe máy đỗ bị ô tô tông đổ ở Đài Loan: cách đòi tiền sửa xe"
+  },
+  "/vi/columns/marrying-taiwanese-national-registration-checklist": {
+    "title": "Kết hôn với người Đài Loan: đăng ký, giấy tờ và phỏng vấn"
+  },
+  "/vi/columns/rental-sublet-management-license": {
+    "description": "Với nhà ở thuộc luật về thị trường nhà cho thuê tại Đài Loan, Điều 9 đòi hỏi chủ nhà đồng ý bằng văn bản, kể cả khi người thuê chỉ cho thuê lại một phòng.",
+    "title": "Cho thuê lại nhà ở Đài Loan: văn bản đồng ý và giấy phép"
+  },
+  "/vi/columns/taiwan-absconded-migrant-worker-voluntary-surrender-fine-reentry-ban": {
+    "description": "Tự trình diện trước khi bị phát hiện quá hạn có thể được giảm 50% mức phạt nếu tỏ ý hợp tác xuất cảnh và nộp phạt đúng hạn, trừ một số diện xin lại cư trú.",
+    "title": "Quá hạn cư trú Đài Loan: tự trình diện có được giảm phạt?"
+  },
+  "/vi/columns/taiwan-apartment-ev-charger-common-area-judgment": {
+    "description": "Dù bộ sạc phục vụ một chỗ đỗ ở Đài Loan, đường dây qua tường, trần và tủ điện chung vẫn cần sự đồng ý. Tòa giữ yêu cầu tháo dỡ, khôi phục hiện trạng."
+  },
+  "/vi/columns/taiwan-arc-first-application": {
+    "description": "Người vào Đài Loan bằng thị thực cư trú và được phép cư trú phải xin ARC trong 30 ngày, tính từ ngày kế tiếp ngày nhập cảnh. Hồ sơ tùy mục đích cư trú.",
+    "title": "Xin ARC lần đầu ở Đài Loan: thời hạn, giấy tờ và nơi nộp"
+  },
+  "/vi/columns/taiwan-arc-renewal-changes-reentry": {
+    "description": "Đổi việc, chuyển nhà hoặc thôi học có thể cần làm thủ tục dù ARC còn hạn. Với ARC thông thường, đơn gia hạn phải nộp trong ba tháng trước ngày hết hạn.",
+    "title": "Gia hạn ARC Đài Loan: đổi việc, địa chỉ và tái nhập cảnh"
+  },
+  "/vi/columns/taiwan-arrest-detention-bail-vietnamese-families": {
+    "description": "Sau khi hỏi, nếu thấy cần tạm giam, kiểm sát viên phải gửi đề nghị đến tòa trong 24 giờ kể từ lúc bắt hoặc dẫn giải. Thẩm phán quyết định việc tạm giam.",
+    "title": "Người thân bị bắt ở Đài Loan: tạm giam, luật sư, bảo lãnh"
+  },
+  "/vi/columns/taiwan-assault-threats-evidence-complaint-deadline": {
+    "description": "Với thương tích thông thường, hạn sáu tháng tính từ khi người có quyền yêu cầu biết ai phạm tội, trừ khi công chức gây thương tích khi thi hành công vụ.",
+    "title": "Bị đánh, đe dọa ở Đài Loan: chứng cứ và hạn yêu cầu xử lý"
+  },
+  "/vi/columns/taiwan-bank-account-lending-fraud-money-laundering": {
+    "description": "Nếu bạn cho người khác mượn thẻ ATM hoặc mật khẩu ngân hàng, tài khoản có thể bị phong tỏa. Cảnh sát cũng có thể gửi giấy mời bạn đến lấy lời khai.",
+    "title": "Ở Đài Loan, tài khoản bị phong tỏa sau khi cho mượn thì sao?"
+  },
+  "/vi/columns/taiwan-change-employer-broker-jobbuying-fees": {
+    "description": "Với lao động thuộc diện áp dụng, môi giới không được thu phí giới thiệu việc làm chỉ vì đổi chủ hoặc gia hạn hợp đồng; phí dịch vụ có quy định riêng.",
+    "title": "Đổi chủ ở Đài Loan: môi giới có được thu thêm phí mua việc?"
+  },
+  "/vi/columns/taiwan-company-establishment-advanced-1": {
+    "title": "Thành lập công ty tại Đài Loan chuyên sâu 1: đầu tư, địa chỉ"
+  },
+  "/vi/columns/taiwan-company-establishment-advanced-2": {
+    "title": "Lập công ty ở Đài Loan, chuyên sâu 2: chuyển vốn điều lệ"
+  },
+  "/vi/columns/taiwan-company-establishment-basics": {
+    "title": "Lập công ty ở Đài Loan: công ty con, chi nhánh, thủ tục"
+  },
+  "/vi/columns/taiwan-company-setup-pitch-location": {
+    "title": "Lập công ty ở Đài Loan, chuyên sâu 3: địa điểm kinh doanh"
+  },
+  "/vi/columns/taiwan-company-share-transfer-foreign-buyer-approval-bank-account-risks": {
+    "description": "Phải được chấp thuận trước khi mua công ty Đài Loan không lên sàn, không OTC và không ở sàn mới nổi. Tài khoản cũ không bảo đảm dùng được. Nợ cũ vẫn còn."
+  },
+  "/vi/columns/taiwan-company-subsidiary-vs-branch": {
+    "title": "Công ty con hay chi nhánh tại Đài Loan: khác nhau ở đâu"
+  },
+  "/vi/columns/taiwan-company-tax-arrears-director-exit-ban": {
+    "description": "Hạn chế xuất cảnh người phụ trách công ty còn tùy vào số thuế và tiền phạt quá hạn, biện pháp bảo toàn tài sản và việc đã có bảo lãnh tương đương hay chưa."
+  },
+  "/vi/columns/taiwan-cosmetics-market-entry-company-setup-pif-registration-legal-sales-guide": {
+    "title": "Mỹ phẩm vào Đài Loan: nhập khẩu, đăng ký, PIF, quảng cáo"
+  },
+  "/vi/columns/taiwan-criminal-judgment-appeal-vietnamese": {
+    "description": "Điều 349 đặt hạn kháng cáo bản án hình sự ở Đài Loan là 20 ngày sau khi tống đạt. Đơn nộp tại tòa đã xét xử; án rút gọn và bị hại có quy định riêng.",
+    "title": "Kháng cáo bản án hình sự Đài Loan: hạn 20 ngày và nơi nộp"
+  },
+  "/vi/columns/taiwan-criminal-settlement-withdraw-complaint": {
+    "description": "Với tội chỉ được truy tố khi có yêu cầu hợp lệ của người có quyền, người đã rút yêu cầu không thể yêu cầu lại, dù bên kia chưa trả đủ tiền bồi thường.",
+    "title": "Thỏa thuận bồi thường ở Đài Loan: khi nào rút yêu cầu xử lý"
+  },
+  "/vi/columns/taiwan-criminal-witness-summons-refuse-testimony": {
+    "description": "Tại Đài Loan, người làm chứng được triệu tập hợp lệ mà vắng mặt không có lý do chính đáng có thể bị phạt tới 30.000 Đài tệ và bị buộc đưa đến làm chứng.",
+    "title": "Được triệu tập làm chứng ở Đài Loan, có thể xin hoãn không?"
+  },
+  "/vi/columns/taiwan-divorce-lawsuit-qna": {
+    "title": "Ly hôn ở Đài Loan: hòa giải, tố tụng, tài sản và con cái"
+  },
+  "/vi/columns/taiwan-drug-parcel-courier-job-criminal-risk": {
+    "description": "Ở Đài Loan, người nhận hộ bưu kiện có ma túy có thể bị điều tra về hành vi vận chuyển dù không bán. Cần làm rõ loại chất, việc đã làm và điều họ biết."
+  },
+  "/vi/columns/taiwan-drunk-scooter-riding-criminal-fines-2026": {
+    "description": "Người lái xe máy có thể bị xử lý hình sự nếu nồng độ cồn từ 0,25 mg/lít khí thở hoặc từ 0,05% trong máu. Tiền phạt hành chính từ 18.000 đến 120.000 Đài tệ."
+  },
+  "/vi/columns/taiwan-emergency-room-deposit-before-treatment-refusal": {
+    "description": "Bệnh viện ở Đài Loan phải cấp cứu bệnh nhân nguy cấp trước, cấm trì hoãn vô cớ vì chưa đặt cọc. Bạn có quyền yêu cầu biên lai, báo Sở Y tế nếu chậm.",
+    "title": "Cấp cứu Đài Loan: chưa đặt cọc, bệnh viện có được để chờ?"
+  },
+  "/vi/columns/taiwan-employer-broker-passport-arc-return": {
+    "description": "Chủ thuê và môi giới chỉ được giữ tạm giấy tờ khi hỗ trợ làm thủ tục và phải có sự đồng ý của người lao động; vi phạm bị phạt 60.000–300.000 Đài tệ.",
+    "title": "Chủ thuê, môi giới ở Đài Loan không trả hộ chiếu, thẻ ARC"
+  },
+  "/vi/columns/taiwan-employer-deducted-unpaid-health-insurance-treatment-right": {
+    "description": "Nếu phần phí NHI ở Đài Loan đã bị trừ lương mà chủ chưa nộp, Điều 37 có ngoại lệ bảo vệ quyền hưởng. Cần đối chiếu bảng lương và tình trạng tham gia.",
+    "title": "Bị trừ phí NHI ở Đài Loan mà chủ chưa nộp: còn được khám?"
+  },
+  "/vi/columns/taiwan-employer-withholds-wages-deposit-migrant-worker": {
+    "description": "Điều 26 Luật Tiêu chuẩn lao động Đài Loan cấm chủ trừ trước tiền lương để làm tiền phạt vi phạm hợp đồng hoặc tiền bồi thường, dù chủ hứa sẽ hoàn trả."
+  },
+  "/vi/columns/taiwan-facebook-group-insult-defamation-complaint": {
+    "description": "Lời chửi công khai chưa đủ để kết luận có tội sỉ nhục. Với tội này và tội phỉ báng, hạn nộp đơn là sáu tháng kể từ khi người có quyền biết người phạm tội.",
+    "title": "Chửi bới, phỉ báng trên nhóm chat ở Đài Loan: xử lý sao?"
+  },
+  "/vi/columns/taiwan-facebook-live-seller-tax-registration": {
+    "description": "Cá nhân bán hàng qua mạng vì lợi nhuận ở Đài Loan phải đăng ký thuế khi doanh thu tháng đạt 100.000 Đài tệ. Với dịch vụ, ngưỡng là 50.000 Đài tệ một tháng."
+  },
+  "/vi/columns/taiwan-family-death-estate-tax-filing-2026": {
+    "description": "Ở Đài Loan, hạn khai thuế thừa kế là sáu tháng từ hôm sau ngày mất. Khi số dư tiền gửi vượt 200.000 Đài tệ, phải có giấy của cơ quan thuế mới được rút.",
+    "title": "Thuế thừa kế Đài Loan 2026: hạn sáu tháng và mức miễn trừ"
+  },
+  "/vi/columns/taiwan-first-time-shoplifting-deferred-prosecution": {
+    "description": "Mang hàng chưa trả tiền ra khỏi cửa hàng có thể là trộm cắp nếu có ý chiếm hữu trái phép. Viện kiểm sát quyết định việc truy tố dù người lấy đã trả tiền.",
+    "title": "Lấy hàng chưa trả tiền: khi nào viện kiểm sát hoãn truy tố?"
+  },
+  "/vi/columns/taiwan-foreign-household-helper-caregiver-hiring-employer-duties-dependents": {
+    "description": "Gia đình ở Đài Loan thuê người nước ngoài giúp việc nhà hoặc chăm sóc tại nhà cần xét điều kiện cấp phép theo từng nghề, hợp đồng song ngữ và tiền lương.",
+    "title": "Thuê người giúp việc hoặc chăm sóc ở Đài Loan: điều kiện"
+  },
+  "/vi/columns/taiwan-fraud-victim-report-civil-money-recovery": {
+    "description": "Tiền nạn nhân chuyển có thể được hoàn theo thông báo của cảnh sát tư pháp nếu vẫn còn trong tài khoản nhận bị dừng mọi giao dịch theo thông báo luật định.",
+    "title": "Bị lừa chuyển tiền ở Đài Loan: trình báo và đòi lại tiền"
+  },
+  "/vi/columns/taiwan-gym-injury-lawsuit": {
+    "title": "Chấn thương ở phòng tập Đài Loan: thời hạn và bồi thường"
+  },
+  "/vi/columns/taiwan-inheritance-custody-analysis": {
+    "title": "Thừa kế và con chưa thành niên ở Đài Loan: quyền, nghĩa vụ"
+  },
+  "/vi/columns/taiwan-intermediate-skilled-worker-broker-service-fee-limit": {
+    "description": "Với nhân lực kỹ thuật đã được cấp phép ở Đài Loan, trần phí dịch vụ môi giới vì lợi nhuận là 2.000 Đài tệ mỗi năm. Cần tách phí đăng ký, giới thiệu.",
+    "title": "Phí môi giới nhân lực kỹ thuật Đài Loan: trần theo Điều 5"
+  },
+  "/vi/columns/taiwan-labor-severance-law": {
+    "title": "Trợ cấp thôi việc (資遣費) ở Đài Loan: khi nào công ty phải trả"
+  },
+  "/vi/columns/taiwan-limited-company-partner-exit-capital-transfer": {
+    "description": "Khi chuyển vốn góp, cổ đông cần quá nửa số quyền biểu quyết của các cổ đông khác tán thành. Với người điều hành kiêm đại diện, cần ít nhất hai phần ba."
+  },
+  "/vi/columns/taiwan-loan-to-friend-without-contract-payment-order": {
+    "description": "Cho vay không giấy nợ tại Đài Loan vẫn có thể là hợp đồng (Điều 474). Chưa hẹn ngày, ấn định hạn từ một tháng trở lên; thời hiệu thường mười lăm năm.",
+    "title": "Cho vay không giấy nợ tại Đài Loan: đòi tiền và thời hạn"
+  },
+  "/vi/columns/taiwan-logistics-business-setup": {
+    "title": "Kinh doanh hậu cần ở Đài Loan: giấy phép chở hàng bằng ô tô"
+  },
+  "/vi/columns/taiwan-mandatory-employment-period": {
+    "title": "Thỏa thuận thời hạn làm việc tối thiểu ở Đài Loan: hiệu lực"
+  },
+  "/vi/columns/taiwan-migrant-worker-multidrug-resistant-tuberculosis-treatment": {
+    "description": "Từ 1/1/2026, lao động nước ngoài mắc lao đa kháng thuốc có thể xin điều trị tại Đài Loan theo điều kiện áp dụng; việc này không tự gia hạn việc làm.",
+    "title": "Lao động Việt có thể xin chữa lao đa kháng thuốc ở Đài Loan"
+  },
+  "/vi/columns/taiwan-migrant-worker-occupational-injury-compensation": {
+    "description": "Sau tai nạn lao động, bạn có thể nhận trợ cấp bảo hiểm, bồi thường từ chủ thuê nếu thuộc Luật Tiêu chuẩn lao động và bồi thường dân sự nếu có người có lỗi.",
+    "title": "Tai nạn lao động ở Đài Loan: người lao động đòi khoản nào"
+  },
+  "/vi/columns/taiwan-migrant-worker-sent-to-another-factory-company-work-permit": {
+    "description": "Chủ không được thuê bạn để công ty khác sử dụng như lao động của họ. Nếu làm cho chủ khác với chủ đã xin phép, bạn sẽ bị thu hồi giấy phép tuyển dụng."
+  },
+  "/vi/columns/taiwan-newborn-without-passport-first-residence-permit-deadline": {
+    "description": "Trẻ nước ngoài sinh ở Đài Loan phải xin cư trú trong 30 ngày tính từ ngày kế tiếp nếu lúc sinh cha hoặc mẹ có ARC hoặc APRC, kể cả khi đang chờ hộ chiếu.",
+    "title": "Xin ARC cho trẻ nước ngoài sinh ở Đài Loan chưa có hộ chiếu"
+  },
+  "/vi/columns/taiwan-non-prosecution-reconsideration-deadline": {
+    "description": "Người đã thực hiện quyền yêu cầu xử lý hình sự có 10 ngày từ khi nhận quyết định không truy tố thuộc diện được xem xét lại để nêu lý do bằng văn bản.",
+    "title": "Hạn 10 ngày để yêu cầu xem xét lại quyết định không truy tố"
+  },
+  "/vi/columns/taiwan-occupational-disease-benefits-after-insurance-withdrawal": {
+    "description": "Ngừng bảo hiểm tại Đài Loan chưa tự khép quyền xin trợ cấp bệnh nghề nghiệp. Điều 78 yêu cầu công việc có hại được chỉ định và chẩn đoán chuyên khoa.",
+    "title": "Bệnh nghề nghiệp Đài Loan: phát hiện sau khi về Việt Nam"
+  },
+  "/vi/columns/taiwan-online-game-coins-refund-judgment": {
+    "description": "Yêu cầu hoàn 243.548 Đài tệ từ xu trò chơi ở Đài Loan bị tòa bác vì xu dùng đối kháng, khác điểm trả phí chưa dùng. Cần làm rõ cách số dư hình thành."
+  },
+  "/vi/columns/taiwan-online-shopping-seven-day-return": {
+    "description": "Ở Đài Loan, người mua qua mạng từ doanh nghiệp có bảy ngày từ khi nhận hàng để hủy hợp đồng. Ngoại lệ chỉ áp dụng cho hàng trong danh mục nếu đã báo trước."
+  },
+  "/vi/columns/taiwan-overtaking-accident-liability": {
+    "title": "Tai nạn khi vượt xe ở Đài Loan: trách nhiệm xác định thế nào"
+  },
+  "/vi/columns/taiwan-parent-company-pollution-liability-us-investor": {
+    "description": "Tòa án Tối cao Đài Loan không buộc công ty mẹ chịu trách nhiệm ô nhiễm chỉ vì giữ cổ phần. Tòa xét khảo sát môi trường, kiểm soát và chuyển tài sản.",
+    "title": "Ô nhiễm nhà máy ở Đài Loan và trách nhiệm của công ty mẹ"
+  },
+  "/vi/columns/taiwan-police-interview-vietnamese-interpreter-lawyer": {
+    "title": "Phiên dịch và luật sư khi cảnh sát Đài Loan lấy lời khai"
+  },
+  "/vi/columns/taiwan-presale-mortgage-notice-handover-judgment": {
+    "description": "Trong vụ ở Đài Trung, tòa không coi thư về hồ sơ vay hay việc cho người mua vào sửa nhà sau đó là bàn giao nhà. Chủ đầu tư phải trả lãi do chậm bàn giao."
+  },
+  "/vi/columns/taiwan-public-contract-mediation-arbitration-same-claim": {
+    "description": "Tòa hủy phán quyết trọng tài 44.417.150 Đài tệ vì kiến nghị hòa giải về gia hạn tiến độ không bao gồm yêu cầu đòi tiền mà nhà thầu sau đó đưa ra trọng tài.",
+    "title": "Hợp đồng công Đài Loan: từ xin gia hạn tiến độ sang đòi tiền"
+  },
+  "/vi/columns/taiwan-reduced-working-hours-agreed-wage-floor": {
+    "description": "Nhà máy thiếu đơn hàng cần từng người đồng ý bằng văn bản để giảm giờ và lương. Mức lương sàn vẫn áp dụng với người làm toàn thời gian hưởng lương tháng.",
+    "title": "Giảm giờ làm ở Đài Loan: văn bản đồng ý và mức sàn lương"
+  },
+  "/vi/columns/taiwan-seized-phone-property-return": {
+    "description": "Vật bị thu giữ không còn cần lưu giữ phải được trả theo quyết định của tòa hoặc lệnh của kiểm sát viên, không đợi vụ án kết thúc; vẫn xét lý do lưu giữ.",
+    "title": "Vụ án chưa xong, có thể xin lại điện thoại bị thu giữ không?"
+  },
+  "/vi/columns/taiwan-semiconductor-market-entry": {
+    "title": "Doanh nghiệp linh kiện bán dẫn chọn mô hình nào ở Đài Loan?"
+  },
+  "/vi/columns/taiwan-sexual-assault-report-vietnamese-workers-residents": {
+    "description": "Nạn nhân có thể tìm hỗ trợ y tế, nơi ở khẩn cấp và đề nghị phiên dịch tiếng Việt khi trình báo; cơ sở y tế không được vô cớ từ chối khám và điều trị.",
+    "title": "Xâm hại tình dục ở Đài Loan: khám, trình báo, người đi cùng"
+  },
+  "/vi/columns/taiwan-short-sentence-fine-suspension-residence": {
+    "description": "Chuyển hình phạt sang nộp tiền, phạt tiền hình sự và án treo khác nhau; thi hành xong không tự quyết định hiệu lực thẻ cư trú hay giấy phép làm việc.",
+    "title": "Án tù ngắn, án treo ở Đài Loan: tiền phải nộp và thẻ cư trú"
+  },
+  "/vi/columns/taiwan-short-term-rental-daily-rent-apartment-illegal-hotel-fines": {
+    "description": "Thuê theo ngày hoặc tuần để kiếm lời thì phải đăng ký. Đăng tin khi chưa có giấy đã bị phạt dù chưa có khách, mức từ 100.000 đến 1,5 triệu Đài tệ."
+  },
+  "/vi/columns/taiwan-siblings-reserved-share-abolished-will-for-spouse": {
+    "description": "Sửa đổi Điều 1223 tại Đài Loan bỏ phần thừa kế bắt buộc của anh chị em, thi hành sau sáu tháng từ 17/8/2026. Ngày qua đời quyết định bản cũ hay mới.",
+    "title": "Di chúc tại Đài Loan: anh chị em còn phần bắt buộc không?"
+  },
+  "/vi/columns/taiwan-small-claims-procedure-under-100000": {
+    "description": "Kiện đòi tiền không quá 100.000 Đài tệ ở tòa Đài Loan áp dụng thủ tục tiền nhỏ, lệ phí 1.000 Đài tệ. Kháng cáo chỉ được nêu lý do vi phạm pháp luật."
+  },
+  "/vi/columns/taiwan-traffic-accident-procedure": {
+    "title": "Tai nạn giao thông ở Đài Loan: hiện trường, lỗi, bồi thường"
+  },
+  "/vi/columns/taiwan-underground-remittance-vietnam-banking-act-licensed-channels": {
+    "description": "Nhờ tiệm quen gửi tiền ở Đài Loan chưa đủ để coi là kinh doanh chuyển tiền trái phép. Bạn có thể khó lấy lại tiền hoặc chịu trách nhiệm nếu giúp sức.",
+    "title": "Gửi tiền qua tiệm quen tại Đài Loan: rủi ro của người gửi"
+  },
+  "/vi/columns/taiwan-unemployment-benefit-part-time-income-deduction": {
+    "description": "Khi xác nhận thất nghiệp ở Đài Loan, người đang hưởng trợ cấp phải khai cả tiền nhận khoán. Điều 17 quy định cách tính trợ cấp khi có thu nhập làm thêm."
+  },
+  "/vi/columns/taiwan-union-membership-nonparticipation-contract-renewal": {
+    "description": "Luật Công đoàn Đài Loan cấm chủ thuê lấy việc không vào công đoàn làm điều kiện tuyển dụng (Điều 35). Gia nhập công đoàn không tự tạo quyền gia hạn.",
+    "title": "Yêu cầu không vào công đoàn khi ký tiếp hợp đồng Đài Loan"
+  },
+  "/vi/columns/taiwan-unused-annual-leave-wages-returning-vietnam": {
+    "description": "Khi chấm dứt hợp đồng tại nhà máy Đài Loan, chủ phải trả tiền ngày phép năm chưa nghỉ đã phát sinh, tính theo thâm niên và lương giờ làm bình thường."
+  },
+  "/vi/columns/taiwan-usdt-p2p-seller-bank-account-frozen-money-laundering": {
+    "description": "Tài khoản nhận tiền mua USDT từ nạn nhân lừa đảo có thể bị cảnh báo. Trách nhiệm hình sự của người bán và yêu cầu hoàn tiền được xét theo căn cứ khác nhau.",
+    "title": "Vì sao tài khoản bị cảnh báo khi bán USDT P2P ở Đài Loan?"
+  },
+  "/vi/columns/taiwan-vacuum-packed-meat-rice-cake-border-quarantine": {
+    "description": "Bánh chưng có thịt hút chân không có thể phải khai kiểm dịch khi vào Đài Loan. Đóng túi kín chưa đủ để hưởng ngoại lệ cho đồ hộp tiệt trùng ở nhiệt độ cao.",
+    "title": "Bánh chưng có thịt hút chân không vào Đài Loan: kiểm dịch"
+  },
+  "/vi/columns/taiwan-visa-residence-work-study-family": {
+    "description": "Xin cư trú tại NIA sau khi đến Đài Loan hay phải xin thị thực trước? Điều kiện tùy công việc, chương trình học, tư cách người thân và diện nhập cảnh.",
+    "title": "Thị thực Đài Loan: đi làm, du học, đoàn tụ và xin cư trú"
+  },
+  "/vi/columns/taiwan-voluntary-resignation-severance": {
+    "title": "Tự nghỉ việc ở Đài Loan, khi nào vẫn được trợ cấp thôi việc?"
+  },
+  "/vi/columns/taiwan-will-excludes-spouse-reserved-share": {
+    "description": "Dù di chúc cho người khác, theo luật Đài Loan vợ, chồng còn sống giữ phần bắt buộc bằng một nửa phần theo luật. Phần thiếu do di tặng có thể khấu trừ.",
+    "title": "Di chúc ở Đài Loan bỏ qua vợ, chồng: phần di sản bắt buộc"
+  },
+  "/vi/columns/taiwan-workplace-bullying-investigation-hearing-judgment": {
+    "description": "Tòa hủy quyết định miễn chức vì kết quả đã được công bố trước cuộc họp, công chức thiếu cơ hội giải trình và báo cáo điều tra mâu thuẫn với căn cứ kỷ luật.",
+    "title": "Điều tra bắt nạt nơi làm việc Đài Loan: quyền giải trình"
+  },
+  "/vi/columns/taiwanese-father-child-born-vietnam-acknowledgment-inheritance": {
+    "description": "Con ngoài hôn thú có quyền thừa kế của cha người Đài Loan khi quan hệ cha con được xác lập. Người cha đã nuôi dưỡng con cũng được coi là đã nhận con.",
+    "title": "Con sinh ở Việt Nam với cha Đài Loan: nhận con và thừa kế"
+  },
+  "/vi/columns/taiwanese-spouse-divorce-agreement-registration": {
+    "title": "Thuận tình ly hôn với người Đài Loan: xem gì trước khi ký"
+  },
+  "/vi/columns/taiwanese-spouse-divorce-cross-border-parenting": {
+    "title": "Ly hôn với người Đài Loan: kế hoạch chăm sóc con ở hai nước"
+  },
+  "/vi/columns/taiwanese-spouse-divorce-from-abroad": {
+    "title": "Ly hôn khi vợ hoặc chồng ở Đài Loan: chuẩn bị từ Việt Nam"
+  },
+  "/vi/columns/topics/company": {
+    "description": "Khi lập công ty tại Đài Loan, công ty con và chi nhánh khác nhau thế nào? Các chủ đề khác gồm giấy phép làm việc, chuyển phần vốn và chấm dứt công ty."
+  },
+  "/vi/columns/topics/criminal": {
+    "description": "Nếu tài khoản bị khóa sau khi bán USDT P2P ở Đài Loan, những gì sẽ được xem xét? Người nhận bản án hình sự có bao lâu để kháng cáo và phải nộp đơn ở đâu?",
+    "title": "Pháp luật hình sự Đài Loan: bị bắt, án tù | Hovering Law"
+  },
+  "/vi/columns/topics/family": {
+    "description": "Kết hôn với người Đài Loan thì đăng ký ở đâu, xác nhận giấy tờ và phỏng vấn ra sao? Khi thuận tình ly hôn, hai vợ chồng nên kiểm tra những gì trước khi ký?",
+    "title": "Luật hôn nhân Đài Loan: kết hôn và ly hôn | Hovering Law"
+  },
+  "/vi/columns/topics/inheritance": {
+    "description": "Nếu di chúc để hết tài sản cho vợ hoặc chồng, anh chị em còn phần bắt buộc không? Người Việt thừa kế nhà đất tại Đài Loan đăng ký quyền như thế nào?",
+    "title": "Thừa kế Đài Loan: nhà đất và phần bắt buộc | Hovering Law"
+  },
+  "/vi/columns/topics/labor": {
+    "description": "Người lao động tại Đài Loan có thể xem bài về giữ lương, ngày phép chưa nghỉ, giảm giờ làm và bảo hiểm y tế. Mục này còn nêu trợ cấp và phí môi giới.",
+    "title": "Lao động Đài Loan: tiền lương và ngày phép | Hovering Law"
+  },
+  "/vi/columns/topics/litigation": {
+    "description": "Cho người đồng hương vay tiền không có giấy nợ thì đòi lại thế nào? Khi người thuê trả phòng ở Đài Loan, chủ nhà có thể trừ những khoản nào vào tiền cọc?",
+    "title": "Tranh chấp Đài Loan: tiền cọc, bồi thường | Hovering Law"
+  },
+  "/vi/columns/topics/other": {
+    "description": "Mang bánh chưng có thịt hút chân không vào Đài Loan có được không? Các bài khác còn nêu việc cho thuê lại nhà và thông tin pháp luật ngành massage."
+  },
+  "/vi/columns/topics/tax": {
+    "description": "Nếu về Việt Nam giữa năm, lương ở Đài Loan bị khấu trừ thuế 6% hay 18%? Khi nào người bán đồ ăn hoặc mỹ phẩm trên Facebook phải đăng ký thuế tại Đài Loan?",
+    "title": "Thuế Đài Loan: lương, bán hàng và thừa kế | Hovering Law"
+  },
+  "/vi/columns/topics/visa": {
+    "description": "Xin ARC lần đầu ở Đài Loan cần giấy tờ gì, nộp ở đâu và trong thời hạn nào? Các chủ đề khác gồm gia hạn ARC và thủ tục khi đổi việc, địa chỉ hoặc hộ chiếu.",
+    "title": "Thị thực, cư trú Đài Loan: đi làm, du học | Hovering Law"
+  },
+  "/vi/columns/vietnam-taiwan-tax-agreement-dividends-royalties-service-withholding-business": {
+    "description": "Không áp dụng hiệp định, cổ tức bị khấu trừ 21%, phí dịch vụ hay bản quyền 20%. Hiệp định hạ trần xuống 15% với cổ tức và bản quyền, 10% với lãi vay.",
+    "title": "Hiệp định Việt Nam-Đài Loan: trần khấu trừ cổ tức và dịch vụ"
+  },
+  "/vi/columns/vietnamese-food-agricultural-products-import-taiwan-registration-labeling-inspection": {
+    "description": "Thiếu đăng ký hoặc nhãn tiếng Hoa, hàng có thể bị giữ. Doanh nghiệp loại và quy mô được công bố phải đăng ký trước khi kinh doanh. Thịt phải kiểm dịch.",
+    "title": "Thực phẩm Việt vào Đài Loan: đăng ký, nhãn Hoa và kiểm dịch"
+  },
+  "/vi/columns/vietnamese-graduate-taiwan-probation-pay-work-exemption": {
+    "description": "Có bằng từ bậc phó cử nhân ở Đài Loan, người nước ngoài được miễn giấy phép làm việc trong thời gian NIA cho phép gia hạn cư trú theo diện mới tốt nghiệp.",
+    "title": "Mới tốt nghiệp ở Đài Loan: miễn giấy phép, lương thử việc"
+  },
+  "/vi/columns/vietnamese-heir-inherit-taiwan-land-house": {
+    "description": "Theo tài liệu địa chính Đài Loan, người Việt thuộc nhóm không được nhận nhà đất theo Điều 18 Luật Đất đai, nhưng vẫn có thể thừa kế tiền gửi và cổ phiếu.",
+    "title": "Người Việt thừa kế nhà đất Đài Loan: quyền và hạn đăng ký"
+  },
+  "/vi/columns/vietnamese-investor-company-setup-taiwan-investment-approval-manager-work-permit": {
+    "description": "Lập công ty không cho nhà đầu tư Việt làm việc, trừ người kết hôn với công dân có hộ khẩu và được cư trú. Phải được chấp thuận đầu tư trước khi chuyển vốn.",
+    "title": "Nhà đầu tư Việt mở công ty Đài Loan: giấy phép người quản lý"
+  },
+  "/vi/columns/vietnamese-spouse-open-restaurant-taiwan-business-registration": {
+    "description": "Người Việt có ARC và kết hôn với người Đài Loan có hộ khẩu được miễn giấy phép lao động khi làm thuê. Nếu tự mở quán, họ thường phải đăng ký thương mại."
+  },
+  "/vi/columns/vietnamese-spouse-taiwan-naturalization-three-years-renounce-nationality": {
+    "description": "Vợ, chồng công dân Đài Loan cần ba năm cư trú hợp pháp liên tục, mỗi năm từ 183 ngày để nhập tịch. Trừ diện miễn, cần giấy mất quốc tịch để định cư.",
+    "title": "Nhập tịch Đài Loan diện kết hôn: ba năm cư trú và hộ khẩu"
+  },
+  "/vi/columns/vietnamese-spouse-taiwan-residence-after-divorce-domestic-violence": {
+    "description": "Ly hôn hay bị bạo hành chưa chắc buộc bạn rời Đài Loan: Điều 31 Luật Xuất nhập cảnh và Di dân cho Sở Di dân xét cho ở tiếp trong một số trường hợp.",
+    "title": "Ly hôn hoặc bị chồng Đài Loan bạo hành: có phải về Việt Nam?"
+  },
+  "/vi/columns/vietnamese-tenant-taiwan-deposit-handover-deductions": {
+    "description": "Khi hợp đồng chấm dứt và người thuê trả nhà, chủ nhà phải hoàn tiền cọc còn dư sau khi trừ nợ hợp đồng. Hao mòn do dùng đúng cách không phải bồi thường.",
+    "title": "Trả phòng thuê tại Đài Loan: tiền cọc và các khoản bị trừ"
+  },
+  "/vi/columns/vietnamese-worker-leaving-taiwan-mid-year-income-tax": {
+    "description": "Năm 2026, lương có nguồn tại Đài Loan của người không cư trú bị khấu trừ 6% nếu tổng lương tháng không quá 44.250 Đài tệ. Nếu cao hơn, tỷ lệ là 18%."
+  },
+  "/vi/columns/withdraw-capital-taiwan-company": {
+    "title": "Chấm dứt công ty ở Đài Loan: xử lý vốn điều lệ và tài sản"
+  },
+  "/vi/contact": {
+    "description": "Quý vị có thể gửi email tóm tắt vụ việc và nêu thời hạn nếu đã biết. Việc gửi email không đồng nghĩa với việc có lịch hẹn hay quan hệ luật sư – khách hàng.",
+    "title": "Liên hệ về vụ việc liên quan đến Đài Loan | Hovering Law"
+  },
+  "/vi/criminal-litigation": {
+    "description": "Tố tụng hình sự Đài Loan từ trình báo, điều tra, tạm giam đến xét xử, kháng cáo, thi hành án, gồm phiên dịch khi lấy lời khai, án treo và bồi thường.",
+    "title": "Tố tụng hình sự Đài Loan: điều tra, xét xử | Hovering Law"
+  },
+  "/vi/debt-collection": {
+    "description": "Khi đối tác tại Đài Loan chưa trả tiền, hợp đồng, hóa đơn và chứng từ giao hàng giúp xác định ai phải trả, khoản nào đã đến hạn và số tiền còn thiếu.",
+    "title": "Thu hồi công nợ Đài Loan: hồ sơ và thủ tục | Hovering Law"
+  },
+  "/vi/disclaimer": {
+    "description": "Nội dung trên trang là thông tin chung, không phải ý kiến pháp lý cho từng vụ việc. Văn phòng hành nghề theo luật Đài Loan và không bảo đảm kết quả.",
+    "title": "Giới hạn thông tin chung về luật Đài Loan | Hovering Law"
+  },
+  "/vi/faq": {
+    "description": "Luật sư tư vấn bằng tiếng Anh, Trung, Nhật, Hàn, chưa có tiếng Việt. Trang giải đáp về sáu nhóm vụ việc ở Đài Loan, phí và cách gửi tóm tắt ban đầu.",
+    "title": "Câu hỏi thường gặp về dịch vụ tại Đài Loan | Hovering Law"
+  },
+  "/vi/pricing": {
+    "description": "Phí tư vấn và thù lao luật sư phụ thuộc vào phạm vi, số bên liên quan, tài liệu và thời hạn. Cách tính phí được xác nhận trước khi công việc bắt đầu.",
+    "title": "Phí dịch vụ pháp lý Đài Loan và cách tính | Hovering Law"
+  },
+  "/vi/privacy": {
+    "description": "Biểu mẫu liên hệ ghi nhận tên, email, ngôn ngữ và nội dung gốc. Chính sách nêu nơi lưu trữ dữ liệu và cách yêu cầu xem, sửa hoặc xóa dữ liệu cá nhân."
+  },
+  "/vi/services": {
+    "description": "Dịch vụ pháp lý ở Đài Loan gồm đầu tư, lao động, hôn nhân, thừa kế, dân sự, hình sự và sở hữu trí tuệ. Trang nêu phạm vi cho cá nhân và doanh nghiệp."
+  }
+}

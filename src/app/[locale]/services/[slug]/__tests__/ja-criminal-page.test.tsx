@@ -1,5 +1,6 @@
 import { renderToStaticMarkup } from 'react-dom/server';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { resolveSeoPageText } from '@/lib/seo-page-copy';
 
 import { getAttorneyProfile, primaryAttorneySlug } from '@/data/attorney-profiles';
 import { getJapaneseServiceDetail } from '@/data/service-details-ja';
@@ -82,13 +83,17 @@ describe('Japanese criminal service-detail route', () => {
       params: Promise.resolve({ locale: 'ja', slug: 'criminal' }),
     });
 
-    expect(metadata.title).toBe(approved!.title);
-    expect(metadata.description).toBe(expectedDescription);
+    const expected = resolveSeoPageText('/ja/services/criminal', {
+      title: approved!.title,
+      description: expectedDescription,
+    });
+    expect(metadata.title).toEqual(expected.title);
+    expect(metadata.description).toBe(expected.description);
     expect(metadata.alternates?.canonical).toBe(`${SITE_URL}/ja/services/criminal`);
     expect(metadata.other?.['content-language']).toBe('ja');
     expect(metadata.openGraph).toMatchObject({
-      title: approved!.title,
-      description: expectedDescription,
+      title: expected.socialTitle,
+      description: expected.description,
       url: `${SITE_URL}/ja/services/criminal`,
       locale: 'ja_JP',
     });

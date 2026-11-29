@@ -1,0 +1,1592 @@
+{
+  "/zh-hant/about": {
+    "description": "昊鼎國際法律事務所由五位律師於2016年共同創立。高雄分所主理公司治理，也承辦民事、刑事及行政糾紛。台中分所承辦工程案件、智慧財產申請與爭議，以及韓國、日本事務。屏東分所於2017年設立，主持律師謝宛均熟悉農民團體的成立、運作與評鑑。",
+    "title": "事務所創立沿革、分所業務與曾雋崴律師團隊 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/accessibility": {
+    "description": "為了協助不同使用者順利瀏覽網站，昊鼎國際法律事務所持續改善鍵盤操作、標題層級、色彩對比與版面可讀性，並維護清楚頁面標題與段落結構、手機與桌機閱讀版面，強化圖片、按鈕與連結語意。若遇到無障礙問題，可透過電子郵件或聯絡頁面提出，本所會優先檢視。",
+    "title": "無障礙聲明：網站可讀性改善方向與回饋管道 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/columns": {
+    "description": "刑事訴訟、訴訟與糾紛、跨國婚姻與離婚、繼承、勞動與僱傭、稅務、簽證與居留及公司設立與投資等主題，皆可於專欄依分類查閱。另設推薦專欄，文章涵蓋警方事故資料申請、刑事附帶民事訴訟、台韓離職退職金差異、委任台灣律師與娛樂法律話題及其他法律資訊。",
+    "title": "台灣法律專欄：訴訟、投資、勞資與家事分類 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/columns/account-lending-prosecutor-summons-money-laundering-taiwan": {
+    "description": "應徵家庭代工寄出提款卡後收到傳票，可能涉及洗錢防制法第22條、幫助詐欺或幫助洗錢。無正當理由交付帳戶，原則上由警察機關告誡；約定或收了對價、交出的帳戶合計三個以上，或受裁處後五年內再犯，才有刑責。同樣寄出提款卡，一件無罪、一件有罪。",
+    "title": "人頭帳戶被告收到地檢署傳票：洗錢防制法第22條、幫助詐欺有罪與無罪"
+  },
+  "/zh-hant/columns/adult-child-parent-maintenance-reduction-taiwan": {
+    "description": "父母過去無正當理由未盡扶養義務，若現在由成年子女負擔扶養顯失公平，子女可依民法第1118條之1請求法院減輕。這類行為情節重大時，法院得免除義務。多年沒有聯絡，本身不會使扶養義務自動消失，還要看當時由誰照顧、生活與就學費用由誰負擔。"
+  },
+  "/zh-hant/columns/ai-product-open-source-license-delivery-taiwan": {
+    "description": "交付檢測程式時，第三方套件清單未必能讓客戶知道授權文件放在哪裡、哪些檔案改過。開發商可從實際交付的版本核對開源套件與外部模型的授權條款。開發商、整合商與客戶可在契約中約定誰準備文件、更新後誰通知客戶，分工仍須符合各元件的授權條件。",
+    "title": "AI 產品交付的開源授權文件誰準備？版本核對、模型條款與更新責任"
+  },
+  "/zh-hant/columns/alimony-after-divorce-civil-code-1057": {
+    "description": "收入比配偶少，並不足以依台灣民法請求離婚後的贍養費。第1057條要求對離婚原因無過失，且因判決離婚陷於生活困難；不能只看薪水，財產、收入、健康與生活需要都應說明。第1056條損害賠償不以生活困難為要件。協議裡的贍養費，可能是另一種付款義務。",
+    "title": "台灣離婚贍養費與損害賠償的差別：民法第1057條與第1056條要件"
+  },
+  "/zh-hant/columns/annual-leave-dates-employer-scheduling-taiwan": {
+    "description": "適用勞動基準法的勞工，特休日期由本人排定。雇主依法須在勞工符合條件起30日內告知排休，遇急迫經營需求可協商改期，但不能單方限定休假日、要求一次排完，或擅自將已請的事假、病假改扣特休。若已被扣假，可用原申請、公司回覆與假勤紀錄核對更正及年度結算。",
+    "title": "公司統一排特休或把病假改特休可以嗎？勞基法排休權、協商與年度結算"
+  },
+  "/zh-hant/columns/baby-taiwan-nationality-birth-registration": {
+    "description": "孩子出生時父或母為中華民國國民，依國籍法第2條具有我國國籍，戶籍仍須另外辦理。在台灣出生，至遲應於出生後60日內辦理出生登記；在海外出生，則是取得定居文件後辦理初設戶籍。若父母未婚或認領尚未辦妥，申請護照前要先釐清如何證明親子關係。",
+    "title": "孩子有台灣父母就有戶籍嗎？國籍認定、出生登記、定居與初設戶籍差異"
+  },
+  "/zh-hant/columns/cash-investment-courier-receipt-fraud-taiwan": {
+    "description": "把現金交給自稱投資公司專員的人，即使對方簽了收據，也要查他有沒有權代表公司收款。民事訴訟法第358條處理私文書的真偽，收據確實出自簽名人，仍不足以證明投資標的存在。每次面交的日期、金額，可以和約定見面的訊息、群組裡確認收款的紀錄逐一核對。"
+  },
+  "/zh-hant/columns/child-support-calculation-taiwan-court": {
+    "description": "子女扶養費要分開算兩件事：孩子每月合理需要多少，以及父母各自負擔多少。第1119條衡量需要與經濟能力、身分，第1115條第3項由同親等義務人依經濟能力分擔；第1116條之2明定離婚不影響扶養義務，未同住的一方仍要負擔。查到平均消費支出，還不能直接得出每月應匯的金額。",
+    "title": "離婚後子女扶養費怎麼算？台灣法院看消費支出、父母分擔比例與逾期給付"
+  },
+  "/zh-hant/columns/child-surname-change-after-divorce": {
+    "description": "離婚後由母親單獨行使親權，也不會因此自動改從母姓。依民法第1059條，父母書面約定改姓在未成年階段以一次為限；他方不同意時，可依離婚等法定事由聲請法院審查是否符合子女利益。戶政登記依據是約定書或確定裁定，滿18歲後子女可自行決定改從父姓或母姓。",
+    "title": "離婚後讓孩子改從母姓：他方不同意時的民法第1059條裁定與戶政登記"
+  },
+  "/zh-hant/columns/child-taken-abroad-taiwan-parent-remedies": {
+    "description": "台灣不是海牙公約締約國，無從適用締約國間迅速返還兒童的程序。孩子仍在台灣時，可對已受理的親權事件，依家事事件法第85條聲請禁止出境的暫時處分；這類裁定一件准、一件駁，桃園那件法院准了。孩子已在國外，台灣裁定在當地是否承認，由當地法院決定。"
+  },
+  "/zh-hant/columns/closing-taiwan-subsidiary-branch-liquidation-tax-filings": {
+    "description": "營業人解散或廢止，應自事實發生之日起15日內申請註銷稅籍登記，而且要先繳清稅款或提供擔保。不論有無銷售額，仍須於註銷之日起15日內申報當期銷售額及應納稅額。當期決算應自核准文書發文日次日起45日內申報；清算所得於清算結束之日起30日內申報。"
+  },
+  "/zh-hant/columns/contractor-employee-status-control-work-taiwan": {
+    "description": "契約寫「承攬」，仍須把實際工作情形與契約內容一併判斷。打卡只是線索，還要看誰決定工作時間與方法、誰承擔經營風險，以及是否被納入公司分工。勞動部檢核表有25項特徵，不是勾到固定項數就能得到答案。勞務本身必須遵守的場所或紀律，不列入指揮監督因素。",
+    "title": "承攬契約下的打卡與工作指示：依勞動基準法與從屬性怎麼判斷勞工身分"
+  },
+  "/zh-hant/columns/coowned-house-court-partition-taiwan": {
+    "description": "房屋為分別共有時，共有人依民法第823條原則上可隨時請求分割，但仍受法令、使用目的及不分割約定限制。約定期限原則上最長五年，不動產契約另有管理約定時可達三十年。若共有人談不攏分割方法，任何一人都可請法院決定，起訴後也未必會變賣房屋。"
+  },
+  "/zh-hant/columns/criminal-confiscation-return-to-fraud-victims-taiwan": {
+    "description": "依刑事訴訟法第142條，扣押物沒有留存必要時，應由法院裁定或檢察官命令發還；是贓物且沒有第三人主張權利的，應發還被害人。好幾位被害人的錢混成一疊、分不出誰是誰時，發還條件不容易成立。沒收裁判確定後一年內，權利人得向執行檢察官聲請發還。",
+    "title": "詐騙案扣押款與沒收款如何發還被害人？聲請對象、一年期限與多人分錢"
+  },
+  "/zh-hant/columns/custom-goods-online-seven-day-cancellation-taiwan": {
+    "description": "網購主張客製化排除七日解除權，須符合依消費者要求製作的給付，且業者須依消保法第18條在訂約時清楚告知排除權利。商品頁可選顏色尺寸未必即屬客製化，應對照訂單、完整對話與確認稿；此規則限於通訊交易，成品不符約定及解除資訊未提供的期間規則，須分別處理。",
+    "title": "台灣網購寫著客製化不退貨就無七日解除權嗎？例外判斷與訂約告知義務"
+  },
+  "/zh-hant/columns/divorce-agreement-terms-before-signing": {
+    "description": "夫妻簽好離婚協議書，依民法第1050條，還要有兩人以上證人簽名並完成戶政登記，婚姻才會結束。登記前一方反悔，另一方無法單獨辦理。若還款約定不以離婚為條件，即使沒離成，也可能仍要履行。父母在協議寫下「互不請求」，也不會讓孩子失去受扶養的權利。",
+    "title": "簽離婚協議書前：離婚證人確認雙方真意、財產拋棄、反悔與未登記的效力"
+  },
+  "/zh-hant/columns/domestic-violence-protection-order-application-evidence": {
+    "description": "家庭暴力防治法第2條所稱的家庭暴力，是家庭成員間的身體、精神或經濟上騷擾、控制、脅迫或其他不法侵害；沒有被打，也可能落入定義。通常、暫時與緊急三種保護令，聲請的人、審理方式和可以命令的內容都不一樣。另說明驗傷、訊息與錄音，以及哪些違反會成立犯罪。",
+    "title": "家暴保護令怎麼聲請？通常、暫時與緊急保護令的差別、證據準備與效力"
+  },
+  "/zh-hant/columns/enforce-foreign-judgment-in-taiwan": {
+    "description": "持外國法院確定判決欲對債務人在台財產強制執行，不能直接查封扣押，須先檢視有無民事訴訟法第402條所定管轄權、送達與公序良俗等四項不承認事由，並另行取得台灣法院的執行許可判決。起訴前宜備齊判決確定與原訴訟送達資料，並留意訴訟期間防止財產移走的安排。",
+    "title": "外國法院確定判決如何在台灣強制執行？承認要件、第402條與資料準備"
+  },
+  "/zh-hant/columns/fake-customer-service-cancel-installment-atm-taiwan": {
+    "description": "自稱客服或銀行專員通知訂單誤設分期或重複扣款，要求操作ATM、網路銀行或無卡提款時，應先結束對話並回原購物App或官網查證。退款核對與授權新交易並不相同，簡訊用途不能用電話說法替換；若已照指示操作，向銀行說明具體動作並分開保存原訂單與交易紀錄。",
+    "title": "解除分期付款詐騙怎麼查證：假客服、ATM操作、簡訊用途與事後處理"
+  },
+  "/zh-hant/columns/fake-lawyer-scam-recovery-fee-taiwan": {
+    "description": "法務部律師查詢系統查得到姓名，不代表傳訊者就是本人，詐騙者可能捏造身分或冒用真律師名義與證書照片。委任追討詐騙款項前，應自行開啟系統核對證書字號、相片、事務所與地方律師公會，並以系統聯絡資料向事務所確認接洽人、委任範圍及收款對象，防範二次詐騙。"
+  },
+  "/zh-hant/columns/family-act-procedure-litigation-vs-non-contentious": {
+    "title": "家事訴訟與家事非訟的差別：家事事件法甲乙丙丁戊分類、管轄與裁判費"
+  },
+  "/zh-hant/columns/family-voice-impersonation-transfer-taiwan": {
+    "description": "親友傳來借錢的語音，就算聲音熟悉，帳號裡也留有過去的對話，仍要核對這次借款是否由本人提出。匯款前可撥打原本存好的電話，或透過既有管道向家人求證，再核對收款帳戶。若已匯款，可先通報，並分開保存原始語音、回撥結果與付款紀錄。"
+  },
+  "/zh-hant/columns/foreign-heir-taiwan-succession-law-land": {
+    "description": "涉外民事法律適用法第58條規定，繼承依被繼承人死亡時的本國法；中華民國國民依我國法應為繼承人者，得就中華民國境內遺產繼承。林地等土地不得移轉予外國人，因繼承取得者須在繼承登記完畢之日起3年內出售給我國國民。遺產稅未辦妥，地政事務所不會辦理登記。",
+    "title": "外國人繼承台灣不動產依哪一國法律？準據法但書、土地限制與繼承登記"
+  },
+  "/zh-hant/columns/foreigner-buy-sell-taiwan-real-estate-tax": {
+    "description": "依土地法第18條，外國人在我國取得土地權利，以我國人民在該國享有同樣權利為限。簽約前須向地政事務所確認互惠名單，並查明土地有無限制。買房時的契稅未必按契約價金計算。日後賣房的所得稅率，差在是不是稅務居住者，另有土地增值稅。",
+    "title": "外國人在台買賣房地的資格與稅負：互惠條件、契稅與出售所得稅率"
+  },
+  "/zh-hant/columns/foreigners-buying-property-in-taiwan": {
+    "description": "韓國、日本列在內政部完全平等互惠名單，美國則一州一州列明。住宅和辦公場所的用途限於自用、投資或公益，林地、漁地、水源地等七種土地不得移轉給外國人。預售屋自2023年7月1日起不得轉售給第三人，配偶、直系血親或二親等內旁系血親間的讓與另有例外。"
+  },
+  "/zh-hant/columns/fraud-complaint-filing-police-prosecutor-taiwan": {
+    "description": "打165後，須到派出所做完筆錄並拿到受（處）理案件證明單，才算完成報案。被害人可在筆錄表明要追究，也可直接向地檢署遞告訴狀。詐欺原則上不是告訴乃論，只報案、沒說要告，案子一樣會進入偵查。收到不起訴處分書後，只有告訴人能在十日內聲請再議。",
+    "title": "詐騙報案算提告嗎？165報案、派出所筆錄、告訴狀與不起訴再議差別"
+  },
+  "/zh-hant/columns/fraud-crime-prevention-act-2024-victims-taiwan": {
+    "description": "被告自白並自動繳交犯罪所得而減刑，不等於被害人拿回被騙金額。最高法院刑事大法庭2025年裁定，詐欺犯罪危害防制條例原第47條所稱犯罪所得指行為人實際取得的個人所得；該條於2026年1月23日修正生效前後減刑條件不同，被害人規定與業者義務亦須分開看。"
+  },
+  "/zh-hant/columns/fraud-induced-contract-rescission-one-year-taiwan": {
+    "description": "受詐欺而簽約，依民法第93條，應在發現詐欺後一年內撤銷意思表示。即使發現受騙還不到一年，距原意思表示已過十年，仍不得撤銷。依民法第116條，相對人確定時，撤銷須向該相對人表示。向警方報案無法代替撤銷通知，通知何時到達也會影響權利行使。"
+  },
+  "/zh-hant/columns/global-minimum-tax-pillar-two-taiwan-subsidiary": {
+    "description": "截至2026年10月7日，財政部、賦稅署資料沒有台灣已導入IIR、UTPR或QDMTT的內容。補充稅由母公司計算、在母國繳納，用的是台灣子公司的數字，並以台灣為單位計算。營利事業最低稅負現行徵收率為12%，調高至15%的草案未見行政院核定。",
+    "title": "全球最低稅負制下，母公司如何計算台灣有效稅率、何時須在母國補稅？"
+  },
+  "/zh-hant/columns/green-light-red-light-pedestrian-third-person": {
+    "description": "2020年臺南綠燈事故中，駕駛已讓過兩名闖紅燈行人，仍撞上第三人並造成重傷。法院認定看見前兩人時只減速、沒有暫停，注意力又往左移，漏看右前方行人。臺南高分院與最高法院的兩份裁判，討論了照明、注意方向、A柱主張與暫停讓行。"
+  },
+  "/zh-hant/columns/gym-closure-prepaid-installments-taiwan": {
+    "description": "健身房停業後仍收到帳單，先核對是按月授權扣款、一次刷卡分期，還是另有融資貸款或債權讓與。若原本按月授權扣款，業者已停業失聯，可保留終止通知及停業證明，向發卡銀行申請停扣。已經扣款卻未提供服務的部分，可另向發卡銀行提出爭議款申請。",
+    "title": "健身房停業後分期款能停嗎？信用卡停扣、爭議款、融資貸款與履約保障"
+  },
+  "/zh-hant/columns/handwritten-will-typed-print-signature-taiwan": {
+    "description": "用電腦打好遺囑再列印簽名，不符合民法第1190條的自書遺囑要件；自書遺囑須由本人親筆書寫全文、記明年、月、日並親自簽名，若有增減或塗改，還須註明處所與字數並另行簽名。不依法定方式原則上依第73條無效，打字文件能否用於其他遺囑方式則須另行核對程序。"
+  },
+  "/zh-hant/columns/hire-taiwan-lawyer-from-abroad": {
+    "description": "人在海外委任台灣律師，可先用法務部查詢系統核對證書字號、事務所及所屬地方律師公會。即使系統只列地方公會，依律師法，加入全國律師聯合會仍是執業要件。委任前可先談妥酬金如何計算；若涉及民事訴訟，還要確認法院文件由誰收受，以及在國外簽署的文件如何驗證。",
+    "title": "人在海外如何委任台灣律師？執業查核、酬金約定、訴訟代理與文件驗證"
+  },
+  "/zh-hant/columns/home-leak-defect-notice-repair-evidence-taiwan": {
+    "description": "交屋後才發現漏水，若屬賣方應負擔保責任的瑕疵，買方應即通知賣方。原因尚未查明時，可先說明漏水的位置和發現時間，附上照片，並保留通知與回覆紀錄。瑕疵擔保的解除或減價權利涉及通知後六個月及交付後五年的期限，還須核對瑕疵存在的時點與契約內容。"
+  },
+  "/zh-hant/columns/hong-kong-company-taiwan-investment-mainland-capital-thirty-percent-control": {
+    "description": "單憑香港登記，不能決定來台投資採用僑外程序。大陸地區人民、法人、團體或其他機構直接或間接持有股份或出資總額逾30%，或具控制能力時，在台投資不適用外國人投資條例。符合此定義而設立分公司，應申請許可；陸資投資人須於實行出資後二個月內申請審定投資額。",
+    "title": "香港公司來台灣投資的陸資認定：持股逾30%、控制能力與許可程序"
+  },
+  "/zh-hant/columns/hong-kong-company-taiwan-no-tax-treaty-withholding-service-article-25": {
+    "description": "截至2026年11月24日，財政部所得稅協定一覽表沒有列入香港。香港公司從台灣子公司取得股利，扣繳率是21%；收取權利金或台灣來源服務費，扣繳率是20%。沒有協定時，仍可依國內法檢視所得是不是中華民國來源、第25條第1項技術服務核准，以及分公司盈餘匯回是否免扣繳。"
+  },
+  "/zh-hant/columns/hong-kong-entrepreneur-taiwan-investment-residence-six-million-business-operations": {
+    "title": "香港創業者以新臺幣600萬元來台投資居留，住滿一年未必能定居"
+  },
+  "/zh-hant/columns/hong-kong-founder-taiwan-sole-proprietorship-vs-limited-company-tax-invoice": {
+    "description": "商號是獨資或合夥，沒有法人格，債務追到出資人；合夥財產不足時，各合夥人對不足之額負連帶責任。有限公司股東原則上只就出資額負責，但濫用法人地位、使公司負擔特定債務且清償顯有困難，情節重大而有必要時，仍要負責。商號有機會經核定為小規模營業人而免用統一發票。"
+  },
+  "/zh-hant/columns/inventory-loss-wage-prededuction-taiwan": {
+    "description": "公司盤點發現少了貨，如果員工適用勞基法，賠償責任、範圍或金額尚未確定，公司就不能先從工資扣款抵償。店裡短少多少貨，不能直接當成個別員工應賠的金額。即使員工簽過賠償條款，仍要核對這次扣款的依據。若扣的是績效獎金，還要看給付條件是否符合工資的定義。"
+  },
+  "/zh-hant/columns/issues": {
+    "description": "91APP公告的申請期限是2027年2月1日，正式通知須等品牌授權後才會發送。公司補償與個資法上的損害賠償要分開判斷。其他新聞涉及海外警方對人口販運的初步指控、強制險的死亡給付，以及接到未上市股票推銷電話時，可以先查哪些公司資料。",
+    "title": "台灣時事法律解析：從近期新聞看法律實務 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/columns/issues/91app-data-breach-compensation": {
+    "description": "收到91APP個資事件通知後，可從官網確認登記方式，申請期限是2027年2月1日。因這次事件遭詐騙而損失財物，可填財產損失補償表。沒有財產損失的個資損害另有表單。補償金額尚未確定，填表時要留意和解或免責條款，個資法上的損害賠償請求則須另外判斷。",
+    "title": "收到91APP個資事件通知怎麼登記補償？期限、表單差異與個資法求償"
+  },
+  "/zh-hant/columns/issues/bond-etf-securities-transaction-tax-suspension-expiry": {
+    "description": "被動式債券ETF停徵證交稅至2026年12月31日，槓桿型及反向型現在賣出仍要繳稅。行政院10月1日通過草案，擬將停徵延至2036年底並納入主動式債券ETF，已送立法院審議。若未延長，原適用停徵的債券ETF稅率回到千分之一，由證券經紀商代徵。",
+    "title": "哪些債券ETF暫停課徵證交稅？2026年底到期後的賣出稅率與修法進度"
+  },
+  "/zh-hant/columns/issues/family-office-outside-kaohsiung": {
+    "description": "簽署銀行家族辦公室顧問契約後，仍須確認遺囑、信託登記與公司通知是否完成。金管會2026年10月8日訂定規範，禁止銀行與合作第三方就同一服務重複收費，須揭露收費、權責分工與爭議處理，向合作機構分享客戶資料須先取得書面同意；跨境家庭另須核對準據法與程序。",
+    "title": "委託銀行家族辦公室後，遺囑與信託也完成了嗎？收費、權責與個資規範"
+  },
+  "/zh-hant/columns/issues/foreign-employee-stock-ownership-trust-company-transition": {
+    "description": "上市（櫃）、第一上市（櫃）公司及與其具有控制與從屬關係的企業，外籍員工可參加員工持股信託。信託業者須向上市（櫃）或第一上市（櫃）公司取得外籍員工的資格聲明書。外籍受益人的持股如原已列入本國籍員工持股信託，信託業者須在金管會10月15日令生效後一年內轉出。",
+    "title": "外籍員工持股信託開放：專戶開立、公司聲明書、一年內移轉與內部人限制"
+  },
+  "/zh-hant/columns/issues/investment-scam-victim-late-joining-courier-civil-claim": {
+    "title": "假投資被騙告面交車手為何敗訴？加入時點、道具鈔與共同侵權連帶賠償"
+  },
+  "/zh-hant/columns/issues/line-investment-group-teacher-unlicensed-advisory": {
+    "description": "收月費或獲利抽成，只要和股票分析意見或推介建議有對價關係，就可能屬證券投資顧問業務；替人判斷並下單，則是全權委託投資業務。兩種業務都要先取得主管機關許可，刑責落在經營的人身上。代操期間的帳面損失能不能求償，要看個案事實與因果關係。",
+    "title": "LINE群組收費報明牌或代操股票，未經許可有何刑責？會員費能要回嗎？"
+  },
+  "/zh-hant/columns/issues/manila-taiwanese-scam-human-trafficking": {
+    "description": "人口販運防制法第44條規定，在中華民國領域外犯第29至34條之罪，也適用本法。第2條所稱人口販運，須基於剝削意圖或故意，並具備法定不法手段與不法作為；未滿18歲者不以不法手段為必要。海外警方的初步指控並非有罪判決，外國判決與台灣刑的執行要分開。",
+    "title": "海外被控拘禁員工逼迫詐騙，台灣也能追訴嗎？人口販運防制法境外適用"
+  },
+  "/zh-hant/columns/issues/marriage-leave-fourteen-days-employer-subsidy": {
+    "description": "2026年10月1日起，勞工婚假由8天增為14天，工資照給。新增6天的工資由政府全額補助，雇主先給付工資再申請，方式以勞動部、勞保局公開說明為準，申請期限從給付工資之日起算。生效前已登記結婚者，要看8天是否請完、請假期間是否已過。"
+  },
+  "/zh-hant/columns/issues/tainan-drunk-driving-hit-and-run-compensation": {
+    "description": "家人遭酒駕或無照駕駛撞死，可先確認肇事車輛是否投保強制險。酒精濃度超過法定標準或有法定無照駕駛等情形，保險人仍應先給付，再於給付範圍內向被保險人求償。2026年7月起死亡給付為300萬元，符合文件要件可申請暫付150萬元。若車輛未投保或無法查究，可核對特別補償基金的補償條件。",
+    "title": "酒駕或無照撞死人強制險能申請嗎？死亡給付、請求順位與特別補償基金"
+  },
+  "/zh-hant/columns/issues/taiwan-clinic-self-pay-professional-income-tax": {
+    "description": "臺北國稅局所稱逃漏診所收入逾千萬元，指的是收入，不是稅額或罰鍰。減除必要成本費用後，核定的是負責人漏報的執行業務所得，收入不能直接當成所得。自動補報、補繳要免罰，須符合全部要件。漏報或短報如何處罰，仍要看所得稅法第110條與申報狀態。"
+  },
+  "/zh-hant/columns/issues/taiwan-cross-border-surveillance-current-law-proposed-amendment": {
+    "title": "受境外敵對勢力指示跟監擬納入反滲透法，徵信業接案如何適用個資法？"
+  },
+  "/zh-hant/columns/issues/taiwan-fraud-act-article-50-lifestyle-sentencing-before-compensation": {
+    "title": "詐欺被告還沒賠清就有高額消費，法院依詐欺條例第50條如何量刑？"
+  },
+  "/zh-hant/columns/issues/taiwan-mainland-travel-permission-family-company": {
+    "title": "台灣人赴中國大陸要辦許可嗎？公司派員、返台通報與家人失聯找海基會"
+  },
+  "/zh-hant/columns/issues/taiwan-offshore-crypto-perpetual-liquidation-loss-income-tax": {
+    "description": "幣安熱錢包遭駭後幣價急跌，其承諾承擔的是被盜資金損失，不含槓桿合約遭強制平倉的交易虧損。台灣個人報稅時，這筆虧損能否扣抵，要看是否屬財產交易損失與海外所得，且海外虧損僅能抵海外獲利；財政部公開課稅說明只談到買賣虛擬通貨，未直接處理永續合約。",
+    "title": "海外加密貨幣合約被強平，虧損報稅抵得掉嗎？海外所得與財產交易"
+  },
+  "/zh-hant/columns/issues/taiwan-police-interrogation-recording-no-audio-acquittal": {
+    "description": "依刑事訴訟法第100條之1及第100條之2，警詢原則上應全程連續錄音，必要時全程連續錄影，除非兼具急迫情況並經筆錄記明。台中地院審理菸彈製毒案因警詢錄影無聲認定相關筆錄無證據能力，且其餘證據不足而判一審無罪，檢方仍可上訴；聲請調查錄音須連結具體爭點。",
+    "title": "警詢錄影無聲筆錄有證據能力嗎？刑事訴訟法第100條之1全程錄音義務"
+  },
+  "/zh-hant/columns/issues/taiwan-public-facility-reserved-land-value-tax-exemption-deadline": {
+    "description": "公設保留地要未作任何使用，且與使用中的土地隔離，土地稅法第19條才免徵地價稅。臺北市一名地主繳清2025年地價稅16萬776元後，以土地未使用申請退稅。訴願會認為免稅須在法定期限內申請，逾期不能退還已繳稅款，因此駁回訴願。"
+  },
+  "/zh-hant/columns/issues/twca-tls-certificate-replacement-electronic-signature-scope": {
+    "description": "TWCA部分TLS憑證的有效隨機數只有24位元，未達64位元以上。原中繼憑證須在2026年11月6日零時前廢止，網站應在廢止前完成更換並安裝完整憑證鏈，逾期瀏覽可能出現安全性警示。公開資料沒有認定電子契約因此無效，也不能只因名稱相近就套用到數位簽章。",
+    "title": "TWCA部分TLS憑證須在11月6日前更換，會影響電子契約效力嗎？"
+  },
+  "/zh-hant/columns/issues/unlisted-shares-pre-ipo-phone-sales-fraud": {
+    "description": "電話或LINE推銷未上市股票，常說公司即將上市。證券交易法第44條規定，非證券商不得經營證券業務；第20條禁止有價證券買賣有虛偽、詐欺或足致他人誤信的行為。可先問對方能否賣股、公司是否在走上市程序；被騙後先整理匯款紀錄與對話。",
+    "title": "電話說快上市的未上市股票：誰能賣、上市程序怎麼查、被騙後先做什麼"
+  },
+  "/zh-hant/columns/issues/using-unregistered-offshore-crypto-exchange-taiwan-law": {
+    "description": "單純在幣安開戶、買賣虛擬資產，不構成洗錢防制法第6條的犯罪。該條處罰未完成洗錢防制登記就提供虛擬資產服務的業者或人員。使用境外未登記平台，遇到爭議時少了國內監督管理這一層保障。如果替他人換幣，自己也可能成為提供虛擬資產服務的人。"
+  },
+  "/zh-hant/columns/issues/vote-buying-voter-accepted-meal-trip": {
+    "description": "吃過疑似賄選的餐會、接受免費服務或跟過招待旅遊，條文並沒有直接說就是犯罪。若構成刑法第143條，選罷法第111條規定犯罪後三個月內自首免除其刑，超過三個月才自首則減輕或免除。請客者與收受者罪名不同，證人與被告的陳述權利也不一樣。"
+  },
+  "/zh-hant/columns/job-scam-payroll-account-atm-card-taiwan": {
+    "description": "為收取薪資提供銀行帳號，不需要把提款卡、密碼或驗證碼交給雇主。洗錢防制法第22條以帳戶控制權區分單純收款與交由他人支配，並設有例外與不同處罰條件。遇要求寄卡應先自行向公司及銀行查證；若卡片已寄出，應向銀行說明交出的資料，並保留求職與寄件紀錄。",
+    "title": "求職設定薪轉要求寄提款卡與密碼：帳戶控制權、洗錢防制法第22條責任"
+  },
+  "/zh-hant/columns/judicial-divorce-grounds-civil-code-1052": {
+    "description": "分居多年不會讓婚姻自動消滅，配偶不同意也不代表法院一定不能判離。適用台灣法時，法院須依民法第1052條判斷有無法定離婚事由；分居時間相同，仍要連同原因、聯繫與共同生活判斷。雙方有責時，能否請求不再以誰錯得比較多決定。唯一有責的一方，112年憲判字第4號留下空間。",
+    "title": "台灣裁判離婚事由與民法第1052條：分居、冷暴力與有責配偶離婚請求"
+  },
+  "/zh-hant/columns/korean-actor-drunk-driving-drinking-after-crash-taiwan-law": {
+    "description": "韓星李在龍被控撞車後再喝酒，否認有妨礙酒測的目的；截至2026年11月18日，案件仍在審理。台灣對汽機車駕駛在事故後、酒測前喝酒，設有新臺幣18萬元罰鍰及吊銷駕照，再犯與牌照另有處分。這項行政處罰，和駕車當時是否構成刑事酒駕，仍須分別判斷。",
+    "title": "撞車後再喝酒能躲酒駕嗎？從韓星李在龍案看台灣18萬元罰鍰與刑責"
+  },
+  "/zh-hant/columns/korean-national-dies-in-taiwan-inheritance-estate-tax": {
+    "description": "家人僅具韓國國籍而在台灣過世，繼承人與應繼分原則上依韓國法，不是台灣民法。有台灣籍配偶或子女時，在台遺產還要依台灣民法再算一次。遺產稅只課台灣境內財產，配偶扣除額用不上，扣除額也少很多，並要向臺北國稅局申報，不是高雄國稅局。",
+    "title": "韓國籍家人在台過世：繼承準據法、台灣遺產稅扣除額與臺北國稅局申報"
+  },
+  "/zh-hant/columns/land-registration-alert-property-fraud-taiwan": {
+    "description": "收到地籍異動即時通的收件通知，表示特定登記案件已進入地政機關程序，不當然代表房屋已過戶；寫異動完成時，仍須核對買賣、抵押權設定或書狀補給等登記原因。這項通知服務不會自動擋下登記，也不影響法律效力，遇有疑義應以通知查案號並向管轄地政事務所確認。"
+  },
+  "/zh-hant/columns/landlord-listing-stolen-fake-rental-deposit-taiwan": {
+    "description": "房客看到遭人盜用的房屋照片而付了訂金，能否向屋主求償，要看誰談租約、誰指示付款，以及屋主是否曾授權或讓人相信對方有代理權。房客可儘速通知銀行並向警方報案。屋主和房客應分別保存原始廣告、授權往來及付款紀錄。向591檢舉下架，無法決定誰該賠償。",
+    "title": "租屋照片遭盜用，訂金能向誰求償？屋主責任、向591檢舉與向警方報案"
+  },
+  "/zh-hant/columns/limited-company-shareholder-books-inspection-taiwan": {
+    "description": "依公司法第109條準用第48條，台灣有限公司非董事股東不因出資比例較小受限，也不限年度報表提出時，均得隨時行使監察權，質詢營業情形並查閱財產文件、帳簿與表冊。需影印或抄錄時官方說明要求公司配合；提出時可寫明期間、項目與方式，公司未安排則留下請求與回覆。"
+  },
+  "/zh-hant/columns/limited-company-shareholder-exit-transfer-taiwan": {
+    "description": "台灣國內有限公司股東協議轉讓出資時，一般股東須取得其他股東表決權過半數同意，董事則須取得三分之二以上同意。依公司法第102條，原則上每位股東各有一票，章程也可改採按出資比例分配。除了價款與登記，股東若曾替公司貸款作保，轉讓出資也不會自動解除保證。",
+    "title": "台灣有限公司股東轉讓出資要多少表決權同意？退出前的價款與銀行保證"
+  },
+  "/zh-hant/columns/marrying-taiwanese-national-registration-checklist": {
+    "description": "在台灣設有戶籍的國民與外籍伴侶結婚，要先分清婚姻在哪裡成立。在台結婚須有書面及二人以上證人簽名，並由雙方向戶政機關辦理登記。海外已有效成立的婚姻，證明若經駐外館處驗證並加註「符合行為地法」，可免附婚姻狀況證明。特定國家人士另有境外面談，婚後居留要分開看。"
+  },
+  "/zh-hant/columns/parent-capacity-guardianship-assistance-authority-taiwan": {
+    "description": "子女替父母保管印章、存摺或負責照顧生活，都不會因此取得處理父母全部財產的權限。代簽照護契約、提款或出售房屋前，要確認父母曾有效授權哪些事項，或法院選任的監護人能否代理。父母是否需要輔助或監護宣告，要看他們理解及表達意思的能力，不能單憑疾病名稱判斷。"
+  },
+  "/zh-hant/columns/parent-home-gift-care-obligation-evidence-taiwan": {
+    "description": "父母把房屋贈與子女，並約定由子女負擔特定照顧義務，而子女沒有履行時，民法第412條第1項容許請求履行負擔或撤銷贈與。不能只憑親子關係或贈與者單方面的期待。須分清給了什麼、同意負擔什麼、哪一項沒做到，並可整理契約、訊息與履行紀錄；撤銷贈與與房屋返還要分開處理。",
+    "title": "子女受贈房屋後未履行約定的照顧義務，父母如何舉證並主張撤銷贈與？"
+  },
+  "/zh-hant/columns/presale-home-payee-developer-agent-taiwan": {
+    "description": "預售屋的賣方、代銷與收款戶名不同，名稱不一致不足以判定詐騙；有代銷或信託安排也不能省略查證。付款前應核對契約、代收授權與履約擔保的勾選，以及繳款通知的本戶、期別與帳戶。不能把「有銀行承作」一律理解為銀行保證交屋或退還全部房款。已到繳款日，不能只停繳而不處理。"
+  },
+  "/zh-hant/columns/private-loan-joint-guarantor-first-demand-taiwan": {
+    "description": "私人借款到期未還，有效約定連帶保證者可能在保證範圍內遭直接求償，無須先對借款人財產強制執行，未親自收到借款也不能單獨排除責任。普通保證依民法第745條雖得主張先訴抗辯權，第746條另列三種例外；責任金額、主債務人抗辯、原簽版本與代償權利均須核對。",
+    "title": "替親友私人借款簽連帶保證，債權人可直接求償嗎？先訴抗辯與代償範圍"
+  },
+  "/zh-hant/columns/promissory-note-enforcement-undisbursed-loan-taiwan": {
+    "description": "本票裁定准許強制執行，不代表法院已在這個程序認定借款確實交付；數額有爭執，仍須循訴訟處理。抗告應於裁定送達後10日的不變期間內，向原裁定法院提出，裁定印出的日期不能代替送達日期。偽造、變造與其他債權不存在的主張，停止執行的條件並不相同。",
+    "title": "未拿到借款，卻收到本票強制執行裁定：10日抗告與停止執行條件"
+  },
+  "/zh-hant/columns/provisional-order-during-divorce-custody-support": {
+    "title": "家事暫時處分能先定什麼？離婚期間暫定監護、會面交往、扶養費與要件"
+  },
+  "/zh-hant/columns/recovering-unpaid-invoices-from-taiwan-customers": {
+    "description": "買方是台灣公司未必適用台灣法，須先依涉外民事法律適用法確認準據法。若適用台灣法，商人、製造人供給商品的價款請求權時效為2年；寄存證信函後6個月內未起訴或聲請支付命令等，時效視為不中斷。支付命令另有3個月送達與20日異議期限，假扣押擔保則由法院決定。"
+  },
+  "/zh-hant/columns/remaining-property-distribution-calculation": {
+    "description": "適用台灣法定財產制的夫妻離婚時，依民法第1030條之1，各自列出應計入的婚後財產、扣掉債務，再由較少的一方向較多的一方請求差額的一半。繼承、無償取得及慰撫金原則上排除，法院也可能依法調整或免除分配額。房子不會自動變成一人一半。",
+    "title": "台灣離婚剩餘財產分配：婚前存款、房貸債務、基準日與離婚前轉出款項"
+  },
+  "/zh-hant/columns/remaining-property-distribution-overseas-assets": {
+    "description": "離婚時，海外存款或房屋能否列入剩餘財產分配，要先依涉外民事法律適用法第48條確認夫妻財產制的準據法。海外房屋還要看當地法律有無特別規定。在台灣聲請法院調查海外帳戶，若太晚提出，法院可能駁回聲請。即使海外資料尚未備齊，2年與5年的時效仍可能開始起算。",
+    "title": "離婚時配偶海外資產怎麼分？剩餘財產分配的準據法、舉證、保全與時效"
+  },
+  "/zh-hant/columns/rental-electricity-average-price-bill-taiwan": {
+    "description": "2024年7月15日起新簽的住宅租約適用租屋電費新制，舊約不溯及但雙方可同意改採，營業用租賃與自持台電帳單繳費則不適用。房東按度收費不得超過電費單當期每度平均電價，非按度計費另有每期總額上限；房客查核時須對上計費期間、分表起訖讀數與公用電費分攤。"
+  },
+  "/zh-hant/columns/rented-home-sale-lease-continuation-taiwan": {
+    "description": "房東賣房時，房屋已交付且房客占有中才移轉所有權，依民法第425條第1項原租約原則上對新屋主繼續存在，僅簽約未受領不能直接套用，須比對點交與移轉先後。未經公證且期限超過五年或未定期限的租約依第2項屬例外；若涉及抵押權拍賣，還要看法院如何處理租賃關係。"
+  },
+  "/zh-hant/columns/reserved-share-will-inheritance-dispute": {
+    "description": "繼承人少分或沒分到，不會單憑這件事使整份遺囑無效。特留分按應繼分計算，沒分到某項財產未必少於特留分。民法第1225條就不足部分扣減，要看向誰表示、期間從何時開始。家事調解可以談分配。截至2026年10月4日仍適用修正前第1223條，兄弟姊妹、祖父母的特留分是各自應繼分的三分之一。"
+  },
+  "/zh-hant/columns/romance-scam-loan-or-fraud-evidence-taiwan": {
+    "description": "網友借錢不還，不會自動變成詐欺；民法第474條的消費借貸與刑法第339條的詐欺取財也不互斥。要看付款之前對方說了什麼、是不是真的，以及是否因為相信才付錢。就借款原因和還款能力說謊，法院可能認定是施用詐術；報案時要帶的，是付款前的那幾句。",
+    "title": "網友借錢不還，什麼情況可能構成詐欺？借款原因、付款前的對話與提告"
+  },
+  "/zh-hant/columns/secondhand-concert-ticket-screenshot-taiwan": {
+    "description": "訂單截圖不能單獨證明賣家持有有效票券，曾有盜用訂單畫面或一圖向多人收款的情形，提供QR Code或證件照也不等於可轉讓。付款前應自行對照該場官方售票頁的發券、實名制與轉讓規定；原價轉售與能否入場是不同問題，已付款未交票時宜保留當時承諾內容。",
+    "title": "二手演唱會票只有訂單截圖能確認什麼？實名制、交票方式與官方轉讓規定"
+  },
+  "/zh-hant/columns/selling-shares-taiwan-company-securities-transaction-tax-agreements": {
+    "description": "外國母公司出售經銀行簽證的在台子公司股票，賣方負擔成交價千分之三證交稅，證券交易所得停止課徵所得稅。有限公司出資額、未發行股票或未經銀行簽證者，所得屬財產交易所得。截至2026年10月，股權價值一半以上是台灣房地時所得要課稅；房地合一另看持股過半、房地占50%以上。"
+  },
+  "/zh-hant/columns/separation-cohabitation-duty-taiwan": {
+    "description": "分居不當然免除家庭生活費用的分擔，請求方也不必先花光存款。最高法院裁定要求原法院重審並區分家庭生活費用與夫妻扶養要件，審酌分居原因、家務付出與支出用途；同居義務依民法第1001條另有正當理由例外，未離婚前也能處理家用，跨國配偶另須判斷準據法。"
+  },
+  "/zh-hant/columns/spouse-affair-evidence-damages-taiwan": {
+    "description": "釋字第791號於2020年5月29日宣告通姦罪違憲、即日起失效後，配偶外遇仍可能依民法第195條第3項請求賠償，但須證明不法侵害配偶身分法益且情節重大。住宿、對話與付款紀錄要能互相印證，精神慰撫金沒有按次計算的價目表。配偶的手機與行蹤仍有隱私界線，留作訴訟和公開給親友看用途不同。"
+  },
+  "/zh-hant/columns/taiwan-accident-assessment-secondary-cause-compensation-ratio": {
+    "description": "鑑定書把原告列為肇事次因，但主張原告應負三成責任的是被告。桃園地院比對道路標線、監視器影像與車速後，在這件機車碰撞案中認定被告應負全部過失責任。《車輛行車事故鑑定及覆議作業辦法》第8條並未替主因、次因訂出固定比例，賠償是否減少仍要看個案證據。"
+  },
+  "/zh-hant/columns/taiwan-accident-family-care-necessity-period": {
+    "description": "車禍後由家人無償照顧，傷者可以主張看護費，但仍須成立賠償責任，並說明需要協助的事項、實際由誰照顧，以及哪些日期、時段有需要。從加護病房到復健病房，照護需求會改變。全日、半日與家人接手的時段要分開記錄，醫療資料與照護紀錄要能互相核對。",
+    "title": "台灣車禍由家人無償照顧能請求看護費嗎？先分清照護需求、期間與紀錄"
+  },
+  "/zh-hant/columns/taiwan-accident-police-records": {
+    "description": "在台灣發生車禍，當事人在現場即可申請登記聯單。事故7日後可申請現場圖與現場照片，30日後可申請初步分析研判表。這些日期是最早可以提出申請的時間，實際領件日可能不同。警政署線上系統限當場已通知警方到場處理的傷亡案件，請他人代領時應附當事人的委託書。",
+    "title": "在台灣發生車禍，警方資料怎麼申請？聯單、現場圖、研判表與線上條件"
+  },
+  "/zh-hant/columns/taiwan-accident-stop-dialogue-hit-and-run-evidence": {
+    "description": "車禍後停車查看、談過幾句才各自離開，而且沒有報警，日後對方主張受傷，仍可能有肇事逃逸爭議。臺灣高等法院維持第一審無罪的判決，來自該案對監視器與陳述的判斷，不能當成談過、付過錢就能離開的通則。刑事判斷之外，現場仍有應做的事，事故後也可以依序留下紀錄。"
+  },
+  "/zh-hant/columns/taiwan-account-admonition-online-seller-payment-limits": {
+    "description": "網拍賣家因違反洗錢防制法第22條受警方告誡後，第三方支付業者撥付貨款，距交易請款日至少要有二十日，並非從出貨日起算。賣家每日收款上限為等值新臺幣二萬元，每月累計上限為等值新臺幣二十萬元。即使業者例外核准開立新帳號，賣家仍受相同限制。"
+  },
+  "/zh-hant/columns/taiwan-account-provider-scam-victim-civil-damages": {
+    "description": "帳戶持有人把提款卡和密碼交給他人，帳戶後來被詐團用來收款。即使檢察官不起訴，被害人仍可能依民法第184條、第185條請求連帶賠償。法院會另行判斷持有人有無故意或過失。2024年至2025年的四則判決中，有人被判賠，也有人免賠。"
+  },
+  "/zh-hant/columns/taiwan-agricultural-business-subsidy-eligibility-draft-2026": {
+    "title": "台灣農糧產製儲銷設施補助十月草案：增列商號、最高八成與金額上限"
+  },
+  "/zh-hant/columns/taiwan-ai-basic-act-semiconductor-factory-governance": {
+    "description": "晶圓廠若讓檢測系統直接放行產品，少了工程師確認的步驟，模型漏判就可能讓瑕疵品出貨。系統若還能下達停機指令，現場人員與設備也可能受影響。工廠要確認哪些規定適用於這套檢測系統，仍須看它在產線上的實際用途、主管機關的認定與相關產業規範。",
+    "title": "晶圓廠讓檢測系統直接放行產品，如何依產線用途判斷風險與適用規範？"
+  },
+  "/zh-hant/columns/taiwan-ai-development-model-data-code-rights": {
+    "description": "晶圓檢測系統的開發費付清後，另一廠區能否部署、接手廠商能否修改，仍要看授權。受著作權保護的委託成果若不屬受雇人的職務著作，依著作權法第12條，未約定歸屬時，出資人得在出資目的範圍內利用。第三方模型與軟體仍受各自的授權限制，交付哪些檔案也要另行約定。"
+  },
+  "/zh-hant/columns/taiwan-ai-inspection-contract-liability": {
+    "description": "契約若只寫 AI 檢測準確率承諾，未載明測試樣本、缺陷分類、漏檢與誤判指標、計算方式及測試環境，雙方未必約定同一性能。檢測失準後，重新訓練費用取決於原約定性能與使用範圍；停線求償還須說明原因、損失金額及契約限制，並算清賠償上限內究竟涵蓋哪些費用。",
+    "title": "晶圓廠的檢測模型漏判瑕疵，重訓費用由誰負擔、停線損失如何求償？"
+  },
+  "/zh-hant/columns/taiwan-ai-model-inspection-equipment-investment-tax-credit": {
+    "description": "模型授權、瑕疵辨識軟體、檢測機臺和整合服務可以一起採購，申請投資抵減時仍要分別說明買到了什麼。依產業創新條例第10條之1，須提出具一定效益的投資計畫，並經主管機關專案核准。事後把費用改名，補不出原本沒有的授權或交付事實。",
+    "title": "台灣 AI 採購申請投資抵減：產業創新條例第10條之1拆項與認列"
+  },
+  "/zh-hant/columns/taiwan-ai-project-unpaid-balance-delivery-evidence": {
+    "description": "模型開發案若屬承攬，依民法第505條，報酬原則上在工作交付時給付，無須交付的工作則在完成時給付。若概念驗證有獨立價金，可將該階段的工作與交付日期和後續量產部署分開核對。何時能請款，仍須看雙方約定的驗收結果、付款期限或其他條件是否已滿足。"
+  },
+  "/zh-hant/columns/taiwan-ai-server-gpu-export-order-contract-controls": {
+    "description": "AI伺服器已經收了訂金，出口許可仍在審查。契約只寫遵守出口管制，並不能決定交期延多久、倉儲費由誰負擔。法律也未因此自動給予賣方免責或扣款權。貨品若屬台灣戰略性高科技貨品，依貿易法第13條原則上須取得許可才能輸出，用途及最終使用人須據實申報。",
+    "title": "出口許可還沒下來，台灣 AI 伺服器的交期起算、訂金與改單如何處理"
+  },
+  "/zh-hant/columns/taiwan-ambulance-red-light-emergency-priority-negligence": {
+    "description": "民間救護車合法執行病危安寧返家勤務，開警示燈、鳴警笛通過紅燈仍被改判過失，定罪關鍵不在紅燈通過本身，而在未適當減速與採取必要安全措施。從地院無罪、高院106年度交上易字第353號改判到最高法院裁判，檢視優先通行權、路口注意義務及現行避讓規則與刑度。"
+  },
+  "/zh-hant/columns/taiwan-amusement-park-water-park-injury-liability-insurance": {
+    "description": "取得觀光遊樂業執照的遊樂園，門票或告示以「概不負責」排除故意或重大過失，屬不得記載事項，違反公告的條款無效。條款無效並不當然獲得賠償。設施安全性要由業者舉證；遊客自己有無過失、保險在什麼條件理賠，仍須逐項看。只寫輕過失不負責，由法院判斷是否顯失公平。",
+    "title": "遊樂園門票寫概不負責，受傷還能求償嗎？不得記載事項與安全性舉證"
+  },
+  "/zh-hant/columns/taiwan-apartment-ev-charger-common-area-judgment": {
+    "description": "住戶把充電箱裝在地下室車位後方牆面，沿天花板拉管線接到共用電箱。高雄高分院認定施工涉及共用部分，須依區分所有權人會議決議辦理；社區規約另要求加裝電線、電管須經管委會許可及電力公司安全檢查。住戶未先取得所需同意，法院維持拆除及回復原狀的判決。",
+    "title": "社區車位裝充電器為何被判拆除？管線使用共用部分須經誰同意才可施工"
+  },
+  "/zh-hant/columns/taiwan-apartment-guard-desk-parcel-loss-security-company-liability": {
+    "description": "管理室代收的包裹不見了，法律沒有一句話的答案。住戶可依民法第184條主張侵權，也可依第188條求償。櫃台的人可能是管委會自己請的、物業公司的員工，或保全公司派來的。誰該賠，仍要看由誰僱用、契約由誰簽名、管理室憑什麼代收。",
+    "title": "管理室代收包裹遺失找誰賠？要先看管委會、物業公司還是保全公司"
+  },
+  "/zh-hant/columns/taiwan-apartment-neighbor-secondhand-smoke-rules-remedies": {
+    "description": "電梯廂內全面禁菸，違反者可罰新臺幣2,000元以上10,000元以下。樓梯間與走廊沒有被條文點名，是否全面禁菸，要看是否屬於供公共使用的室內場所，或經主管機關公告指定。鄰居在自家陽台抽的菸，不在禁菸場所清單裡；樓梯間只貼標示，也不會因此依本法開罰。",
+    "title": "鄰居二手菸飄進家怎麼辦？電梯與陽台差異、管委會及民法第793條"
+  },
+  "/zh-hant/columns/taiwan-apartment-parking-space-common-area-exclusive-use-dispute": {
+    "description": "社區地下室的車位若是約定專用部分，法律上仍是共用部分，只是約定供特定區分所有權人使用。依公寓大廈管理條例第23條第2項，範圍及使用主體非經載明於規約者，不生效力。買賣契約寫了編號，仍要再對照登記簿與規約，確認這一格是什麼。",
+    "title": "社區地下室車位被占用或要重新抽籤，怎麼從登記簿與規約確認使用權？"
+  },
+  "/zh-hant/columns/taiwan-arc-first-application": {
+    "description": "持居留簽證入境並已取得居留許可者，須在入境次日起30日內向移民署申請外僑居留證ARC；在台改獲居留簽證，30日改從簽發日起算。已持有包含ARC功能的有效就業金卡等證件者，免另行申請。一般案件要備申請表、最近2年內照片、護照與居留簽證，及居留目的和現居住地證明。",
+    "title": "第一次申請台灣外僑居留證ARC：30日期限、應備文件、規費與領卡"
+  },
+  "/zh-hant/columns/taiwan-arc-renewal-changes-reentry": {
+    "description": "搬家或服務處所變更，須依入出國及移民法第31條於事實發生次日起30日內向移民署辦理登記，不能等ARC到期才辦。原居留原因持續時，一般延期於屆滿前3個月內申請；離職、畢業或依親關係改變可能涉及居留原因變更，換護照、遺失補發及出國返台亦各有應辦手續。",
+    "title": "台灣居留證ARC延期與地址變更：搬家、離職、換護照、遺失補發與返台"
+  },
+  "/zh-hant/columns/taiwan-borrowed-car-owner-driver-key-custody-liability": {
+    "description": "把車借給家人或朋友後發生事故，車登記在誰名下不能單獨決定賠償責任，未親自駕駛也不當然免責。民法第191條之2針對駕駛人，出借者與實際管理人是否要賠，須查交車、鑰匙保管行為有無過失及與損害關聯；車主、管理人與僱用人各有判斷依據，借車前後可保留相關資料。",
+    "title": "借車給家人朋友發生車禍誰要賠？車主、實際管理人、駕駛與僱用人責任"
+  },
+  "/zh-hant/columns/taiwan-bringing-dog-cat-import-quarantine-rabies": {
+    "description": "從日本等狂犬病非疫區帶犬貓回台，能適用非疫區規定的，限於飼養地與期間符合所列三種情形。韓國不在非疫區名單上，文件再齊全，原則上仍要到指定場所隔離檢疫7日。美國本土等名單以外的地區，同樣適用疫區規定。適用哪一種規定，以離開原所在國家、裝上運輸工具時的公告狀態為準。",
+    "title": "國外狗貓帶回台灣一定要隔離嗎？非疫區規定、晶片、疫苗與隔離7日"
+  },
+  "/zh-hant/columns/taiwan-broken-engagement-gifts-betrothal-money-return": {
+    "description": "退婚能否要回聘金與訂婚禮物，民法第979條之1未以誰毀婚為要件；婚約無效、解除或撤銷時，一方得請求返還贈與物。損害賠償則另問過失與第976條解除事由，無過失的一方得向有過失的他方請求因此所受損害，非財產上損害也得請求相當金額。兩邊的時效都是二年。",
+    "title": "退婚聘金和訂婚禮物要得回來嗎？民法返還要件、違約賠償與二年時效"
+  },
+  "/zh-hant/columns/taiwan-bus-stop-illegal-parking-no-contact-criminal-causation": {
+    "description": "違停罰單不能直接證明過失致死，刑事責任仍須排除合理懷疑。2017年中和公車站案中，計程車違停使公車只能停在左側，後方機車向左移動與大貨車碰撞，後座乘客死亡。地院與高院對騎士過失能否排除前方障礙的影響看法不同，高院改判有期徒刑1年2月。",
+    "title": "違停公車站沒撞到人仍判過失致死：從計程車案看預見可能性與因果關係"
+  },
+  "/zh-hant/columns/taiwan-bus-sudden-braking-passenger-carrier-liability": {
+    "description": "公車為避免碰撞急煞致乘客摔傷，即使車外未碰撞、鑑定也認司機無過失，乘客對客運公司的求償仍未必結束。臺北地院一件第一審民事判決將駕駛過失與運送契約責任分開判斷。別台車造成的事故不當然就是不可抗力。這份判決也不能推定所有急煞案件的結果。",
+    "title": "公車急煞乘客摔傷求償：司機無過失時客運公司運送契約責任與蒐證重點"
+  },
+  "/zh-hant/columns/taiwan-business-partnership-contract-profit-exit-joint-liability": {
+    "title": "和朋友合夥開店沒開公司：台灣民法出資、損益、連帶責任與退夥結算"
+  },
+  "/zh-hant/columns/taiwan-business-tax-vat-e-invoice-foreign-subsidiary": {
+    "description": "外商在台子公司採一般稅額計算時，2026年10月的營業稅率為5%，每兩個月於單月15日前申報。因銷售零稅率貨物或勞務，或因取得固定資產而溢付的稅額，由國稅局查明後退還。其餘溢付稅額原則上留抵；逾期未報且未逾30日者，每逾2日加徵1%滯報金。",
+    "title": "外商在台子公司營業稅：5%稅率、單月15日申報、零稅率與電子發票"
+  },
+  "/zh-hant/columns/taiwan-car-accident-work-loss-rest-note": {
+    "description": "診斷書寫「宜休養1個月」，可以說明休養需求。要請求車禍造成的工作損失，還得說明傷勢如何影響原本的職務、多久無法工作，以及這段期間少了多少收入。臺南地院一件小額案件中，原告提出診斷書及薪資單，但證據不足以認定薪資損失與事故有關，法院未准許32,000元的請求。"
+  },
+  "/zh-hant/columns/taiwan-car-door-opening-motorcycle-liability": {
+    "description": "車已停在停車格內，開門時若因過失造成機車騎士受傷，開門的人仍可能負賠償責任。依道路交通安全規則第112條第6項，車輛須先停妥，駕駛人或乘客開關車門時，都應注意行人及其他車輛並讓其先行。從車外開門上車也可能造成損害，賠償責任須依具體經過判斷。"
+  },
+  "/zh-hant/columns/taiwan-car-repair-cost-estimate-parts-depreciation": {
+    "description": "估價單列了哪些修理項目、開價多少，還要對照事故造成的損傷，才能判斷哪些費用有必要。基隆地院一件小額案件中，保險公司請求39,682元，法院認定修理項目合理，扣除零件折舊4,006元後，判准本金35,676元。車子還沒修，也可以提出證據說明必要的修復費用。",
+    "title": "車禍修車費要照估價單全賠嗎？從基隆地院判決看零件折舊、工資與單據"
+  },
+  "/zh-hant/columns/taiwan-car-repair-rental-cost-repair-period-evidence": {
+    "description": "車禍後租車代步，租車單能證明租了多久，合理的代步期間還要看用車需求與車廠工期。嘉義地院一案中，原告實際租車三個月，只請求一個月的租金。法院依車廠回覆，按二十八天工期計算賠償。另一起案件中，請求賠償的一方沒有實際租車，法院也未採認網站上的租車報價。"
+  },
+  "/zh-hant/columns/taiwan-cfc-overseas-subsidiary-tax": {
+    "description": "境外子公司尚未匯回盈餘，台灣營利事業符合要件且無例外時，仍須依所得稅法第43條之3認列CFC投資收益。是否構成CFC須看低稅負區、與關係人合計持股達50%或重大影響力，認列則按直接持股比率與期間計算。實質營運與微量豁免各有條件，申報並應留下可重算資料。"
+  },
+  "/zh-hant/columns/taiwan-chain-rear-end-first-impact-evidence": {
+    "description": "連環追撞後，中間車頭尾都有車損，仍要釐清它先撞前車，或是遭後車推撞才往前碰撞。同車道行駛時，除擬超越前車外，後車應與前車保持隨時可以煞停的距離。車損和最後停車位置不足以判斷撞擊順序，若有行車影像，可保留第一次接觸前後的完整片段。"
+  },
+  "/zh-hant/columns/taiwan-child-support-enforcement-cross-border": {
+    "description": "法院就子女扶養費作成的調解、和解或本案裁判，原則上可作為執行名義。有一期未付清，債權人可一併聲請執行未到期各期，但未到期部分僅得扣押各期到期後的薪資或其他繼續性給付債權。若要憑外國法院的確定判決執行對方在台灣的財產，須先經台灣法院判決許可執行。",
+    "title": "子女扶養費如何跨國追討？外國確定判決在台灣聲請強制執行的條件"
+  },
+  "/zh-hant/columns/taiwan-china-partner-technology-licensing-trade-secret-permit": {
+    "description": "授權專門技術、專利權或電腦程式著作財產權給大陸企業，依兩岸條例第35條須經經濟部許可。一般類未經許可，處5萬元以上2,500萬元以下罰鍰。客戶營業秘密未經授權或逾越範圍，且有不法利益或損害意圖，才依第13條之1處罰；另有意圖在大陸地區使用，才適用第13條之2。"
+  },
+  "/zh-hant/columns/taiwan-commercial-court-jurisdiction-threshold": {
+    "description": "自2026年10月1日起，部分商業訴訟的標的門檻降至新臺幣1,000萬元以上；有控制或從屬關係的非公開發行公司，資本額門檻由1億元降為3,000萬元以上。即使沒有這種關係，資本額達3,000萬元的非公開發行公司，股東會或董事會決議效力爭議亦可能由商業法院審理。",
+    "title": "2026年10月起商業法院管轄門檻調降：非公開發行公司哪些爭議納入"
+  },
+  "/zh-hant/columns/taiwan-commuting-accident-occupational-injury-insurance": {
+    "title": "上班途中車禍算職災嗎？台灣通勤職業傷害的四項條件與九種排除情形"
+  },
+  "/zh-hant/columns/taiwan-company-dissolution-liquidation": {
+    "description": "本國公司應於解散開始後15日內申請解散登記，但登記後仍須由清算人向法院聲報，完成收取債權、清償債務與處理稅捐。有限公司與股份有限公司的解散決議門檻與債權人公告規則各異；外國公司在臺分公司依公司法第378條申請廢止後，廢止前責任與債務仍不消滅。",
+    "title": "公司解散登記與清算程序：有限公司、股份有限公司及外國公司分公司廢止"
+  },
+  "/zh-hant/columns/taiwan-company-establishment-advanced-1": {
+    "description": "外國投資申請與台灣公司登記對所在地的資料要求不同，登記前須備妥租約、建物資料與所有權人同意，並查核土地使用分區、建築管理及餐飲等行業許可。地址未定如何準備、無居留證能否向銀行洽詢開戶、學經歷與預定事業不同及簽訂租約注意事項，皆應依程序提前規劃。"
+  },
+  "/zh-hant/columns/taiwan-company-establishment-advanced-2": {
+    "description": "韓國居住者設立台灣公司，向台灣法人匯出出資款前，須向外匯銀行辦理海外直接投資申報並獲受理。韓國銀行一般要求本人親自到行匯款，網路銀行或韓國親友代為匯款均不可行。公司若聘僱韓國人，工作許可由勞動部審查，要件也因預定職務而不同。",
+    "title": "台灣公司設立實務：韓國出資款匯款、籌備處轉正式戶、網銀與聘僱許可"
+  },
+  "/zh-hant/columns/taiwan-company-establishment-basics": {
+    "description": "外國企業在台灣設立子公司、分公司或代表人辦事處，能從事的業務與承擔債務的主體各有差異。分公司是外國公司的一部分，債務由外國公司承擔；代表人辦事處可從事聯絡、市場調查等活動。完成公司登記後，仍要分別確認行業許可，以及股東或經理人能否在台工作。"
+  },
+  "/zh-hant/columns/taiwan-company-liquidation-creditor-claim-notice": {
+    "description": "股份有限公司清算人就任後，依公司法第327條應公告至少三次，催告債權人於三個月內申報，逾期不申報者不列入清算；清算人明知的債權人不受此限，且應分別通知。三個月從哪天起算要看公告日期。名稱沒有「股份」的有限公司，不能直接套用這套規定。"
+  },
+  "/zh-hant/columns/taiwan-company-missed-cpa-audit-moea-filing-director-fines": {
+    "description": "公司沒在營業，臺北地院104年8月判決仍認為財報要會計師簽證，三位董事各收到1萬元罰鍰。決算應於年度終了後2個月內辦完，必要時得延長2個半月。未於年度終了後6個月內提請股東承認，處1萬元以上5萬元以下；未如期決算，處6萬元以上30萬元以下罰鍰。"
+  },
+  "/zh-hant/columns/taiwan-company-registered-address-virtual-office-home-registration": {
+    "description": "自宅或共享辦公室有可能作為登記地址，前提是公司有權使用該處，而且土地分區與建物用途容許預定的營業。公司法沒有把專用辦公室訂為住所要件。在臺北市，原租約允許分租或轉租時，送件要附上兩份契約。只借地址時，還要看實際營業地點。"
+  },
+  "/zh-hant/columns/taiwan-company-responsible-person-liability": {
+    "description": "公司法第23條規定，負責人違反忠實義務或善良管理人注意義務，致公司受損時，負損害賠償責任。執行業務違反法令致第三人受損時，應與公司負連帶賠償責任。公司不請求時，繼續六個月以上、持有已發行股份總數百分之一以上的股東，得依第214條以書面請求監察人起訴。",
+    "title": "公司法第23條負責人責任：忠實義務、對第三人連帶賠償與請求權時效"
+  },
+  "/zh-hant/columns/taiwan-company-setup-pitch-location": {
+    "description": "自2023年1月1日起，在台北市申請公司或商業設立、變更所在地或增列營業項目，都要先查詢營業場所是否符合土地使用分區及建築管理規定，並在申請登記時檢附符合規定的查詢結果。簽租約前，應先確認預定的營業項目能否在該地址、樓層及建物用途下經營。"
+  },
+  "/zh-hant/columns/taiwan-company-subsidiary-vs-branch": {
+    "description": "外國企業規劃在台長期經營，應先確認誰簽約、誰承擔債務，以及日後是否需要引進其他投資人。台灣子公司是獨立法人，分公司則是外國公司的一部分，本身沒有股東。兩種形式在籌資、盈餘匯回及退場程序上也有差異。若母公司在韓國，還要評估台韓所得稅協定及韓國的國外投資程序。",
+    "title": "外國企業進入台灣市場：子公司與分公司法人格、責任、稅務與退場比較"
+  },
+  "/zh-hant/columns/taiwan-complaint-only-offense-settlement-withdrawal-deadline": {
+    "title": "傷害案件簽和解書就結束了嗎？告訴乃論、撤回告訴期限與調解核定效力"
+  },
+  "/zh-hant/columns/taiwan-consignment-shop-secondhand-luxury-unpaid-proceeds-loss": {
+    "description": "二手精品寄賣多半屬於民法上的行紀。店家用自己的名義出售，低於委託人指定價時應補償差額，賣得更高時多出的利益歸委託人。只請店家保管、沒有要賣的，才是寄託。除契約或習慣另有安排外，買家未付款時，店家仍對委託人負直接履行的義務。",
+    "title": "二手精品寄賣後沒收到貨款，或商品在店裡遺失，可以向店家主張什麼？"
+  },
+  "/zh-hant/columns/taiwan-construction-subcontractor-fall-principal-contractor-liability": {
+    "title": "工地小包工人墜落職災：職災保險給付、雇主補償與原事業單位連帶責任"
+  },
+  "/zh-hant/columns/taiwan-contract-penalty-clause-reduction-civil-code-252-2026-judgments": {
+    "description": "契約約定的違約金不見得照數字付。最高法院115年9月指出，法院應先定性，再審酌是否過高、應否酌減。臺北地院同年5月強調，違約金是否過高，須由債務人主張並舉證。高等法院4月把分開記載的懲罰性違約金，依第252條從每日百分之一酌減為每日千分之一。"
+  },
+  "/zh-hant/columns/taiwan-copyright-employee-freelancer-work-ownership": {
+    "title": "台灣著作權法第11條、第12條：員工職務著作與外包出資聘人權利歸屬"
+  },
+  "/zh-hant/columns/taiwan-cosmetic-clinic-procedure-side-effects-prepaid-package-refund": {
+    "description": "衛福部表示美容醫學屬於醫療行為，雷射、肉毒桿菌素注射與玻尿酸填充，由醫師在診所或醫院施作。手術及侵入性檢查、治療，除情況緊急外，須說明並簽具同意書。病歷等紀錄可以申請複製。受傷能不能求償，與剩下堂數怎麼算，法律依據和程序並不相同。",
+    "title": "醫美療程副作用求償與預付套組退費：同意書、病歷及起訴前先調解"
+  },
+  "/zh-hant/columns/taiwan-cosmetics-market-entry-company-setup-pif-registration-legal-sales-guide": {
+    "description": "外國化粧品品牌可委由台灣業者進口及銷售，也可自行在台經營。要確認誰負輸入業者的責任，須看實際由誰進口，不能只看代理契約名稱。產品登錄與產品資訊檔案（PIF）各有規定，供貨前應依產品種類及實際進口、流通方式確認適用義務，並檢視標示與廣告內容。"
+  },
+  "/zh-hant/columns/taiwan-cpa-audit-tax-certification-bookkeeping": {
+    "title": "外商在台子公司何時需要會計師簽證：財報查核、營所稅簽證與記帳規定"
+  },
+  "/zh-hant/columns/taiwan-cram-school-language-course-withdrawal-refund": {
+    "description": "學生在實際開課日前向立案短期補習班申請退費，可取回當期約定費用的九成，剩下的一成超過一千元的部分也要退。開課後未達全期或總課程時數三分之一，退一半，達三分之一以上則可全數不退。以24,000元為例，開課當天臺北市仍退23,000元；上完第一堂，臺北市退16,800元。",
+    "title": "在短期補習班退班能拿回多少學費？開課前後的退費標準與臺北市規定"
+  },
+  "/zh-hant/columns/taiwan-criminal-accessory-civil-suit-fraud": {
+    "description": "詐騙被害人可在刑事起訴後、第二審辯論終結前，對被告及依民法負賠償責任的人提起附帶民事訴訟，請求回復損害；第一審辯論終結後到上訴前不能提起。法院認為不合法或無理由，應以判決駁回。假扣押保住的是以後的執行。暫免費用只及於條例定義的詐欺犯罪。",
+    "title": "詐騙被害人如何求償？台灣刑事附帶民事的提起時機、費用與假扣押"
+  },
+  "/zh-hant/columns/taiwan-criminal-appeal-twenty-days-third-instance-barred": {
+    "description": "刑事判決上訴期間為二十日，自判決送達翌日起算，向原審法院提出書狀，並按他造當事人人數附繕本；通常程序上訴高等法院未寫具體理由者，應於期間屆滿後二十日內補提。有些罪經第二審後不能上訴第三審。告訴人與被害人不能自己上訴，可以具備理由，請求檢察官上訴。"
+  },
+  "/zh-hant/columns/taiwan-criminal-exit-ban-foreign-defendant-temporary-travel": {
+    "description": "刑事案件的外籍被告遭限制出境、出海，依刑事訴訟法第93條之5，只有被告與辯護人可聲請撤銷或變更；配偶及一定親屬可獨立選任辯護人，雇主不在名單上。桃園地院曾准被告提出8萬元保證金後於指定期間出境，返臺後法院把保證金發還具保人。新北另一件也附保證金，具保人不同。",
+    "title": "外籍被告在台灣被限制出境想暫時回國：聲請人、具保人風險與法院考量"
+  },
+  "/zh-hant/columns/taiwan-criminal-first-judgment-appeal-summary": {
+    "description": "刑事上訴期間原則為判決送達後二十日，上訴狀交原審法院，並按他造當事人人數附繕本。簡易判決的第二審由地方法院合議庭審理，但法院依刑事訴訟法第451條之1的請求所作的科刑判決不得上訴。被害人可敘明理由請求檢察官上訴，應留意檢察官收到判決的日期。",
+    "title": "台灣刑事判決20日上訴期限：交原審法院、簡易判決與請求檢察官上訴"
+  },
+  "/zh-hant/columns/taiwan-criminal-settlement-withdraw-complaint": {
+    "description": "撤回刑事告訴沒有反悔期，依刑事訴訟法第238條，撤回告訴的人不得再行告訴，先撤告後若對方未付款仍須另看民事請求與執行。告訴乃論之罪可在第一審辯論終結前撤回，非告訴乃論之罪即使表示撤回也不生撤告效力；分期付款時間、和解書撤告文字與共犯效力皆須一併檢視。"
+  },
+  "/zh-hant/columns/taiwan-criminal-witness-summons-refuse-testimony": {
+    "description": "證人經合法傳喚無正當理由不到場，法院得裁定科處新臺幣3萬元以下罰鍰並得拘提。若與出國或住院時間衝突，應及早提出資料並確認期日是否變更。恐使自己或第180條第1項關係人受刑事追訴，可以拒絕證言；原因原則上要釋明，法院也可能命具結以代釋明。"
+  },
+  "/zh-hant/columns/taiwan-cross-border-counterfeit-purchase-customs-seizure": {
+    "description": "侵害商標權的物品不得進口，自己用也一樣。進口人自接獲通知起三個工作日內要提出無侵權證明；有正當理由可在屆滿前申請延長三個工作日，以一次為限。商標權人已提出侵權事證、進口人期限內未反證，且涉有違反第95條或第97條者，海關將全案移送司法機關。貨款能不能拿回，看民法和消費者保護法。",
+    "title": "跨境網購仿冒品被海關攔下怎麼辦？自用、轉賣刑責與向賣家退款依據"
+  },
+  "/zh-hant/columns/taiwan-cross-border-e-services-income-tax-foreign-platforms": {
+    "description": "境外電商在台沒有固定營業場所及營業代理人，台灣公司或機關團體支付屬我國來源收入的電子勞務報酬時，應按給付額扣繳20%。買方是個人，由境外業者在5月自行申報。線上廣告或線上遊戲賣給境內買受人，報酬屬我國來源收入，適用協定免扣繳則須提出申請。"
+  },
+  "/zh-hant/columns/taiwan-cross-border-separation-presumed-paternity": {
+    "description": "跨國分居後生子，須先依涉外民事法律適用法第51條按對應時點確認相關本國法，不能把分居日直接當成婚姻結束日。若受台灣民法第1063條婚生推定拘束，DNA鑑定不會自行取代否認之訴，受胎時點、起訴人以及不一定從DNA報告起算的知悉後二年期間都須分別確認。",
+    "title": "與外籍配偶分居生子，DNA能直接改變親子身分嗎？婚生推定與否認之訴"
+  },
+  "/zh-hant/columns/taiwan-crypto-exchange-account-fraud-control-warning-foreign-residents": {
+    "description": "虛擬資產交易所認定帳號疑似涉詐，可暫停提領與交易並通報警方。警方接獲通報後，應在20日內以公文通知繼續控管或解除。逾期未通知，交易所仍可繼續控管。若只是因聯防通報而圈存特定金額，警方在48小時內未通知列為警示，交易所就應解除圈存。",
+    "title": "帳號疑似涉詐：控管逾20日不自動解除，圈存48小時無警示即解除"
+  },
+  "/zh-hant/columns/taiwan-crypto-exchange-vasp-dispute": {
+    "description": "虛擬貨幣平台遲遲不讓提領時，可先保存餘額畫面與帳戶紀錄，再用簽約公司的全名和統一編號，核對金管會公布的洗錢防制登記資料。畫面上的餘額無法證明業者仍持有資產。能向誰追討、哪些財產可以保全，要看契約對象、帳戶條款及對方的財產，報案也不能取代民事請求。",
+    "title": "虛擬貨幣領不出來向誰追討？台灣VASP洗錢防制登記查詢與法律救濟"
+  },
+  "/zh-hant/columns/taiwan-crypto-tax-audit-letter-exchange-location-cost-basis": {
+    "description": "在台灣沒有住所的外籍配偶，一個課稅年度居留未滿183天就是非居住者，滿183天才是居住者，日數始日不計、末日計。配偶成為居住者後，合併申報是原則，只有分居可以各自申報。母國交易所賣幣若屬海外所得，併入家戶最低稅負，全戶合計達100萬元全數計入，未達就免計。",
+    "title": "外籍配偶在台未滿183天怎麼報稅？合併申報、單獨課稅與虛擬貨幣所得"
+  },
+  "/zh-hant/columns/taiwan-customer-data-breach-vendor-notification": {
+    "description": "依目前適用的個資法第12條，違反個資法致個資遭洩漏等侵害，應查明後以適當方式通知當事人。國發會函釋說明，網路零售平台與賣家都蒐集外洩資料時，即使尚未確認雙方違法責任，平台仍應查明事實並迅速通知。72小時是向誰通報，要看公司適用哪一套規則。"
+  },
+  "/zh-hant/columns/taiwan-defamation-public-insult-complaint": {
+    "description": "公然侮辱與誹謗都在刑法妨害名譽及信用罪章，須告訴乃論，應自知悉犯人之時起六個月內提出告訴。公然不以實際上已經共見共聞為必要。113年憲判字第3號指出，須依表意脈絡看是否故意貶損名譽，並已逾越一般人可合理忍受的範圍，再權衡名譽權與言論自由。"
+  },
+  "/zh-hant/columns/taiwan-deferred-prosecution-conditions-complainant": {
+    "description": "緩起訴期間從處分確定日起算，為一年以上、三年以下。檢察官可以命被告道歉；若命其賠償被害人或向公庫支付，須得到被告同意，這兩項並得作為民事強制執行名義。告訴人可在收到處分書後十日內聲請再議，但處分前同意過緩起訴的，不能聲請。"
+  },
+  "/zh-hant/columns/taiwan-deferred-prosecution-duties-revocation": {
+    "description": "一年至三年的緩起訴期間，依刑事訴訟法第253條之1自處分確定日起算，與法院緩刑不同。死刑、無期徒刑或最輕本刑三年以上有期徒刑之罪不能適用。賠償、繳款與義務勞務須經被告同意，並依處分書履行；違反指定事項可能遭撤銷。期滿仍可能有民事與行政問題。"
+  },
+  "/zh-hant/columns/taiwan-delayed-dementia-diagnosis-causation-helmet": {
+    "description": "失智診斷書日期在車禍後第七個月，肇事者抗辯被害人出院半年後才被診斷失智、與車禍無關。臺南地院2025年一審依住院紀錄認定，症狀在住院時就有，過失駕駛與失智有相當因果關係。被害人負四成過失，法院仍判未保強制險的採收機駕駛給付特別補償基金174萬8,230元。",
+    "title": "車禍半年後才診斷失智，住院紀錄如何影響臺南地院對因果關係的判斷？"
+  },
+  "/zh-hant/columns/taiwan-departure-income-tax-agent-article-72": {
+    "description": "外籍配偶於年度中廢止在台住所或居所而離境，夫妻同為居住者且另一方繼續住在台灣時，由留台配偶次年合併申報。所得稅法第72條第2項所定的納稅義務人，因特殊情形不能依限或自行申報納稅，經稽徵機關核准後，可委託居住在台灣的個人代理申報納稅。",
+    "title": "外籍配偶離台由誰報稅？留台合併申報、所得稅法第72條代理與出國限制"
+  },
+  "/zh-hant/columns/taiwan-detached-tire-delayed-treatment-criminal-injury-causation": {
+    "description": "台61線營業曳引車輪胎脫落，噴飛到對向車道，落地後滾動撞上小客車。駕駛當場說沒有受傷，六天後才就醫。一審認定對輪胎脫落有過失，但不足以證明傷害及因果關係，判無罪。二審取得醫院回函，將肋骨骨折的X光、回診、精神科診斷，以及車損和行車影像放在一起，改判有期徒刑四月。"
+  },
+  "/zh-hant/columns/taiwan-dividend-withholding-foreign-parent-tax-agreement-rates": {
+    "title": "台灣子公司分配股利給外國母公司：扣繳率21%、日韓協定上限10%"
+  },
+  "/zh-hant/columns/taiwan-divorce-lawsuit-qna": {
+    "description": "台灣的離婚程序包括兩願離婚登記、法院調解或和解，以及裁判離婚。涉及不同國家或地區時，要分別確認管轄權、準據法、外國離婚在台灣的效力及戶籍登記程序。有未成年子女的夫妻還要處理離婚後由誰行使親權、如何負擔扶養費，以及孩子與父母會面交往的安排。",
+    "title": "台灣離婚程序與涉外效力：兩願、調解與裁判離婚、財產分配、子女扶養"
+  },
+  "/zh-hant/columns/taiwan-dog-bite-owner-liability-civil-code-190": {
+    "description": "被狗咬傷，民法第190條由動物占有人負賠償責任；店員若只是受老闆指示管領，要找的是老闆那一方。占有人須證明已依動物種類及性質為相當注意的管束，或即使如此仍不免發生損害，才能免責。被害人負責證明咬傷、傷勢與損害金額。平常不咬人，只是一項參考。",
+    "title": "被別人的狗咬傷，向誰求償？民法第190條占有人責任與免責舉證"
+  },
+  "/zh-hant/columns/taiwan-double-yellow-uturn-dashcam-liability": {
+    "description": "分向限制線是雙黃實線，連續劃設處禁止跨線迴轉，打了方向燈，禁制仍在。到了允許迴轉的地點，依道路交通安全規則第106條第5款，仍須先暫停，顯示左轉燈光或手勢，看清沒有來往車輛，並注意行人通過。請保留完整原始影像，用來核對雙方對車輛動向的說法。"
+  },
+  "/zh-hant/columns/taiwan-drone-flying-rules-registration-privacy-fines": {
+    "description": "自然人所有、最大起飛重量250公克以上的空拍機，應向民航局註冊，並在機身標明註冊號碼；政府機關、學校或法人所有的也要註冊。建築物外開放空間的飛航，大部分規定不分重量。政府機關、學校或法人的機器沒有重量門檻，一律要有專業操作證才能飛。",
+    "title": "空拍機飛之前：250公克註冊門檻、操作證、夜間與人群上空禁飛"
+  },
+  "/zh-hant/columns/taiwan-drug-driving-vehicle-owner-passenger-confiscation": {
+    "description": "借車人毒駕時，車主罰鍰、車輛沒入與乘客責任須分別核對。依道路交通管理處罰條例第35條，第7項須車主明知卻未制止才處罰，第9項沒入條文未放入明知文字，第三人車主故意或重大過失亦涉行政罰法；成年乘客罰鍰另有例外與反證問題，刑事責任也須另外判斷。",
+    "title": "台灣借機車給人後遇上毒駕：車主罰鍰、車輛沒入與成年乘客責任區分"
+  },
+  "/zh-hant/columns/taiwan-drunk-rider-death-fund-refund": {
+    "description": "強制險原則不問過失，但酒駕涉及法定例外。高雄地院2016年一審判決指出，騎士撞上未投保強制險的違停小貨車身亡，母親向特別補償基金領取100萬元；因刑案認定酒駕且血中酒精濃度達0.108%，法院認基金不負補償責任，判母親依不當得利返還本息。",
+    "title": "酒駕騎士撞違停貨車身亡：高雄地院判母親返還特別補償基金100萬元"
+  },
+  "/zh-hant/columns/taiwan-dry-cleaner-damaged-lost-clothing-compensation": {
+    "description": "洗衣單寫損壞概不負責，並不因此結束賠償。違反公告的定型化契約條款無效，應記載事項即使沒寫進契約，仍構成契約內容。嚴重縮水、變形到不適穿著，或變色嚴重到不願穿著，屬於毀損程度重大，視為滅失。有沒有購買發票，賠償的算法不同；逾期未領視為拋棄的條款，也在不得記載之列。",
+    "title": "洗衣店把衣服洗壞或遺失怎麼賠？經濟部洗衣定型化契約倍數與賠償上限"
+  },
+  "/zh-hant/columns/taiwan-dui-reach-beyond-drivers-seat": {
+    "description": "拒絕酒測的基本罰鍰是新臺幣18萬元，駕照吊銷，牌照吊扣2年。吐氣每公升達0.15毫克或血液達0.03%，不得駕車；初次違規機車罰1萬5千至9萬元、汽車3萬至12萬元。駕駛達到刑事門檻時，年滿18歲的同車乘客處6千至1萬5千元，70歲以上、心智障礙者及汽車運輸業乘客除外。"
+  },
+  "/zh-hant/columns/taiwan-employee-compensation-bonus-rsu-leaving-before-payout": {
+    "description": "員工酬勞發放前離職，能否領取要看公司分派辦法、工作規則及個別契約。雇主稱獎金是恩惠性給與時，仍要看這筆錢是否為工作的報酬。勞工若能證明是基於勞動關係從雇主領到這筆錢，依勞動事件法第37條，法院就推定它是工作的報酬，雇主可舉反證。"
+  },
+  "/zh-hant/columns/taiwan-employment-gold-card": {
+    "description": "外國特定專業人才不必先被聘用，得逕向內政部移民署申請就業金卡。一卡把工作許可、居留簽證、外僑居留證與重入國許可合在一起，資格依政府公布的各專業領域標準審查。金卡延期和延期居留、家屬申請、永久居留要分開看。薪資所得稅減免適用另一套規定，兩項申請須分別辦理。",
+    "title": "台灣就業金卡由申請人自行送件：專業領域、效期延期、家屬與租稅規定"
+  },
+  "/zh-hant/columns/taiwan-engineer-leaving-job-trade-secret-risk": {
+    "title": "工程師離職前列印文件的風險：競業禁止期滿後營業秘密法第11條仍可能適用"
+  },
+  "/zh-hant/columns/taiwan-equal-road-uncontrolled-intersection-dashcam": {
+    "description": "無號誌且無人員指揮的交岔路口，依道路交通安全規則第102條第1項第2款須依序比幹支線、進入路口的車道數及轉彎方向，前述條件相同且同為直行或轉彎時，才由左方車暫停讓右方車先行。轉彎專用等車道亦計入車道數，壅塞時改採交互通行，雙方仍須履行減速注意義務。",
+    "title": "無號誌路口同車道數直行碰撞誰先停？左方讓右方、車道計算與壅塞例外"
+  },
+  "/zh-hant/columns/taiwan-equipment-installation-project-tax-permanent-establishment": {
+    "description": "國外總機構直接賣貨物給台灣客戶，按一般國際貿易認定。安裝、試車及訓練全部在台灣進行並完成的，報酬屬中華民國來源所得。在台沒有固定營業場所及營業代理人時，買方按給付額扣繳20%。經核准適用所得稅法第25條，且沒有分支機構及營業代理人的，換算是收入的3%。",
+    "title": "向國外設備商買設備並請對方來台安裝：扣繳、營業稅與6個月常設機構"
+  },
+  "/zh-hant/columns/taiwan-estate-tax-2026-amendment-gifts-before-death": {
+    "title": "2026年遺產稅修法：死亡前二年內贈與配偶或繼承人的財產如何課稅"
+  },
+  "/zh-hant/columns/taiwan-estate-tax-foreign-decedent": {
+    "description": "親人在海外過世而留下台灣的房子、存款或股份，向外國稅務機關申報，不能代替台灣的遺產稅申報。非中華民國國民，原則上只就境內遺產課稅。若在死亡前二年內自願喪失中華民國國籍，仍按國民規定課稅。亡者是國民時，是否經常居住境內，會影響課稅範圍、扣除額與申報機關。",
+    "title": "人在海外過世時，台灣的遺產稅怎麼課：國籍、經常居住與申報機關"
+  },
+  "/zh-hant/columns/taiwan-estate-tax-listed-shares-closing-price-valuation": {
+    "title": "台灣遺產稅上市股票估價：死亡日收盤價、美股日股與國外稅額扣抵條件"
+  },
+  "/zh-hant/columns/taiwan-factory-vision-ai-worker-personal-data": {
+    "description": "工安影像若被用來評分，系統把交接時間誤算成離席，就可能影響員工考核。依個資法第11條，資料正確性有爭議時，原則上應停止處理或利用，符合例外且註明爭議才可續用。分數若用於招募或員工待遇，雇主仍須遵守就業服務法第5條，不得要求非就業所需的隱私資料。",
+    "title": "工安影像變成員工考核分數之後：個資更正、外部處理與保存的理由"
+  },
+  "/zh-hant/columns/taiwan-fake-trading-platform-withdrawal-fee-payouts-account-trace": {
+    "description": "假平台要先繳洗錢審查費、保證金或稅金才能出金，這些和每一筆入金都要寫進切結，只報第一筆，後面幾筆就少了圈存依據。同一案件各機構圈存總額，以警方通報金額或民眾切結金額為上限。自己的帳戶被圈存時，找原通報警示的警察機關，銀行只在必要時協助。",
+    "title": "假投資平台要求出金審查費：切結圈存上限、小額出金風險與USDT追查"
+  },
+  "/zh-hant/columns/taiwan-fine-conversion-community-service-execution": {
+    "description": "判決主文若載明易科罰金折算標準，執行時能否繳款代替入監，仍要向地檢署辦理，由檢察官審酌。刑法第41條須同時符合最重本刑五年以下，且宣告刑為六個月以下有期徒刑或拘役。數罪均得易科罰金或易服社會勞動時，應執行刑超過六個月仍可能適用。不服執行檢察官的決定，得向法院聲明異議。",
+    "title": "判六個月以下都能易科罰金嗎？台灣刑法第41條要件、社會勞動與異議"
+  },
+  "/zh-hant/columns/taiwan-flashing-red-yellow-intersection-liability": {
+    "description": "支線道閃紅車應減速接近，先停讓幹線道車，認為安全後才續行；閃黃車雖優先通行，仍應減速接近並注意安全。未減速或超速且與事故有因果關係，仍可能負刑事或民事責任，不能只因碰撞就認定有責。誰是幹線道須看實際燈號。彰化簡易庭認閃黃小貨車有三成過失，原告之訴仍遭駁回。",
+    "title": "台灣閃紅、閃黃路口車禍責任：幹線道車優先通行，為何仍可能有過失？"
+  },
+  "/zh-hant/columns/taiwan-flying-object-truck-origin-dashcam-evidence": {
+    "description": "臺南案行車紀錄器拍到黑色物品從大貨車右後輪旁飛出並在路面彈跳，其後鐵片擊中後車引擎蓋。法院從出現位置推認鐵片來自前車，判給後車車主新臺幣90,591元，但未認定是貨物或裝載違規。新竹案雖錄到撞擊聲，卻無法辨識撞擊物，也無法排除路面石頭彈起。兩案差在能否支持物品來自前車。",
+    "title": "行車紀錄器能證明飛來物來自前車嗎？臺南與新竹兩案求償結果為何不同"
+  },
+  "/zh-hant/columns/taiwan-food-delivery-platform-restaurant-contract": {
+    "description": "外送合作不能只看抽成。商品是否含稅、平臺補貼有沒有算進佣金、折扣由誰負擔，都會改變店家實收。自2026年7月21日起，平臺須在契約成立後七日內把書面或電子契約交給合作商家。訂單、退款與貨款紀錄至少保存二年。經濟部契約範本供訂約參考，七日交付與法定紀錄保存不因未採範本而消失。"
+  },
+  "/zh-hant/columns/taiwan-foreign-company-cyber-incident-personal-data-scope": {
+    "description": "外商台灣據點遭駭，總公司仍在調查時，台灣據點可先核對何時得知事故、哪些資料可能外洩。誰應通知當事人，要看子公司或分公司的實際業務，以及由誰持有、處理資料。依個資法第29條，非公務機關違法侵害個資時，如能證明自己沒有故意或過失，可免負賠償責任。"
+  },
+  "/zh-hant/columns/taiwan-foreign-debt-lawsuit-without-foreign-judgment-governing-law": {
+    "title": "澳門借款不必先拿當地判決，也能在台灣起訴：準據法及公序良俗審查"
+  },
+  "/zh-hant/columns/taiwan-foreign-default-judgment-enforcement-defendant-service-defense": {
+    "description": "外國確定的缺席判決，須無民事訴訟法第402條各款情形並經台灣法院判決許可，才得強制執行。被告未應訴時，爭點在開始訴訟的通知或命令是否已於相當時期在該國合法送達，或依中華民國法律協助送達。收到起訴狀後，可核對管轄法院、附件與外國送達紀錄準備答辯。",
+    "title": "外國缺席判決要在台灣執行，被告如何查明起訴文件的送達與判決是否確定？"
+  },
+  "/zh-hant/columns/taiwan-foreign-employee-labor-insurance-pension-leaving-taiwan": {
+    "description": "工作結束回國後，已繳的勞保費不會退還，原有年資仍可在符合條件後用來請領老年給付。適用勞退新制的人，個人專戶的本金和收益會保留，通常滿60歲才能領。人在國外，符合各自條件後可以分別寄件申請。適用舊制而工作幾年就辭職的，通常領不到退休金。",
+    "title": "外籍員工離開台灣後，勞保老年給付與勞退個人專戶要分別怎麼請領"
+  },
+  "/zh-hant/columns/taiwan-foreign-employer-labor-dispute-strike": {
+    "description": "工會要求未來加薪，和員工追討已約定的工資，適用的罷工規定不同。勞資爭議處理法第53條原則上禁止因權利事項爭議而罷工。工會宣告罷工，原則上須先經調解不成立，也須透過會員直接、無記名投票，取得全體會員過半數同意。即使投票通過，仍須留意其他罷工限制。"
+  },
+  "/zh-hant/columns/taiwan-foreign-freelancer-contractor-worker-status-work-permit": {
+    "description": "補習班、翻譯社以承攬或委任找外籍人士，契約名稱擋不住勞動契約與工作的認定。未經許可不得工作，雇主也不得聘僱未經許可的外國人。違反者依就業服務法第63條處新臺幣15萬元以上75萬元以下罰鍰；五年內再違反，可處三年以下有期徒刑、拘役或科或併科120萬元以下罰金。",
+    "title": "補習班與翻譯社找外師或外籍譯者簽承攬：從屬性認定與就業服務法罰則"
+  },
+  "/zh-hant/columns/taiwan-foreign-household-helper-caregiver-hiring-employer-duties-dependents": {
+    "description": "自2026年4月13日起，有未滿12歲子女可以申請外籍家庭幫傭，這次沒有同步放寬家庭看護。本國家庭要有未滿12歲子女，或有75歲以上直系血親尊親屬、繼父母、配偶的父母，並依附表一累計達4點。與雇主不同戶籍，或已用來申請家庭看護、家庭看護技術工作，或已列計家庭幫傭，都不能重複計算。"
+  },
+  "/zh-hant/columns/taiwan-foreign-manager-overtime-exemption-150000-supervisor-rule": {
+    "description": "勞動基準法沒有依職稱免除加班費的例外。外籍主管要另行約定工時，須先對照勞動部核定公告的第84條之1項目，再談約定書與核備；沒有核備，回到一般規定。不分行業的那一項，監督管理人員與每月工資新臺幣15萬元以上缺一不可。行業別主管項目不寫金額。延攬法沒有另開工時例外。",
+    "title": "外籍主管適用責任制都要月薪15萬元嗎？公告職務、書面約定與核備"
+  },
+  "/zh-hant/columns/taiwan-foreign-spouse-residence": {
+    "description": "與台灣有戶籍國民辦妥結婚登記，外籍配偶不會自動取得居留資格，仍須依所在地與現有身分申請居留簽證、外僑居留證（ARC）或變更事由。持證能否工作、居留延期、配偶死亡或離婚後能否續留、大陸戶籍配偶適用差異及永久居留，應依各自適用法規與移民署說明確認。"
+  },
+  "/zh-hant/columns/taiwan-foreign-spouse-residence-expired-in-prison-release-detention-reapply": {
+    "description": "外籍配偶經判處一年有期徒刑以上確定，除過失犯罪或宣告緩刑外，移民署撤銷或廢止居留許可，並註銷外僑居留證；條文沒有用「得」。刑期較短時，曾有犯罪紀錄只是移民署得撤銷或廢止。出監若遭收容，配偶可在暫予收容期間提出異議。逾期居留罰鍰得因特殊事由減免，但服刑算不算，條文沒有寫。"
+  },
+  "/zh-hant/columns/taiwan-foreign-stepchild-adoption-parent-consent": {
+    "description": "想收養外籍配偶的未成年子女，依涉外民事法律適用法第54條須分別符合收養人與孩子的本國法。就台灣民法第1076條之1而言，單獨親權或同住均不直接代替父母同意，且同意書不能取代法院認可；未獲同意仍須分辨法定例外及法院調查途徑，不願意並不等於不能。"
+  },
+  "/zh-hant/columns/taiwan-foreign-student-part-time-work-permit-hours": {
+    "description": "在台灣就讀公立或已立案私立大專校院的外國留學生，寒暑假以外每週打工最多二十小時。需要工讀許可的學生須在工作前自行申請，許可最長一年。外僑居留證本身不能取代工作許可。至於無償幫忙或實習是否算工作，不能單憑有沒有領報酬判斷。",
+    "title": "外國留學生在台打工如何申請工作許可？哪些學生適用每週二十小時上限"
+  },
+  "/zh-hant/columns/taiwan-foreign-worker-change-employer-without-consent-separation-document": {
+    "description": "就業服務法第53條規定，聘僱許可期間轉換雇主，由新雇主申請許可並附離職證明文件，條文沒有寫原雇主同意。勞動契約終止時，勞工請求服務證明書，雇主不得拒絕；該證明能否充當離職證明，條文沒有明定。移工在許可期間內轉換，要看第59條。持就業金卡者換工作，不需要新雇主再申請聘僱許可。",
+    "title": "台灣外籍員工轉換雇主：離職證明、服務證明書與就服法第53、59條"
+  },
+  "/zh-hant/columns/taiwan-forklift-road-death-employer-settlement-fund": {
+    "description": "臺中地院2017年一審審理一起堆高機事故。員工未受訓也沒有證照，開客戶的堆高機上路撞死機車騎士，特別補償基金先補償遺屬200萬7,760元。老闆抗辯已與家屬和解並支付135萬元。法院認定老闆放任未受訓員工操作也有過失，判兩人連帶給付基金200萬7,760元及利息。"
+  },
+  "/zh-hant/columns/taiwan-franchise-foreign-brand-entry": {
+    "description": "外國品牌來台開店，總部持有台灣公司股權、設分公司，或對這類投資事業提供一年期以上貸款，都屬外國人投資條例第4條所稱的投資。如果台灣業者只付權利金，總部也沒有上述投資，總加盟契約本身就不屬於該條的投資。招募單店、商標授權與食品業者登錄各有規定。",
+    "title": "外國品牌來台開店模式：設公司、分公司或總加盟的投資與商標授權規範"
+  },
+  "/zh-hant/columns/taiwan-free-trade-zone-bonded-factory-science-park-tax": {
+    "description": "貨物經自由貿易港區、保稅倉庫或物流中心再出口，不課關稅與營業稅，進入課稅區才按進口課徵。區內加工、製造或重整後運出，按運出時形態的價格扣除區內附加價值核估完稅價格。銷售貨物的營所稅免稅，只限境內僅從事準備或輔助性質活動，並經自由港區管理機關審查核准者。這項門檻在2019年改了。"
+  },
+  "/zh-hant/columns/taiwan-freeway-warning-triangle-time-ability-evidence": {
+    "description": "國道一號事故中，駕駛手持故障標誌，人在車尾約二十公尺，標誌還沒放到定位，雙黃燈也沒亮，後車已撞上並致死。彰化地院仍判無罪，二審維持。法院要問的是，當時的時間與車況能否完成法定動作；雙黃燈沒亮，不等於已證明駕駛能讓它亮。兩審維持無罪，仍不能直接寫成無罪確定。"
+  },
+  "/zh-hant/columns/taiwan-futures-securities-broker-system-error-order-loss-claim": {
+    "description": "下單1筆卻回報2筆時，要先分開交易所的實際成交，與期貨商傳到畫面上的回報。回報重複本身未必多出部位；若再下反向單平掉，那一筆在交易所是真的成交。期貨商收手續費、以自己名義為客戶交易，結構接近行紀，並適用委任規定。契約可能寫系統異常公司不負責。罰鍰歸罰鍰，賠償要自己請求。",
+    "title": "下單1筆卻回報2筆：期貨商與券商系統出錯，可以向公司請求什麼"
+  },
+  "/zh-hant/columns/taiwan-gas-station-tanker-reversing-beeper-liability": {
+    "description": "基隆一處加油站內，26公噸油罐車倒車與進站小客車碰撞，基隆地院110年度基簡字第687號民事一審認為縱使開啟蜂鳴器仍不能免除倒車義務，依現場動態認定個案七三責任。同時對照鳴按喇叭三聲的證明力、小客車三成過失，以及刑事無罪何以仍可能負民事車損賠償。",
+    "title": "加油站油罐車倒車碰撞：開蜂鳴器仍須注意後方，個案七三責任與刑民差異"
+  },
+  "/zh-hant/columns/taiwan-gift-tax-foreigners": {
+    "description": "經常居住境外的國民及非中華民國國民，僅就境內財產的贈與課稅。贈與前二年內自願喪失中華民國國籍者，仍按國民規定課稅。自2022年起每位贈與人每年免稅額244萬元，同一年贈與多名子女也只能減除一次。這兩類人向中央政府所在地稽徵機關申報，實務上是財政部臺北國稅局。",
+    "title": "外國人贈與台灣境內財產：居住與國籍、244萬免稅額及申報機關"
+  },
+  "/zh-hant/columns/taiwan-gift-voucher-store-closure-performance-guarantee-refund": {
+    "description": "花錢買的禮券，券面要寫出售日，以及從出售日起至少一年由誰作保，可能是銀行的足額履約保證，也可能是信託專戶。保障方式不同，求償對象也不同。無償發行的抵用券、折扣券不包括在內，買滿送券可以限制使用期限。沒有保障，或保障已經到期，要另外看怎麼求償。",
+    "title": "店收了，禮券還能用嗎？券面要寫出售日與至少一年的履約保障方式"
+  },
+  "/zh-hant/columns/taiwan-guaranteed-monthly-return-illegal-deposit-taking-recovery": {
+    "description": "公司有登記、簽了投資合約，仍不能只憑保本、每月配息認定違法吸金。銀行法第29條之1要同時看是否向多數人或不特定之人收款，以及約定或給付的報酬是否與本金顯不相當。扣押物可能發還、沒收裁判確定後發還，以及刑事附帶民事訴訟，各有條件與時間點，不能和負責人被羈押畫上等號。",
+    "title": "台灣保本每月配息合約停付：銀行法違法吸金認定與三種款項追回途徑"
+  },
+  "/zh-hant/columns/taiwan-guide-assistance-dogs-public-access-refusal": {
+    "title": "餐廳能拒絕合格導盲犬嗎？店內禁寵物告示不能當成一概拒絕的理由"
+  },
+  "/zh-hant/columns/taiwan-gym-injury-lawsuit": {
+    "description": "在台灣健身房接受教練指導受傷，判斷業者或教練是否負責不能只看地點，仍須查明學員經驗、身體狀況、訓練重量、教練指導與傷勢成因。面對健身房事故，當事人除須掌握刑民事法律途徑、告訴與求償期限、證據保存與損害項目外，業者投保責任險時仍可能產生爭議。",
+    "title": "台灣健身房受傷如何求償？一審案例解析、刑民事期限、證據與賠償項目"
+  },
+  "/zh-hant/columns/taiwan-hair-salon-perm-dye-damage-prepaid-card-refund": {
+    "description": "漂染燙後若工作有瑕疵或頭皮受傷，可依民法承攬請求修補、減少報酬、解除契約，瑕疵可歸責於承攬人時還可請求損害賠償。同意書寫「施作結果不得異議」，仍不得預先免除故意或重大過失責任。美容定型化契約的項目沒有頭髮；髮廊儲值卡另外適用禮券應記載事項。",
+    "title": "髮廊漂染燙傷頭皮或斷髮要賠嗎？承攬瑕疵、同意書與儲值卡退費規定"
+  },
+  "/zh-hant/columns/taiwan-home-renovation-contract-delay-defects-extra-cost": {
+    "description": "裝潢報價若只是概算，報酬因不可歸責於屋主的原因大幅超出概算，屋主原則上可依民法第506條解約。若工程屬建築物、其他土地上的工作物或其重大修繕，工程已完成時，屋主只能請求相當減少報酬。工程尚未完成時，屋主仍可通知廠商停工並解除契約。",
+    "title": "裝潢拖工期、出瑕疵又追加費用：台灣民法承攬給屋主的修補與減價權"
+  },
+  "/zh-hant/columns/taiwan-hong-kong-parole-residence-dependent": {
+    "description": "核准假釋並未同時核發居留資格，有台灣配偶也不代表一定能留下。移民署11月3日公告，香港籍受刑人假釋後由檢察官命令以驅逐出境代替保護管束，交移民署強制出境並管制一定期間不得來台；日後依親申請居留仍須依港澳規定審查，權利救濟須看個別命令與送達文件。"
+  },
+  "/zh-hant/columns/taiwan-hong-kong-resident-settlement-household-registration-residence-period": {
+    "title": "香港居民在台住滿一年能申請定居嗎？哪些居留事由適用、出境日數怎麼算？"
+  },
+  "/zh-hant/columns/taiwan-hospital-death-autopsy-request-complaint-medical-mediation": {
+    "description": "檢察官偵查或法院審理的醫療爭議刑事案件，應移付醫療爭議調解會先行調解，已經調解不成立者除外；調解期間停止偵查、審判。調解會要在資料齊備之日起45日內開會、3個月內完成，必要時可延長。屍體經檢驗後，由死者配偶或直系血親請求，法醫師應書面建請檢察官為解剖處分，決定權在檢察官。"
+  },
+  "/zh-hant/columns/taiwan-hotel-minsu-theft-guest-injury-innkeeper-liability": {
+    "description": "旅客攜帶物品在飯店或民宿毀損、喪失，業者依民法第606條應負責；但書為不可抗力、物的性質，或客人、伴侶、隨從、來賓的故意或過失。金錢、珠寶等貴重物品未報明性質、數量並交付保管，主人原則上不負責任。賠償請求權自發現後六個月不行使而消滅，離開滿六個月亦同。物品喪失與館內受傷要分開看。",
+    "title": "住飯店民宿東西被偷或受傷怎麼辦？民法第606條、六個月期限與保險"
+  },
+  "/zh-hant/columns/taiwan-ic-design-cross-border-patent-licensing-disputes": {
+    "description": "英國法院於2025年3月駁回華為對聯發科訴訟的管轄異議，僅屬程序裁判，未認定侵權或授權費率，雙方其後依財報揭露已達成和解。台灣IC設計公司面對通訊標準必要專利爭議，須分開處理晶片供應商與終端品牌授權層級、FRAND談判、各地禁制令風險及外國判決執行。"
+  },
+  "/zh-hant/columns/taiwan-import-duty-business-tax-commodity-tax-foreign-supplier": {
+    "description": "通關時一次收取關稅、營業稅、應課的貨物稅與推廣貿易服務費。營業稅稅基為完稅價格加關稅，應課貨物稅者再加貨物稅，然後乘以5%。關稅納稅義務人為收貨人、提貨單或貨物持有人。推貿費按萬分之四計收。海關代徵的營業稅，依繳納日期所屬期別申報扣抵，屬次期的留到次期。",
+    "title": "外商在台子公司進口貨物稅費：關稅、5%營業稅、貨物稅與推貿費計算"
+  },
+  "/zh-hant/columns/taiwan-income-tax-residency": {
+    "description": "所得稅法第7條的居住者，是境內有住所並經常居住的人，或無住所而一課稅年度居留合計滿183天的人。入境當日不計、出境當日計入，同年多次入出境應累計。非居住者一課稅年度在台合計不超過90天，且由境外雇主給付在台勞務報酬時，該報酬不列為台灣來源。年中離台是否先報稅，要另看身分與來源。",
+    "title": "外籍人士年中來台或離台怎麼報稅？居住者身分與境外雇主薪資的90天例外"
+  },
+  "/zh-hant/columns/taiwan-inheritance-custody-analysis": {
+    "description": "家庭成員死亡後，繼承、親權與未成年子女財產管理各有法律依據與程序，混為一談易使應繼分或財產處分出錯。依民法第1138條及第1144條，配偶與當順位繼承人共同繼承，直系血親卑親屬為第一順位；遺囑、剩餘財產差額分配、拋棄繼承、監護與涉外準據法亦應分別檢視。",
+    "title": "台灣遺產繼承與未成年子女親權：法定繼承人、拋棄繼承、監護與財產保護"
+  },
+  "/zh-hant/columns/taiwan-inheritance-registration-deadline-unregistered-land": {
+    "description": "不動產因繼承取得後，非經登記不得處分；數人繼承在分割前為公同共有，處分除法律另有規定外，應得全體同意。繼承登記得自繼承開始之日起6個月內聲請，逾期每逾1個月得處登記費1倍罰鍰，最高20倍。逾1年未辦，公告3個月後得列冊管理15年，之後公開標售。",
+    "title": "台灣不動產繼承登記期限6個月：逾期罰鍰、列冊管理15年與公開標售"
+  },
+  "/zh-hant/columns/taiwan-inheritance-renunciation-debt": {
+    "description": "繼承人以因繼承所得遺產為限清償債務，繼承開始前二年內受贈的財產也算入。隱匿遺產情節重大、清冊虛偽記載情節重大，或意圖詐害債權人而處分遺產，不得主張限定責任。拋棄繼承要在三個月內以書面向法院為之；一人拋棄，應繼分歸其他同為繼承的人。知悉得繼承時起三個月內，可向法院陳報遺產清冊。",
+    "title": "家人過世留下債務：台灣拋棄繼承三個月期限、限定責任與親屬繼承順序"
+  },
+  "/zh-hant/columns/taiwan-injury-complaint-fight-self-defense": {
+    "description": "普通傷害原則上屬告訴乃論，依刑法第287條與刑事訴訟法第237條，須在知悉犯人後六個月內提出告訴，談和解時仍須記下期限。除診斷證明外，完整影像與雙方動作先後用來釐清行為人及是否正當防衛；普通傷害、重傷與致死的撤告效果不同，醫療費與工作損失也須留資料。"
+  },
+  "/zh-hant/columns/taiwan-insurance-beneficiary-suspected-in-insured-death-family-claims": {
+    "description": "壽險受益人故意致被保險人於死或雖未致死，即喪失受益權；因此無人可受領時，保險金作為遺產。要保人故意致死的，保險人不負給付保險金之責；保費付足二年以上，保單價值準備金給付應得之人，沒有應得之人則解交國庫。判決確定前推定無罪。偵查期間，時效仍照常計算。",
+    "title": "壽險受益人涉嫌致被保險人於死，保險金與遺產如何區分？理賠時效怎麼算？"
+  },
+  "/zh-hant/columns/taiwan-insurance-renewal-notice-backdating-denied": {
+    "description": "機車強制險到期10天後撞傷行人，騎士在期滿後30日內續保，主張沒收到通知應追溯到期日。南投地院2017年判決認定保險公司已於到期30日前以平信明信片寄出續保通知，不符強制險法第15條追溯要件，維持一審判決，騎士應償還特別補償基金30萬元。",
+    "title": "強制險過期10天車禍能追溯續保嗎？南投地院判償還補償基金30萬元"
+  },
+  "/zh-hant/columns/taiwan-intestate-succession-order-shares-representation": {
+    "description": "沒有遺囑時，配偶以外的法定繼承人依序為直系血親卑親屬、父母、兄弟姊妹、祖父母。前一順序有人繼承，才排除後一順序。配偶與子女共同繼承時按人數均分，與父母或兄弟姊妹共同繼承時，配偶分得一半。子女在繼承開始前死亡或喪失繼承權，孫子女可代位繼承。若子女拋棄繼承，則不發生代位繼承。",
+    "title": "沒留遺囑誰是繼承人？台灣法定繼承順序、配偶應繼分與孫子女代位繼承"
+  },
+  "/zh-hant/columns/taiwan-investment-scam-recovery": {
+    "description": "受假投資平台誘騙，把錢匯進台灣帳戶後，可留下每筆轉帳的日期、金額、收款帳號、錢包地址及截圖。透過165網站報案後，仍須依承辦人員指引到警察機關做筆錄。款項能否發還，要看帳戶是否還有餘額、通報情形及發還條件，刑事告訴與民事求償則各有程序。"
+  },
+  "/zh-hant/columns/taiwan-labor-lawsuit-court-lawyer-interpreter-costs-legal-aid": {
+    "description": "移工提告雇主，沒有雇主須代付律師費或翻譯費的一般規定。合法居住在台灣的外國人，也可能符合法律扶助資格。欠薪等爭議申請勞動部專案的代理酬金扶助，原則上須經主管機關調解不成立，再向法院聲請勞動調解或起訴，並符合資力條件。申請期限自各該程序開始日起算180日。",
+    "title": "台灣勞工告雇主費用怎麼分？法扶資格、勞動部專案、裁判費與敗訴負擔"
+  },
+  "/zh-hant/columns/taiwan-labor-mediation-foreign-employee": {
+    "description": "外籍受僱者向本國雇主追討工資或資遣費，或爭執解僱是否合法，可向勞務提供地的主管機關申請調解，國籍不影響資格。勞動事件原則上起訴前應經法院勞動調解；勞工局調解不成立後起訴，可直接進入訴訟。家庭看護工雖不適用勞基法，契約權利爭議仍可申請調解。",
+    "title": "外籍受僱者起訴前勞資爭議調解：勞工局申請、法院勞動調解與居留規定"
+  },
+  "/zh-hant/columns/taiwan-labor-severance-law": {
+    "description": "勞工依台灣《勞動基準法》第15條自請離職，原則上不能請求資遣費。雇主依第11條資遣，或勞工因雇主有第14條所列情形而終止契約時，雇主須給付資遣費。若雇主依第12條第1項解僱，則無須給付；依其中第1、2、4至6款解僱時，須在知悉該情形之日起30日內為之。"
+  },
+  "/zh-hant/columns/taiwan-landlord-enters-rental-changes-lock-tenant-rights": {
+    "description": "房東以欠租為由換鎖，房客仍可依民法第962條請求返還占有，自侵奪後一年間不行使即消滅，不以房租繳清為要件。出租人為修繕的必要行為，應於相當期間先期通知，承租人無正當理由不得拒絕。應記載事項沒有以檢查房屋為由進門的規定，修繕以外要進門，須先得房客同意。",
+    "title": "房客欠租時，房東能換鎖或擅自進屋嗎？民法第962條請求與一年期限"
+  },
+  "/zh-hant/columns/taiwan-lane-change-side-rear-collision-liability": {
+    "description": "汽車變換車道前應打方向燈，並持續顯示至完成。在同向二車道以上的道路變換車道，應讓直行車先行並注意安全距離，計算車道數時不含車種專用車道、機車優先道及慢車道。車身後側的撞痕可協助辨認接觸位置，判斷責任還須看兩車的移動過程，以及直行車有多少時間反應。",
+    "title": "變換車道擦撞責任：打了方向燈、車身後側被撞與禮讓直行車的影像判斷"
+  },
+  "/zh-hant/columns/taiwan-lane-ending-merge-dashcam": {
+    "description": "車道縮減時，依道路交通安全規則第98條第1項第4款，一側車道終止者由併入車讓直行車道車輛先行；兩側收窄且無直行車道時，由外車道讓內車道先行。遇交通壅塞則依但書由內外側互相禮讓、逐車交互輪流行駛並保持安全距離，責任判斷須結合路形與兩車動向確認。",
+    "title": "兩車道縮成一車道併入擦撞：台灣直行車道優先、外讓內與壅塞逐車交替"
+  },
+  "/zh-hant/columns/taiwan-left-turn-vs-straight-motorcycle": {
+    "description": "道路交通安全規則第102條規定轉彎車應讓直行車先行，但這項讓車義務不代表民事賠償一律由左轉汽車負全責。三件民事案件依機車速度、車前狀況及影像與現場資料，分別認定左轉方負70%、60%與50%過失。騎士亦有過失時，並不會自動免除左轉方的刑罰或罰鍰。",
+    "title": "台灣左轉汽車與直行機車事故：民事70%、60%與50%過失如何認定"
+  },
+  "/zh-hant/columns/taiwan-logistics-business-setup": {
+    "description": "在台灣規劃配送業務，不能只看物流公司名稱就決定是否需要許可。依公路法，若實際以運送人身分收取運費、負責派車、車輛營運及事故處理，即使契約寫成資訊平台或運送承攬，也不能僅憑名稱規避監管；實務上另涉及新設、收購既有業者、委外運輸與外國人工作許可等考量。",
+    "title": "台灣物流業需要汽車貨運業許可嗎？公路法界定、新設、收購與委外運輸"
+  },
+  "/zh-hant/columns/taiwan-lost-well-drilling-technician-certificate-reissue-authority": {
+    "title": "地下水鑿井技工遺失及格證書或工作證，該向水利署還是地方政府申請補發？"
+  },
+  "/zh-hant/columns/taiwan-lowered-height-gantry-state-compensation-driver-fault": {
+    "description": "2017年桃園文化一路限高由4.2公尺改為4公尺並降低架體，兩天後近4.3公尺的貨櫃車撞上，連舊限制也不符合。高院112年度上國更一字第4號仍認定交通局應負國家賠償，並因駕駛過失減少賠償；交通局負七成，貨運公司承擔駕駛三成過失。仍須證明設施欠缺與損害有相當因果關係。",
+    "title": "限高架調低後超高貨車撞上：設施變更預告、國賠因果關係與駕駛過失判斷"
+  },
+  "/zh-hant/columns/taiwan-mandatory-employment-period": {
+    "description": "最低服務年限約定要有法定基礎，雇主須為勞工提供專業技術培訓並負擔費用，或為使勞工遵守年限約定而提供合理補償。無論依據哪一項，約定期間與勞工負擔都須在合理範圍內。勞工提前離職時，還要分別判斷終止原因、離職預告，以及哪些款項可能需要返還。",
+    "title": "台灣最低服務年限約定有效嗎？第15條之1培訓費用、合理補償與違約金"
+  },
+  "/zh-hant/columns/taiwan-manhole-pothole-road-authority-utility-internal-recourse": {
+    "description": "機車因人孔蓋旁坑洞摔車，責任可能同時落在道路管理機關與管線公司。臺中市養工處先依協議賠付騎士281萬元，再向中華電信追償。臺中高分院駁回雙方上訴，維持管線公司償還168萬6,000元；內部分擔六成、四成，四成是養工處的責任，不是騎士過失。這筆不是騎士另獲的賠償。"
+  },
+  "/zh-hant/columns/taiwan-manufacturing-ai-data-trade-secrets": {
+    "description": "晶圓缺陷影像即使刪去客戶名稱，批次、機台與製程參數仍可能透露未公開的製造條件。加工契約若限制外部分析，公司就要先確認是否須取得客戶同意，與分析服務的供應商簽保密契約也不能省略這一步。檔案即使標為機密，仍須檢視是否符合營業秘密法第2條的三項要件。"
+  },
+  "/zh-hant/columns/taiwan-marital-property-regime-international-couples": {
+    "description": "在台灣處理跨國夫妻的財產爭議時，夫妻可書面選擇一方的本國法或住所地法。沒有有效約定時，先看共同本國法，再看共同住所地法，最後才適用與婚姻關係最密切之地的法律。不動產依所在地法應適用特別規定時，就依該規定處理。適用台灣民法時，夫妻財產制契約須經法院登記才能對抗第三人。",
+    "title": "跨國夫妻財產適用哪國法律？台灣準據法順序、財產制登記與剩餘財產分配"
+  },
+  "/zh-hant/columns/taiwan-marketplace-seller-when-local-entity-business-tax-registration": {
+    "description": "向海外賣家買到問題商品，先看訂單或交易頁面上的賣方。輸入商品的企業經營者，依消保法第9條視為製造者。收到商品後七日內可退回商品或書面通知解除契約，合理例外情事的商品除外。海外直送時，營業稅落在收貨人身上。平台不論怎麼經營，都要辦稅籍登記。賣方與進口人要分開看。",
+    "title": "海外賣家的貨進了台灣倉庫，誰是賣方、誰是進口人？消保責任與營業稅"
+  },
+  "/zh-hant/columns/taiwan-massage-history-law": {
+    "description": "台灣在1980年施行《殘障福利法》，當時只有視障者可以從事按摩業。一名理髮廳業者僱用兩名非視障員工提供洗髮與按摩服務，經警方查獲後，業者與兩名員工分別受罰。他們不服處罰而提起行政訴訟，案件由臺北高等行政法院審理，業者後來向大法官聲請釋憲。",
+    "title": "台灣按摩業歷史與法律沿革：從1980年視障專屬規定到大法官釋憲聲請"
+  },
+  "/zh-hant/columns/taiwan-matchmaking-agency-contract-cancellation-refund": {
+    "description": "跟婚友社或交友媒合業者簽的約，消費者中途終止時，業者從退款扣除的手續費最多百分之十，上限寫在內政部公告的應記載事項，115年9月1日生效，適用實體交友媒合。簽約前至少給三天審閱期。若定性為委任，當事人得隨時終止；不利時期終止要賠償，非可歸責於自己而不得不終止的，不在此限。",
+    "title": "婚友社合約想中途解約，錢能退多少？新規的退費算法與假會員爭議"
+  },
+  "/zh-hant/columns/taiwan-maternity-paternity-parental-leave-2026": {
+    "title": "外籍員工的產假與陪產假、2026年育嬰留停按日申請新制及津貼資格"
+  },
+  "/zh-hant/columns/taiwan-mediation-delayed-injury-rescission": {
+    "description": "公所調解經法院核定後，不能推成有新診斷就能重談賠償。臺灣高雄地方法院高雄簡易庭115年度雄調簡字第2號，依證據認定傷者對重要爭點有錯誤且非出於自己過失，准許撤銷。目前未確認是否上訴或確定。先查調解書送達日；撤銷後賠償仍須重新審查。",
+    "title": "車禍調解後才發現遲發性重大傷勢，能撤銷嗎？核定調解救濟期限與要件"
+  },
+  "/zh-hant/columns/taiwan-medical-malpractice-foreign-patient": {
+    "description": "外國病人在台灣接受診療後，可依醫療法第71條要求病歷複製本，必要時由醫療機構提供中文病歷摘要，費用由病人負擔。發生醫療爭議時，醫事機構應於申請翌日起七個工作日內提供病歷複製本。結果不佳不當然是過失，損害賠償須另行請求。民事案件先進入調解。"
+  },
+  "/zh-hant/columns/taiwan-migrant-worker-wage-deduction-dormitory-food-fees-limits": {
+    "description": "台灣法令沒有明定移工膳宿費的上限。新臺幣5,000元只是2007年行政院配合基本工資調整時建議的參考上限，不是法定固定上限。適用勞動基準法並把膳宿計入工資時，雙方應在入國前議定合理金額並寫入勞動契約。家事移工的膳宿由雇主供給、不向移工收費。"
+  },
+  "/zh-hant/columns/taiwan-military-supplier-certificate-restoration-three-year-period": {
+    "title": "國防部軍品合格證明書註銷與復證：同案採購項目範圍與沿用原有效期限"
+  },
+  "/zh-hant/columns/taiwan-minor-rider-parents-liability-insurance-lapse": {
+    "description": "事故時未成年的19歲騎士機車強制險到期未續保，於閃光黃燈路口與支道機車相撞。臺灣高等法院2021年判決認定法定代理人未督促續保且未提反證，監督有疏懈；即使被害人負八成過失，騎士與兩名法定代理人仍須連帶償還特別補償基金99萬6,940元及利息。",
+    "title": "19歲騎士強制險未續保車禍：高院判法定代理人連帶償還特別補償基金"
+  },
+  "/zh-hant/columns/taiwan-minor-travel-one-parent-relatives-group-consent-documents": {
+    "description": "台灣出境查驗並未要求所有未成年旅客都交未同行父或母的公證同意書。設籍國民出國時應備有效護照，經查驗相符，且沒有禁止出國情形。護照申請按年齡另有法定代理人同意與陪同規定。簽證、目的地、轉機地、航空公司，以及其他國籍與法院出境限制，仍要分開確認。",
+    "title": "孩子由父母一方或親友陪同出國，台灣出境查驗和辦護照各要哪些文件？"
+  },
+  "/zh-hant/columns/taiwan-missing-tourist-tour-insurance": {
+    "description": "在台灣旅行時家人失聯，可向附近派出所報案，不必等24小時，也不收費，並記下受理編號。可準備近照、衣著與最後確認的時間、地點。失蹤人口查尋以在台灣設有戶籍者為對象，短期旅客不一定適用同一套公開程序。旅行社責任先看契約，搜尋費或延長住宿費不會自動由公司承擔。"
+  },
+  "/zh-hant/columns/taiwan-mistaken-bank-transfer-unjust-enrichment": {
+    "description": "匯錯帳戶能否依民法第179條請求返還，要看誰受利益、有無法律上原因，以及是否致人受損害。第180條列出四種不得請求返還的給付。返還範圍不限於匯款數字；生活費花掉了，利益是否還在，仍要另查。第179條至第182條沒有規定銀行必須退回匯款或提供存款資料。",
+    "title": "匯錯帳戶後收款人應返還多少？民法不當得利要件、返還範圍與免責條件"
+  },
+  "/zh-hant/columns/taiwan-mixed-family-baby-surname-chinese-name-passport-home-registration": {
+    "description": "父或母在孩子出生時是我國國民，孩子就有中華民國國籍。在台灣出生、未滿12歲的國民，要在出生後60日內辦出生登記。父母應在登記前以書面約定從父姓或母姓；沒約定或約定不成，就在戶政事務所抽籤。中文名字另有規矩，護照英文名則跟著先拿到的文件走。",
+    "title": "跨國婚姻子女在台灣出生登記：從父姓或母姓約定、中文名與護照英文名"
+  },
+  "/zh-hant/columns/taiwan-mixed-technology-contract-source-contribution-evidence": {
+    "description": "技術授權與工程服務併在同一筆付款時，居住者證明不能單獨決定能否免扣繳。混合所得要先查明態樣再分類，價格拆成兩欄不代表分類已被接受；只有事後改寫的分價表，仍難支持那個分法。依協定主張營業利潤減免須經核准，權利金上限稅率另要受益所有人等證明。"
+  },
+  "/zh-hant/columns/taiwan-mobile-contract-early-termination-subsidy-fee-identity-misuse": {
+    "description": "提前終止手機綁約時，終端設備與電信費用補貼款按剩餘日數計算，見於送主管機關核准的服務契約；綁約優惠則寫在專案同意書。都以日為單位，剩餘比例逐月下降。若另收到從來沒簽過的門號催繳通知，這兩張紙背後是兩套規則，契約應載明申訴資訊。"
+  },
+  "/zh-hant/columns/taiwan-mortgage-grace-period-end-debt-negotiation-auction-co-borrower": {
+    "description": "青安寬限期滿後繳不出本金，前置協商裡的有擔保債權原則上仍依原契約履行。依原約有困難時，要與原擔保債權金融機構洽商，最大債權金融機構再看洽商結果和還款能力，擬訂無擔保債務清償方案。超過1,000萬元、另以同一房子抵押的貸款，也回到原契約。"
+  },
+  "/zh-hant/columns/taiwan-motorcycle-passenger-compulsory-insurance-unlicensed-recourse": {
+    "description": "無照騎士雨夜過彎未減速，機車打滑自摔，後座乘客受傷。只要符合其他法定給付要件，乘客可以請領強制險，無須先證明騎士有過失。基隆地院這起案件中，保險公司給付醫療、看護與交通費共80,987元後，再向騎士追償。這筆金額是該案的實際支出。",
+    "title": "無照騎士載人自摔強制險代位追償：後座乘客保障、駕駛過失與金額界線"
+  },
+  "/zh-hant/columns/taiwan-motorway-blocking-no-collision-public-danger": {
+    "description": "國道上後車換道後，前車仍加速追上、再切進前方並反覆減速，最後停在車道迫使後車停下。彰化地院勘驗行車紀錄器後認定，這是針對特定車輛持續攔擋；雖無傷亡，仍造成公眾通行的危險。法院從連續行為判斷故意。改判一年二月，改的是量刑。",
+    "title": "國道反覆攔擋減速，沒撞上也可能犯罪？故意與公眾通行危險的界線"
+  },
+  "/zh-hant/columns/taiwan-mountain-rescue-costs-permit-fines-hikers": {
+    "description": "在臺中市公告的特殊管制山域遇事故、由市府搜救時，市府得以書面命支付搜救費，許可齊全也可能被請求。緊急救援最低保額依路線為新臺幣50萬元或30萬元，同時是請求上限。沒申請許可或沒投保，上限就不算數。颱風期間闖進警戒區域，另看災害防救法第30條。",
+    "title": "山難獲救要付搜救費嗎？臺中市30萬與50萬上限及違規入山入園罰則"
+  },
+  "/zh-hant/columns/taiwan-mountain-road-meeting-collision": {
+    "description": "山路會車時，道路交通安全規則第100條第2款要求靠山壁車輛讓道路外緣車先行，不能簡化為彎道內側車讓行。峻狹坡路依第100條第3款由下坡車停車讓上坡車，但上坡車仍在坡下、下坡車已到坡道中途為例外。現場資料宜連同兩車來向、山壁、路寬與等待空間一併保留。"
+  },
+  "/zh-hant/columns/taiwan-moving-company-damaged-belongings-extra-charges-contract": {
+    "description": "搬家公司若用定型化契約，應依約定的計價方式收費，不得藉故加價；電梯收費事前沒有約定，就不能另收樓梯費。餐飲、過橋費、通行費與油費由業者負擔。應記載事項即使沒寫進契約，仍構成契約內容。包價的總金額寫死，車次計價不得超過約定上限。東西搬壞了，要看由誰證明什麼。",
+    "title": "搬家當天加價、搬壞家具能拒付求償嗎？台灣搬家貨運契約應記載事項"
+  },
+  "/zh-hant/columns/taiwan-national-park-filming-fine-administrative-appeal": {
+    "description": "違反國家公園法第13條第4款至第8款，依第26條處一千元以下罰鍰，三倍折算後上限新臺幣3,000元。公司被認定違反義務時，實際行為的職員、受僱人有故意或過失，推定為公司的故意或過失。罰鍰由誰負擔可寫進合約，處分對象仍由機關依事實決定。",
+    "title": "國家公園拍片違規的罰鍰，落在藝人還是製作公司？處罰對象與分擔"
+  },
+  "/zh-hant/columns/taiwan-naturalization-keep-original-nationality": {
+    "description": "外國人經許可歸化後，應自許可之日起一年內提出喪失原有國籍證明；屆期未提出，歸化許可應予撤銷。可以不提出的情形只有三種，其中一種是中央目的事業主管機關推薦的高級專業人才。我國不要求這份證明，不代表原國籍保得住，要看原屬國的法律。",
+    "title": "外國人獲准歸化後，哪些人可免在一年內提出喪失原有國籍的證明？"
+  },
+  "/zh-hant/columns/taiwan-neighbor-cctv-camera-facing-home-privacy": {
+    "description": "鄰居監視器若侵害人格權，得依民法第18條請求法院除去侵害；有受侵害之虞時，得請求防止。個資法適不適用，要看是誰、為了什麼目的蒐集。刑法第315條之1先看是否無故竊錄他人非公開的活動，條文並未定義非公開。告訴期間是六個月。",
+    "title": "鄰居監視器對著大門與窗戶怎麼辦？民法隱私、個資法與妨害秘密告訴"
+  },
+  "/zh-hant/columns/taiwan-neighbor-construction-damage-cracks-assessment-compensation": {
+    "description": "向台北市申請損鄰協調後，建方接獲通知，三天內要判斷有沒有危害鄰房公共安全，二十天內要就受損是否屬施工損害作成初步認定書。期限見臺北市建築施工損鄰事件爭議處理規則第6條。新北市另有期限與距離。民事上可從民法第794條與第184條看起。",
+    "title": "隔壁工地施工損鄰：台北、新北認定程序、列管與民法第794條求償"
+  },
+  "/zh-hant/columns/taiwan-neighbor-noise-apartment-police-civil-claim": {
+    "description": "製造噪音或深夜喧嘩，妨害公眾安寧且不聽禁止者，處新臺幣一萬元以下罰鍰；警察到場會先勸阻。營業場所、營建工程等超過管制標準的聲音，由環保局量測。一般住家的聲音多半找警察、管委會，或走民事程序。公寓大廈由管委會先出面，起訴前先到調解委員會。",
+    "title": "鄰居噪音該找警察、環保局還是管委會？公寓住戶如何請求制止噪音"
+  },
+  "/zh-hant/columns/taiwan-neighbor-tree-branches-drainage-boundary-wall-civil-code": {
+    "description": "鄰地枝根越界時，得請所有人於相當期間內刈除；期間經過才得刈取越界部分並請求費用，對土地利用沒有妨害則不適用。自然流至之水不得妨阻。屋簷倒過來的水、圍牆或房屋越界，另有順序和條件；說對方蓋過界，要先申請鑑界。起訴前要先調解。",
+    "title": "透天厝相鄰關係爭議：越界樹枝、屋簷雨水直注、圍牆越界與起訴前調解"
+  },
+  "/zh-hant/columns/taiwan-nhi-dependents-foreign-employee-family-six-months": {
+    "description": "外籍員工家人來台參加健保，依全民健康保險法第9條原則須持居留證明在台居留滿六個月。但外國專業人才受聘僱從事專業工作，其配偶、未成年子女及因身心障礙無法自理生活的成年子女，依攬才法第23條領有居留證明文件即可加保；在學成年子女與父母不在例外內。",
+    "title": "外籍員工眷屬健保要等六個月嗎？台灣健保法第9條與攬才法第23條"
+  },
+  "/zh-hant/columns/taiwan-nominee-company-director-laundering-resignation-registration": {
+    "description": "掛名負責人接到傳票，先看是被告還是證人。以被告訊問前，應告知得保持緘默、得選任辯護人，並得請求調查有利證據。是否構成幫助，要看當初有無預見帳戶可能被拿去收付犯罪所得，且發生並不違背本意。名字要從登記拿掉，先看公司法第12條。",
+    "title": "掛名負責人收到傳票：被告或證人、借名字如何被檢驗、登記與欠稅"
+  },
+  "/zh-hant/columns/taiwan-non-prosecution-reconsideration-deadline": {
+    "description": "告訴人收到不起訴處分書後，可在10日內以書狀敘明不服理由，經原檢察官向直接上級檢察機關聲請再議。若告訴人曾同意依刑事訴訟法第253條或第253條之1所作的處分，就不得對該處分聲請再議。再議遭駁回後，委任律師聲請准許提起自訴，另有10日期限與資格限制。",
+    "title": "台灣不起訴處分書聲請再議：告訴人10日期限、書狀提出與駁回後救濟"
+  },
+  "/zh-hant/columns/taiwan-non-prosecution-reconsideration-private-prosecution": {
+    "description": "收到不起訴處分書後，從次日起算十日，末日是星期日或其他休息日就順延。告訴人得以書狀經原檢察官聲請再議，不一定要委任律師。只報案、告發，或曾同意職權不起訴、緩起訴的，不能聲請。駁回後，從收到處分書次日起十日內，要委任律師向法院聲請准許提起自訴。",
+    "title": "告訴人收到不起訴處分書後的十日：再議，以及被駁回後的准許提起自訴"
+  },
+  "/zh-hant/columns/taiwan-notarized-fixed-term-lease-direct-enforcement": {
+    "description": "租約寫了應逕受強制執行，房東仍不能自行換鎖。須由公證人作成公證書，載明定期房屋期滿交還或一定數量的金錢給付，才得向民事執行處聲請執行，不必先取得判決。自己簽的約不會變成公證書。欠租也不能憑第3款在期滿前執行返還。繼受人、占有人與房客的訴訟另看。",
+    "title": "定期租約公證載明逕受強制執行能執行什麼？公證法第13條範圍與訴訟"
+  },
+  "/zh-hant/columns/taiwan-occupational-accident-emergency-return-home-eight-hour-report": {
+    "description": "員工急診縫合後返家，雇主須看醫療機構是否診斷需住院，以及有無其他職災通報事由。依施行細則第47條，通報勞檢機構的八小時，從事業單位明知或可得而知已發生應通報職災時起算。連續住院二十四小時是派員檢查的重傷條件之一，不能等滿二十四小時才通報。"
+  },
+  "/zh-hant/columns/taiwan-offshore-crypto-exchange-withdrawal-suspension-arbitration-insolvency": {
+    "description": "境外交易所停止提領時，洗防登記警示只說明業者的監理問題，沒有認定每一筆交易的債權金額，也沒有替用戶選好求償法院。求償前要核對帳戶條款上的服務商、保管資產的公司與外國程序公告的債務人。破產法第4條規定，外國成立的和解或宣告的破產，對債務人或破產人在台灣的財產不生效力。"
+  },
+  "/zh-hant/columns/taiwan-oneway-wrongway-head-on-collision": {
+    "description": "兩車在單行道迎面相撞，先看入口標誌的箭頭指向哪條路，再對照兩車碰撞前各自的行駛方向。依道路交通標誌標線號誌設置規則第63條，進入單行道後須按標誌指示的方向行車。鏡頭換了位置，畫面左右可能跟著改變。即使拍到引擎蓋變形，也無法單憑這點推算撞擊速度。"
+  },
+  "/zh-hant/columns/taiwan-online-game-account-suspension-virtual-item-fraud": {
+    "description": "玩家第一次違規，業者應通知限期改善；通知後仍未改善，才可限制遊戲權利，每次至長不得超過七日，同一事由再犯可以立即限制。通知後可以立即終止的重大情事只有五種。契約終止後，扣除必要成本，應於三十日內退還未使用的付費點數或遊戲費用。",
+    "title": "台灣網路遊戲帳號停權與虛寶交易被騙：定型化契約、七日上限與刑事告訴"
+  },
+  "/zh-hant/columns/taiwan-online-game-coins-refund-judgment": {
+    "description": "玩家將遊戲帳號剩餘金幣換算新臺幣24萬3,548元請求退還，基隆地院認定該案金幣屬對局籌碼，非未使用付費點數，若許兌現亦涉賭博而未准許。現行規範仍保障終止契約後的未使用點數退費，判斷可退金額須對照儲值、兌換及遊戲使用紀錄，不能只看畫面餘額。"
+  },
+  "/zh-hant/columns/taiwan-opposing-turns-single-lane-collision": {
+    "description": "對向兩車分別左轉與右轉且須進入同一車道時，依道路交通安全規則第102條第1項第8款，右轉車應讓左轉車先行，不因較近出口而免除。若出口有兩條以上車道，右轉車應進外側、左轉車進內側；判斷前須先核對號誌、標線與對向有無直行車，先行車仍負注意義務。"
+  },
+  "/zh-hant/columns/taiwan-oral-nicotine-import-control-smoking-cessation-description": {
+    "title": "台灣口服尼古丁產品十月輸入管制：非戒菸輔助用途、111與MW0"
+  },
+  "/zh-hant/columns/taiwan-overseas-company-data-breach-notice-resident-damages-claim": {
+    "description": "海外企業在境外蒐集、處理或利用中華民國人民的個資，仍適用個資法。在台沒有主事務所或主營業所時，求償由中央政府所在地的地方法院專屬管轄；沒有據點的海外網站，案件落在臺北。兩年從知道的時候起算。已有團體起訴的，可以向該團體授與訴訟實施權，也可以自行起訴。",
+    "title": "海外企業個資外洩能求償嗎？台灣個資法境外適用、專屬管轄與團體訴訟"
+  },
+  "/zh-hant/columns/taiwan-overseas-fx-broker-account-hacked-criminal-complaint-jurisdiction": {
+    "description": "透過未經核准的境外平台從事外匯保證金交易，交易人可能違反期貨交易法第105條，罰鍰新臺幣12萬元以上240萬元以下。錢被轉走時，刑法第339條之3不在第363條之列，沒有六個月的限制。向業者求償，要看契約寫了哪國法、哪個法院。",
+    "title": "海外外匯保證金帳戶遭駭：未經許可平台罰則、六個月告訴期間與跨國求償"
+  },
+  "/zh-hant/columns/taiwan-overseas-income-us-stocks-crypto-amt": {
+    "description": "美國公司股利及在美國交易所買賣股票的價差，一般不計入台灣綜合所得總額。居住者全戶海外所得合計達新臺幣100萬元，就要將全數計入基本所得額。美國已扣繳的股利稅有扣抵限制。至於虛擬貨幣獲利的來源地，目前查得的官方資料仍未明確說明如何認定。"
+  },
+  "/zh-hant/columns/taiwan-overseas-surrogacy-child-parentage-spouse-adoption-registration": {
+    "description": "新北地院曾裁定認可生父配偶繼親收養海外代孕子女，但法院仍參考社福訪視審查最佳利益，並依該案事實認定適用免生母同意的法定例外，不能推論代孕者一律免同意。外國出生證明、台灣親子身分各有依據；未曾設籍國民入境經核准定居，則依戶籍法第15條辦初設戶籍。"
+  },
+  "/zh-hant/columns/taiwan-overtaking-accident-liability": {
+    "description": "依《道路交通安全規則》第101條，行經設有彎道、陡坡、交岔路口、學校或醫院標誌的路段，不得超車。對面有來車交會或前車連貫二輛以上時，也不得超車。在可超車路段欲超越同車道前車，須先鳴喇叭二單響或變換燈光一次，待前車允讓，再打左方向燈，從左側保持半公尺以上間隔超越。",
+    "title": "台灣超車事故責任判斷：道路交通安全規則第101條禁止路段與示意義務"
+  },
+  "/zh-hant/columns/taiwan-parent-instructions-director-dissent-supervisor-stop-notice": {
+    "description": "海外總公司同意交易，台灣子公司的董事仍有忠實及注意義務。未登記為董事的主管若實質執行董事業務，或實質控制公司的人事、財務或業務經營，並實質指揮董事執行業務，依公司法第8條第3項與董事同負民事、刑事及行政罰責任。監察人發現違法時，須通知台灣的董事會或董事制止。"
+  },
+  "/zh-hant/columns/taiwan-parked-car-collision-external-video-evidence": {
+    "description": "路邊停放的車遭撞後往前移，碰撞前是否已經開動，要回看原始影像，對照路緣或地面線條。道路交通安全規則第94條第3項要求駕駛注意車前狀況。虛構示例中的車外畫面沒有拍到駕駛操作手機，另行製作的車內片段也不能證明使用手機與碰撞有因果關係。"
+  },
+  "/zh-hant/columns/taiwan-parking-wheelstop-latch-service-safety-causation": {
+    "description": "在林口賣場停車場停靠柱車位，第一次倒車左後輪碰到輪擋，前移後再倒車卻撞上後方鎖扣。新北地院113年度重小字第203號判決駁回車主全部請求。車輛與設施有物理接觸，尚不足以認定業者應負責；消費者仍須證明所指的安全欠缺與車損之間有相當因果關係。",
+    "title": "賣場停車場倒車碰輪擋再撞鎖扣為何未獲賠？服務安全性舉證與因果關係"
+  },
+  "/zh-hant/columns/taiwan-payment-order-provisional-attachment": {
+    "description": "收到支付命令後，債務人可以不附理由，向發命令的法院就全部或一部提出異議。20天的不變期間原則上從合法送達的翌日起算。債務人未提出異議時，支付命令可作為強制執行的依據。另有日後不能執行或甚難執行之虞時，債權人可聲請假扣押，先保全財產。",
+    "title": "收到法院支付命令怎麼處理？20天異議期限起算、強制執行與假扣押差異"
+  },
+  "/zh-hant/columns/taiwan-payroll-foreign-employees-withholding-social-insurance": {
+    "description": "外籍員工在台提供勞務的報酬，即使由國外母公司在境外支付，仍是中華民國來源所得。例外只有非居住者一年在台合計不超過90天、自境外雇主取得的勞務報酬。非居住者薪資扣18%；全月薪資在基本工資1.5倍以下扣6%，2026年的門檻是44,250元。",
+    "title": "外商在台子公司聘用外籍員工：居住者身分、薪資扣繳與勞健保及勞退"
+  },
+  "/zh-hant/columns/taiwan-pedestrian-defendant-negligent-injury-accident": {
+    "description": "南投縣一名行人斜穿路口，法院認定機車騎士是肇事主因，二審仍維持行人的過失傷害有罪判決。臺中市另有行人夜間走在外側車道，與騎士同為肇事原因，兩人受相同的刑罰。新竹縣一名躺在車道上的行人，一審被判處有期徒刑5月。三案刑事判決都未決定賠償金額。",
+    "title": "台灣車禍駕駛人是肇事主因，走入車道的行人仍可能成為過失傷害被告"
+  },
+  "/zh-hant/columns/taiwan-pedestrian-public-facility-injury-state-compensation-abroad": {
+    "description": "人行道或排水溝的設置或管理欠缺造成跌傷，可向設置或管理機關書面請求國賠，再進入協議程序。委託民間管理而有管理欠缺，則向委託機關請求。無法確定賠償義務機關或有爭議時，可請上級機關確定。自被請求日起逾二十日仍未確定，可逕以上級機關為賠償義務機關。"
+  },
+  "/zh-hant/columns/taiwan-permanent-residence-aprc": {
+    "description": "取得外僑永久居留證（APRC）可免定期延期，但一般路徑須合法連續居留5年且每年居住183日以上，並於屆滿後2年內申請，就學等特定期間不計入。外籍配偶與子女、專業人才及金卡持有人適用不同路徑，家屬申請、不良素行認定與廢止事由均依相關條文認定。",
+    "title": "台灣永久居留（APRC）申請條件：5年期間計算、配偶與專業人才路徑"
+  },
+  "/zh-hant/columns/taiwan-pet-grooming-boarding-injury-loss-liability": {
+    "description": "經營犬貓寄養須經主管機關許可並領得營業證照，許可期間以3年為限；未經許可處新臺幣10萬元以上300萬元以下罰鍰。美容另有農業部公告的契約應記載事項，沒寫進契約也構成內容。寄養要回到民法上的寄託與善良管理人之注意。走失要在5天內申報。",
+    "title": "毛孩送美容或住寵物旅館出事怎麼辦？美容新規、寄養許可與走失申報"
+  },
+  "/zh-hant/columns/taiwan-pet-shop-puppy-kitten-sick-after-purchase-refund": {
+    "description": "除非契約另有約定，買方自交付時起承受犬貓的利益與危險。回家以後才染上的病，原則上算買方的；交付時已潛伏的，才是出賣人的瑕疵擔保。減少程度無關重要的，不得視為瑕疵。病歷和獸醫師的意見可判斷發病時間。通知瑕疵後，還有六個月的期限。",
+    "title": "寵物店買狗貓生病或死亡能退費嗎？瑕疵擔保、四份文件與六個月期限"
+  },
+  "/zh-hant/columns/taiwan-phone-laptop-repair-data-loss-damage-overcharge": {
+    "description": "手機或筆電送修，修好機器並收取修理費，符合民法第490條的承攬。截至2026年11月3日，定型化契約應記載事項中，名稱帶維修的只有汽車維修，3C維修找不到。帳單可能高出估價；收件單背面或牆上告示，也可以是預先擬定的定型化契約條款。",
+    "title": "手機或筆電送修後資料遺失、越修越壞，或維修帳單超出估價怎麼辦？"
+  },
+  "/zh-hant/columns/taiwan-phone-number-identity-theft-aiding-fraud-suspect": {
+    "description": "詐騙門號登記在移工名下，登記人卻不一定是申辦的人。幫助詐欺仍要有故意，包括預見可能被拿去行騙而其發生並不違背本意。懷疑被冒名，可核對申辦紀錄的證件、方式和簽名筆跡。證件若在雇主或仲介處，保管人、交還日期與補發收據都要留下。"
+  },
+  "/zh-hant/columns/taiwan-photo-posted-without-consent-portrait-right-privacy": {
+    "description": "照片遭擅用而侵害人格權，可依民法第18條請求法院除去侵害。若要賠償，須另有法律依據，例如依第184條主張對方故意或過失不法侵害權利；請求慰撫金則要看第195條的要件。商家擅用臉部照片打廣告，還涉及個資法的適用，照片著作權原則上屬於拍攝者。",
+    "title": "照片被盜用打廣告怎麼下架求償？台灣民法人格權、個資法與著作權法"
+  },
+  "/zh-hant/columns/taiwan-police-prosecutor-interpreter-oath-challenge-foreign-suspect": {
+    "title": "外籍家人接受警詢或偵訊，台灣配偶能當通譯嗎？具結、拒卻與偽證責任"
+  },
+  "/zh-hant/columns/taiwan-postal-parcel-courier-lost-damaged-compensation-limits": {
+    "description": "5公斤以下的國內包裹經中華郵政遺失，補償不逾新臺幣575元，實價較低就按實價。包裹、快捷、報值或保價郵件遺失、被竊或毀損，寄件人可以請求補償。補償期限自交寄日起六個月。交給民間宅配則回到民法運送規定，託運單背面另有賠償上限。",
+    "title": "中華郵政包裹遺失毀損補償上限：保價郵件、六個月期限與宅配託運條款"
+  },
+  "/zh-hant/columns/taiwan-postpartum-care-center-cancellation-refund-infection": {
+    "description": "月子中心定金不得超過總價一成，取消扣款以定金計算，離入住日越遠，可扣比例越低。入住前一天才取消，業者最多扣定金一半。產婦或嬰兒因健康不佳等不可歸責於消費者的事由無法入住時，定金應全數無息退還。可歸責於業者時，消費者得解除契約，業者要加倍返還定金。",
+    "title": "月子中心取消預約定金能退多少？扣款上限、提前退住與感染求償責任"
+  },
+  "/zh-hant/columns/taiwan-power-industry-bond-investment-net-profit-use-draft": {
+    "title": "發電業買債券能列入純益運用嗎？十月草案如何認定有助再生能源發展的投資？"
+  },
+  "/zh-hant/columns/taiwan-pre-need-funeral-contract-trust-refund-dispute": {
+    "description": "定型化生前殯葬服務契約，自用型與家用型都自簽約日起十四日內以書面解除，已繳價款應全數退還。過了十四日也不是一毛都拿不回來。一次繳清者退還比例至少為總價款八成；分期則以總價款乘上扣除比例，再從已繳價款扣掉。已開始提供服務的費用可以扣除。",
+    "title": "定型化生前契約簽約後十四日內書面解除可全額退，逾期退費怎麼算？"
+  },
+  "/zh-hant/columns/taiwan-presale-mortgage-notice-handover-judgment": {
+    "description": "建商寄出辦貸款通知時，預售屋還沒接通水電。買方雖然獲准進場裝修，臺中高分院核對信函、修繕紀錄與交屋文件後，仍維持建商應給付遲延利息的判決。該案的四個月期限出自買賣雙方的契約，現行應記載事項列的是六個月，買方須依自己的契約與履約紀錄核對。"
+  },
+  "/zh-hant/columns/taiwan-preschool-daycare-child-injury-liability-records": {
+    "description": "孩子在托育的地方受傷，監視器能不能看，要先分清三種照顧型態。托嬰中心發生托育照顧爭議時，父母、監護人或其他實際照顧之人，要在事件發生或知悉之日起十四日內申請查閱，影音至少保存三十日。幼兒園和居家保母規定不同，幼兒園的影像回到個資法。團保理賠另有兩年期限。",
+    "title": "孩子在托嬰中心受傷，幾天內可申請看監視器？幼兒園團保與求償期限"
+  },
+  "/zh-hant/columns/taiwan-private-infrastructure-construction-income-tax-reporting-draft": {
+    "title": "促參免營所稅十月草案：還沒申請免稅為何先逐年填報建設課稅所得？"
+  },
+  "/zh-hant/columns/taiwan-private-loan-interest-cap-iou-repayment": {
+    "description": "新交出的借款要證明兩件事：金錢所有權已移轉，以及雙方約定返還同額。民法第474條沒有要求必須有借據。主張對自己有利的事實，原則上由主張的人舉證。年息5%只在債務本來應付利息、利率沒約定、又沒有其他法律可據時才適用，交錢本身不會產生利息約定。",
+    "title": "借錢給朋友沒寫借據怎麼舉證？年息上限與未約定還款日時的催告方式"
+  },
+  "/zh-hant/columns/taiwan-private-settlement-claim-fund-limitation": {
+    "description": "2021年騎未投保強制險機車撞傷自行車騎士致頭部重傷失能，駕駛遭特別補償基金求償時抗辯已私下和解、事隔三年才請求不合理。桃園地院2025年簡易一審判決指出被告未提和解證明，且基金請求權時效自補償之日起算兩年，判給付141萬9,327元及利息。",
+    "title": "車禍後駕駛稱已私下和解，未投保強制險的案件如何計算基金求償時效？"
+  },
+  "/zh-hant/columns/taiwan-prize-draw-winner-not-paid-tax-withholding": {
+    "description": "公司、店家發給抽獎獎金或獎品，境內居住者扣給付全額的10%，非境內居住者扣20%。居住者每次應扣繳稅額不超過2,000元者免予扣繳；免的是扣繳，不是稅，獎品仍是當年度綜合所得。只有政府舉辦的獎券中獎獎金，扣繳後不併計綜合所得總額。",
+    "title": "抽獎中獎要繳稅嗎？台灣機會中獎扣繳10%與20%、不給獎與取消資格"
+  },
+  "/zh-hant/columns/taiwan-probation-period-dismissal-notice-severance": {
+    "description": "勞動基準法沒有規定試用期。試用期間內或屆期時要終止契約，仍須有第11條、第12條或第13條但書事由，不能約定任意隨時終止。工資、工時、休假與一般勞工沒有不同。滿三個月前後，預告不一樣；即使不必預告，資遣通報還是要提早十天。只做兩個月，資遣費也不是零。"
+  },
+  "/zh-hant/columns/taiwan-property-damage-crash-move-car-photos-repair-claim": {
+    "description": "無人傷亡且車輛仍能行駛時，駕駛須先標繪車輛位置及現場痕跡，可用拍照或錄影，再把車移到不妨礙交通的地方。事故發生在車道或路肩，須先在後方適當距離設置警告設施。車能開卻不移而妨礙交通，最高可罰1,800元。雙方當場自行和解可不報警，但不會有警方的現場圖或初判表。",
+    "title": "無人受傷且車輛還能開，車禍後如何記錄現場、移車並保留理賠證據？"
+  },
+  "/zh-hant/columns/taiwan-public-contract-mediation-arbitration-same-claim": {
+    "description": "承包商取得4,441萬7,150元仲裁判斷，卻因金錢請求欠缺仲裁協議遭撤銷確定。最高法院指出，先前調解建議僅針對展延工期，機關對工期的答覆不能代替對金錢請求的答覆，調解不成立證明書也補不上差距；依政府採購法進入仲裁，須核對具體請求與調解內容。"
+  },
+  "/zh-hant/columns/taiwan-pursuit-fatal-self-crash-vacated-judgment": {
+    "description": "臺南追車案中，騎士在追逐時滑倒，撞上路旁樹木死亡。一審以傷害致死判處有期徒刑九年；被告死亡後，臺南高分院撤銷原判、改判公訴不受理，不能當成仍有效的有罪判決，二審也沒有作實體無罪判斷。法院分開看傷害故意和死亡因果。路上有砂石時，追車為何仍進入原因判斷，文中另作說明。",
+    "title": "臺南追車案騎士自撞死亡：傷害故意、因果關係與二審撤銷改判公訴不受理"
+  },
+  "/zh-hant/columns/taiwan-racing-no-contact-joint-tort-liability": {
+    "description": "兩車在國道一號南下競速、互相逼車，其中一車追撞未參與競速的車輛，該名駕駛死亡。雲林地院112年度簡字第58號認定，另一名沒有撞上該車的駕駛，過失也是死亡的共同原因，兩人應負連帶賠償責任。車輛有沒有接觸，不能單憑這一點劃定責任。",
+    "title": "國道兩車競速逼車，只有一車撞上第三人，另一名駕駛為何也要連帶賠償？"
+  },
+  "/zh-hant/columns/taiwan-railway-training-ticketing-security-operational-medical-check-draft": {
+    "description": "交通部十一月三日預告修正鐵路人員規則，擬將售票、車站或列車服務、保全維安及設備維修人員明列為鐵路從業人員。草案增列訓練項目，由鐵路機構依工作內容選擇適合的訓練。是否須接受行車人員的技能、體格及精神狀態檢查，仍要看實際執行的職務。",
+    "title": "鐵路訓練草案納入售票與保全，哪些人仍須按行車職務接受技能與體格檢查？"
+  },
+  "/zh-hant/columns/taiwan-rain-rear-end-braking-dashcam": {
+    "description": "雨天發生追撞，煞車燈亮起是前車開始煞車的線索，卻未必看得出原因。道路交通安全規則第94條禁止任意驟然煞車，但遇突發狀況而必須減速時除外。在同一車道跟車，除了準備超越前車的情形，後車應保持隨時能煞停的距離。減速前的影像有助於釐清雙方動向。"
+  },
+  "/zh-hant/columns/taiwan-real-estate-agent-deposit-offer-commission-cap-liability": {
+    "description": "房仲買賣的服務報酬，向買方和賣方收取的合計不得超過實際成交價金6%；租屋則是房東和房客合計不得超過一個半月的租金。這是最高上限，不是固定費率，誰付多少可以談。違反規定已收取的差價或其他報酬，應加計利息後加倍返還。斡旋金可以用要約書取代。",
+    "title": "透過房仲買屋，服務費雙方合計上限是成交價的6%，出價要付斡旋金嗎？"
+  },
+  "/zh-hant/columns/taiwan-red-signal-straight-stop-line-collision": {
+    "description": "碰撞後才拍到紅燈，如何判斷車輛越線時能否直行？先看號誌管的是哪個車道，再從連續原始影像核對車身前端越過停止線時，該方向亮的是什麼燈。當時有沒有允許直行的綠色箭頭、有沒有人指揮交通，也會影響判斷。綠燈車何時看見危險，則關係到駕駛的注意義務。",
+    "title": "紅燈直行碰撞如何核對？停止線前後連續影像、號誌朝向與綠燈車注意義務"
+  },
+  "/zh-hant/columns/taiwan-related-company-loan-permitted-conditions": {
+    "title": "同集團公司借錢何時合法？台灣公司法第15條業務往來與短期融通條件"
+  },
+  "/zh-hant/columns/taiwan-remand-family-visits-contact-challenge": {
+    "description": "家人遭羈押送進看守所，家屬探視須先確認有無禁止接見通信及其範圍；一般被告原則每日接見一次、不逾三十分鐘、最多三人，辯護人接見依刑事訴訟法第34條另有保障。不服羈押裁定原則可於送達後十日內抗告；撤銷與具保停止羈押各有條件資格，兩個月與延押期間亦另有計算。"
+  },
+  "/zh-hant/columns/taiwan-rental-car-uninsured-driver-fund-recourse": {
+    "description": "臺灣新北地方法院2018年一審判決中，駕駛開未投保強制險的自小客車左轉撞傷機車騎士成殘，特別補償基金先補償53萬2,995元後代位求償。駕駛抗辯車是向出租公司租來且公司未投保，法院仍判駕駛給付補償金及利息，投保義務人與賠償義務人可能是兩個人。",
+    "title": "駕駛稱租車公司未保強制險，新北地院一審為何仍判他向基金償還補償金？"
+  },
+  "/zh-hant/columns/taiwan-rental-deposit-foreign-tenant": {
+    "title": "外國人在台灣租屋，房東可收多少押金？住宅押金的上限與返還條件"
+  },
+  "/zh-hant/columns/taiwan-repaired-car-diminished-value-appraisal-evidence": {
+    "description": "車修好後仍可能留下交易價差，但修車費、價差和沒車可用的損失要分開看。嘉義地院二審就原請求的52,000元價差，改判賠償14,700元及利息，15,000元鑑價費則駁回。法院會檢查報告所用的車況、修復方式與估算依據，不是寫多少就判多少。",
+    "title": "事故車修好後還能請求賠償價差嗎？法院為何未按私人鑑價報告全額判賠"
+  },
+  "/zh-hant/columns/taiwan-representative-office-tax-what-it-may-do": {
+    "description": "依公司法第386條，外國公司在台設置辦事處應向主管機關申請登記，代表人可辦理簽約、報價、議價、投標、採購，但不得營業。只替總公司採購、聯絡而未對外營業者，總公司匯入的費用免課營業稅與營所稅，仍須向國稅局報備、記帳，並於給付薪資、租金時依法扣繳。",
+    "title": "外國公司在台辦事處能做什麼？公司法第386條登記、營業限制與扣繳"
+  },
+  "/zh-hant/columns/taiwan-resale-home-loan-shortfall-cash-difference-rescission": {
+    "description": "成屋貸款少於預定金額，要先看契約勾了哪一欄。差額可歸責於買方時，除賣方同意分期外，給付日數不得少於十個金融機構營業日，自接獲通知之日起算；逾期未給付，賣方得解除契約。沒收已付價款另有程序和15%上限。個人屋主賣房，這些條款不會自動適用。",
+    "title": "成屋房貸核貸不足，賣方何時能解約？沒收價款的15%上限適用哪些買賣？"
+  },
+  "/zh-hant/columns/taiwan-resident-tax-overseas-parents-children-dependent-exemption-documents": {
+    "description": "外籍配偶的父母住在國外，仍可能列入台灣綜所稅的扶養親屬免稅額。依所得稅法第17條，納稅義務人與配偶雙方的父母都在直系尊親屬範圍內，申報時須有資料證明親屬關係、生存與實際扶養，並符合年齡或無謀生能力的條件。夫妻即使分開計稅，也不能就同一名受扶養人各扣一次。",
+    "title": "外籍配偶海外父母台灣報稅能列扶養嗎？60歲門檻、證明文件與重複申報"
+  },
+  "/zh-hant/columns/taiwan-restaurant-food-poisoning-compensation-health-bureau-report": {
+    "description": "在台灣吃便當、外送餐點後食物中毒，能否依食安法第56條求償，要看污染類型。符合該條所列情形且受有損害，但難以或無法證明實際損害金額時，可請求法院按每人每一事件新臺幣500元至30萬元計算。該條未列入染有病原性生物的情形，細菌性中毒還要看消保法與民法。",
+    "title": "食物中毒怎麼求償？食安法第56條範圍、消保法懲罰賠償與衛生局通報"
+  },
+  "/zh-hant/columns/taiwan-retaliatory-driving-rear-ended-intentional-injury": {
+    "description": "車尾被撞，不能單憑碰撞位置決定誰有刑事責任。2022年屏東這起糾紛，貨車駕駛朝騎士方向丟出寶特瓶，接著無故向右偏駛並煞車；騎士未保持隨時可以煞停的距離，車頭撞上貨車右側車尾，倒地骨折。一審沒有接受他據此否認傷害行為的說法。"
+  },
+  "/zh-hant/columns/taiwan-ride-hailing-platform-dispatch-license-accident-liability": {
+    "description": "台灣車隊與境外叫車平台合作，誰實際派車、管理駕駛，都要對照契約與操作流程。公路法第56條要求計程車客運服務業向所在地公路主管機關申請核准，領照後始得營業的規定則見於核准經營辦法第6條。交通部10月22日提出的是修正草案，事故責任仍須依個案證據判斷。",
+    "title": "台灣車隊接上境外叫車平台：計程車派遣許可、修正草案與事故賠償責任"
+  },
+  "/zh-hant/columns/taiwan-right-turn-car-straight-motorcycle-evidence": {
+    "description": "汽車右轉與同向直行機車擦撞，只有右轉瞬間亮燈的畫面，無法判斷汽車從哪裡開始打方向燈。準備右轉須在距路口三十公尺前示意，若由慢車道右轉，則應在距路口三十至六十公尺處換入慢車道。可用路口前的連續影像及道路全景核對兩車路徑、標線與劃分島位置。"
+  },
+  "/zh-hant/columns/taiwan-right-turn-crosswalk-pedestrian-dashcam": {
+    "description": "右轉車遇到行人正在走斑馬線，即使車道亮綠燈，依道路交通安全規則第103條第2項仍須暫停讓行。駕駛當時來得及停車嗎？可從原始連續影像比對行人離開路緣、車輛開始轉彎及車頭接近斑馬線的時間。若有車輛或A柱擋住視線，還要核對遮蔽的位置與時間。"
+  },
+  "/zh-hant/columns/taiwan-road-rage-52-seconds-subtracted-case": {
+    "description": "新北中和一名汽車駕駛追上按喇叭的機車，攔下後開窗罵髒話，綠燈後仍擋住去路。一審從約1分54秒的擋車時間扣除紅燈52秒，並認為路夠寬。強制罪與公然侮辱罪，兩審結論都是無罪。高院認為「無禮且不當」，但不具刑罰的可非難性。二審判決不得上訴。",
+    "title": "中和攔車罵髒話案為何兩罪都判無罪？法院如何看待擋車時間與辱罵言詞"
+  },
+  "/zh-hant/columns/taiwan-road-rage-baseball-bat-fracture-damages": {
+    "title": "基隆行車糾紛揮球棒致骨折：傷害罪判刑7個月，民事判賠207萬餘元"
+  },
+  "/zh-hant/columns/taiwan-road-rage-driver-stopped-route-66s-fast-lane": {
+    "description": "台66線內線超車道沒有路燈，速限每小時90公里。駕駛沒有緊急狀況卻驟然煞停，下車敲打後車玻璃，一共停了2分56秒。他說當時車少，要把閃遠光燈的後車攔下來質問。右側卻有27輛車經過時被迫減速，其中4輛亮起警示燈。他承認驟停、逼停，爭的是有沒有公共危險的犯意。"
+  },
+  "/zh-hant/columns/taiwan-road-rage-freeway-chase-own-dashcam-too": {
+    "description": "國道一號南下，白車原本跟在黑車後方，隨後加速並變換車道，兩車發生碰撞。一審認定黑車變換車道時未禮讓白車，白車在對方切入時仍高速行駛，兩人都涉及妨害公眾往來安全。高院指出，認定白車車速的資料是他自己的行車紀錄器。最高法院認為，由競速、追逐畫面可判斷白車速度不亞於黑車。"
+  },
+  "/zh-hant/columns/taiwan-road-rage-started-did-not-matter-driver-blocked": {
+    "description": "南港出口往舊宗路，一名駕駛擋在另一輛車前並持棒狀物下車。對方繼續開了六分鐘，他又從雙黃線左側逆向駛來、再切回右側車道，接著跟著對方左轉攔車並拿球棒下車。士林地院勘驗行車紀錄器，認定已妨害對方行動自由；被告雖稱只是攔車，主文判的是強制罪。第二次停車的路名，判決沒有寫出。"
+  },
+  "/zh-hant/columns/taiwan-road-rage-two-second-stop-taipei-not-enough": {
+    "description": "兩件交通裁決行政訴訟均爭執罰鍰、講習與吊扣牌照六個月。小客車變換車道時暫停約兩秒，法院的疑問是能否排除為了避碰，2萬4,000元等處分經一審撤銷，裁決所上訴遭駁回。機車在橋上煞停，法院認定沒有必須立即停下的突發狀況，1萬6,000元等處分一審敗訴。兩份判決對「惡意」說得不一樣。",
+    "title": "白車變換車道停約兩秒、機車在橋上煞停，兩張罰單為何不同命運？"
+  },
+  "/zh-hant/columns/taiwan-roadside-starting-parking-exit-liability": {
+    "description": "汽機車從路邊或路外起駛進入道路，依道路交通安全規則第89條第1項第7款，起駛前應顯示方向燈、注意前後左右，並讓行進中的人車優先通行，打了燈不代表可直接切入。路外出入口、道路交岔路口與停車場通道的法律前提各異，有優先通行地位仍須看能否注意及避讓。",
+    "title": "路邊起步、停車場駛出誰要先讓誰？起駛讓行規則、出入口性質與避讓判斷"
+  },
+  "/zh-hant/columns/taiwan-same-sex-marriage-foreign-partner-registration": {
+    "title": "外籍伴侶的國家不承認同婚，能在台灣登記嗎？跨國同婚的文件與婚後權益"
+  },
+  "/zh-hant/columns/taiwan-scooter-outer-lane-left-turn-dashcam": {
+    "description": "機車從外側往左與直行車碰上時，不能只看碰撞瞬間或刮痕，影片也看不出機車原本的車道性質。須先核對箭頭標線、禁行機車標示及兩段式左轉標誌。依道路交通安全規則第99條與第102條，變換車道應讓直行車並注意安全距離，轉彎亦應讓直行車先行。轉向起點要對照事故前影像與現場。"
+  },
+  "/zh-hant/columns/taiwan-securities-broker-employee-dispute-sfipc-mediation-foreign-investor": {
+    "description": "營業員在營業時間、營業處所行騙，法院認與執行職務有關，判券商連帶賠償；錢匯進他個人帳戶的部分，認客戶與有過失三成。客戶不知情下被用公司系統賣掉的股票，不適用與有過失。客戶交出密碼請理專私下操作的二審案，法院認屬開戶契約以外的私人委託，券商不必負責。",
+    "title": "營業員盜賣股票、理專私下代操，券商要賠嗎？金融評議與投保中心調處"
+  },
+  "/zh-hant/columns/taiwan-seized-phone-property-return": {
+    "description": "手機被扣押後，若無留存必要，法院應以裁定、檢察官應以命令發還，不必等到結案。請求時可依扣押收據指明手機，並說明無須繼續留存的理由。所有人、持有人或保管人也可請求暫行發還，獲准後須負保管責任。不服檢察官的扣押或發還處分，可依刑事訴訟法第416條在10日內向法院聲請救濟。",
+    "title": "台灣刑事案件手機被扣押：發還條件、暫行發還與第416條10日救濟"
+  },
+  "/zh-hant/columns/taiwan-semiconductor-ai-nstc-university-licensing": {
+    "description": "國科會補助的產學合作中，繳交配合款或約定成果共享，不等於已獲准將 AI 程式裝入產品交付客戶。依作業要點第10點與第13點，須另簽技轉授權合約並區分先期技轉授權金；未繳者於計畫結束後一年內雖有優先協商權，協商完成前仍非已授權，共有與退出處理亦須檢視。",
+    "title": "國科會產學合作 AI 技術交付客戶：先期技轉授權、成果共有與退出"
+  },
+  "/zh-hant/columns/taiwan-semiconductor-core-key-technology-list-trade-secrets": {
+    "title": "台灣國家核心關鍵技術清單：半導體項目、營業秘密刑責與人員赴陸許可"
+  },
+  "/zh-hant/columns/taiwan-semiconductor-employees-overseas-assignment-labor-law": {
+    "description": "半導體業外派赴美、日、德，即使加發津貼，適用勞動基準法第10條之1的調動仍不得違反勞動契約，並須考量能否勝任、搬遷協助與生活利益。派任要釐清原雇主是否繼續僱用、兩地支薪的性質，以及勞保、職災保險與健保。返台繼續工作，與離職後的競業禁止是兩件事。"
+  },
+  "/zh-hant/columns/taiwan-semiconductor-environmental-compliance-wastewater-judgments": {
+    "description": "2013年日月光高雄K7廠放流水的鎳、銅與懸浮固體超標。廠務處處長與三名廢水處理相關人員，依非法清理廢棄物罪各處有期徒刑1年4月至1年10月，均宣告附負擔緩刑，最高法院於2019年駁回上訴。依水污染防治法裁處約1億201萬元罰鍰，最高行政法院不認同該金額，罰鍰處分因此撤銷。",
+    "title": "日月光K7廠放流水超標：刑事緩刑確定與約1億元罰鍰撤銷的兩份判決"
+  },
+  "/zh-hant/columns/taiwan-semiconductor-export-control-entity-list-2025": {
+    "description": "出口實體管理名單自2025年納入華為、中芯等企業後有增刪。國內廠商對名單中受管制實體出貨，須先取得SHTC輸出許可證，否則海關不予放行。設備、材料與IC設計業者要比對當時名單、貨品技術條件、最終使用人與許可期限。維修、測試與小額出貨各有適用條件；台灣許可與美國EAR回答不同問題。"
+  },
+  "/zh-hant/columns/taiwan-semiconductor-foreign-talent-recruitment-law": {
+    "description": "半導體公司聘外籍工程師，通常由雇主申請聘僱許可；本人持有效就業金卡時，工作許可已在卡內。申請途徑取決於實際工作、個人資格與許可類型，工程師職稱不會當然成為特定專業人才。2025年修法放寬工作經驗，但沒有省略許可。超過三百萬元的部分，才進一步談半數免計。",
+    "title": "台灣半導體企業聘外籍工程師：聘僱許可、就業金卡、2025修法與減稅"
+  },
+  "/zh-hant/columns/taiwan-semiconductor-market-entry": {
+    "description": "海外半導體零組件企業接到台灣客戶的訂單，若還要在台備貨、安裝或維修，可先釐清由誰簽約、誰管理庫存、誰派工程師到場。總公司直接銷售和台灣公司買進後轉售，適合的架構可能不同。若規劃在台設立公司，還要另外確認工程師能否在台合法執行工作。"
+  },
+  "/zh-hant/columns/taiwan-semiconductor-overseas-fab-core-key-technology-review": {
+    "title": "台灣半導體赴海外設廠：投審會15億元核准門檻與產創條例第22條新制"
+  },
+  "/zh-hant/columns/taiwan-sentence-fine-conversion-probation-deportation-foreigner": {
+    "title": "刑事判決確定後：易科罰金、易服社會勞動、緩刑要件與外國人驅逐出境"
+  },
+  "/zh-hant/columns/taiwan-settlement-undisclosed-fund-refund": {
+    "description": "機車騎士遭未投保強制險汽車撞傷，在萬華區調解委員會與駕駛以15萬元調解成立，調解書記明不含強制汽車責任保險。騎士事後親簽未獲賠償聲明書，向特別補償基金領取3萬3,256元；臺北地院臺北簡易庭2013年小額民事一審判決，判騎士返還該筆補償金。",
+    "title": "騎士調解後簽下未獲賠償聲明書，為何被判返還基金3萬3,256元？"
+  },
+  "/zh-hant/columns/taiwan-sexual-assault-report-evidence-victim-support": {
+    "description": "還沒決定要不要提告，疑似遭受性侵害仍可先就醫，並由地方防治中心協助驗傷採證與心理支持。性侵害犯罪防治法第17條規定，驗傷採證原則上須經被害人同意，未滿十二歲另有法定代理人同意及例外。偵查、審判時可經被害人同意由他人陪同。不是所有性侵害案件的告訴期間都只有六個月。"
+  },
+  "/zh-hant/columns/taiwan-shared-flat-roommates-sublet-deposit-utilities": {
+    "description": "依民法第443條，房屋除有反對約定外，可把一部分轉租。適用租賃條例的住宅，轉租全部或一部都須經房東書面同意；未經書面同意，房東得提前終止，並要在終止前三十日檢附事證、書面通知。口頭答應並不符合。供休閒或旅遊、政府或專責機構經營、合作社經營，或租期未達三十日的，回到民法。",
+    "title": "合租與二房東分租規定：轉租書面同意、室友連帶責任與押金水電分攤"
+  },
+  "/zh-hant/columns/taiwan-shop-lease-end-restoration-improvement-costs-transfer": {
+    "description": "承租人依民法第431條請求償還裝潢等有益費用，須增加租賃物價值，且房東知情而不反對，於租賃關係終止時以現存增價額為限償還。同意施工不等於答應出錢。這項請求權只有兩年，從哪天起算要另看。可以拆走的設備要恢復牆面；頂讓費由誰保障、押租金如何扣回復原狀費用，文中另作說明。",
+    "title": "台灣店面退租與頂讓：民法第431條裝潢費、回復原狀、押租金與轉租"
+  },
+  "/zh-hant/columns/taiwan-short-term-rental-daily-rent-apartment-illegal-hotel-fines": {
+    "description": "把空房按晚或按週提供給不特定旅客住宿並收費營利，即使只有一間，也須先辦妥旅宿登記。還沒有人訂房，無證刊登住宿廣告就有罰則。房東同意轉租，不能代替這項登記。未領證刊登廣告，依2025年10月的基準，首次即處新臺幣10萬元。"
+  },
+  "/zh-hant/columns/taiwan-sick-leave-half-pay-ten-day-protection": {
+    "description": "適用勞基法者，未住院普通傷病假一年內不得超過三十日；無勞保普通傷病給付時，雇主發半薪，不足則補至半薪。醫師診斷的癌症門診與安胎休養併入住院傷病假，但不當然構成勞保住院診療。修正自2026年1月1日施行，一年十日內另有保障。妊娠未滿三個月流產、未請產假的普通傷病假，不得扣全勤獎金。",
+    "title": "台灣普通傷病假半薪與日數上限：2026年起一年十日保障與全勤獎金"
+  },
+  "/zh-hant/columns/taiwan-small-claims-appeal-from-abroad-deadline-violation-of-law": {
+    "description": "小額訴訟被告敗訴時，法院應依職權宣告假執行，不必等確定就可聲請執行。上訴期間為送達後20日。對方住在國外，若沒有住在法院所在地且能代為上訴的訴訟代理人，亞洲加37日，歐洲、南北美洲與大洋洲加44日。住居仍在台灣的短暫出境，照境內住居地計算。上訴理由很窄，送達也容易出問題。",
+    "title": "對方已經出境，小額判決何時確定？假執行、20日與在途期間怎麼算"
+  },
+  "/zh-hant/columns/taiwan-small-claims-simplified-civil-procedure": {
+    "title": "十萬元以下欠款的小額訴訟，第一審裁判費1,500元，上訴有何限制？"
+  },
+  "/zh-hant/columns/taiwan-spouse-debt-family-living-expenses-joint-liability": {
+    "description": "依民法第1023條夫妻原則各自清償債務，但因第1003條之1家庭生活費用所生債務，夫妻須負連帶責任，債權人得直接向一方請求全額。新北地院2024年判妻子連帶給付丈夫必要住院醫療費，基隆地院2025年則因出借人未能證明借款作家庭生活費而駁回對前妻請求。"
+  },
+  "/zh-hant/columns/taiwan-spouse-life-insurance-insured-written-consent-beneficiary-revocation": {
+    "description": "第三人訂立的死亡保險契約，未經被保險人書面同意並約定保險金額，依保險法第105條無效，兩項缺一不可。同意須本人簽名或蓋章，另一半代簽不符合。要保人得先有第16條的保險利益。同意之後可以反悔，撤銷要通知兩方；受益人由要保人決定。旅平險、意外險是否也要本人同意，本文另說明。",
+    "title": "配偶替你投保壽險或旅平險：保險法第105條書面同意、撤銷與查詢保單"
+  },
+  "/zh-hant/columns/taiwan-stamp-tax-contracts-receipts-foreign-companies": {
+    "description": "統一發票不必貼印花稅，但承攬契據、買賣動產契據仍要繳。承攬契據按千分之一，收據按千分之四，買賣動產契據每件新臺幣12元（截至2026年10月）。同一憑證兼具不同稅率時按較高稅率，雙方各執一份正本就要各自貼用。子公司在台灣簽章而與國外母公司訂的承攬合約，也不算內部單據。"
+  },
+  "/zh-hant/columns/taiwan-stigmatized-property-death-in-house-disclosure-rescission": {
+    "description": "法律沒有凶宅定義，屋內曾有人非自然死亡，買賣不會自動失效。成屋建物現況確認書第7項，把專有部分的非自然死亡分成持有期間與持有前；仲介的不動產說明書只問持有期間。能否解約、只能減價，或算不算瑕疵，要看表格怎麼勾。被騙才買，撤銷要在一年內；另列通知後六個月、交付後五年。",
+    "title": "買到凶宅能解約嗎？台灣建物現況確認書第7項、瑕疵擔保與撤銷期限"
+  },
+  "/zh-hant/columns/taiwan-stock-settlement-default-liquidated-damages-criminal-liability": {
+    "title": "台股T+2交割帳戶錢不夠算違約交割嗎？7%違約金上限與刑事門檻"
+  },
+  "/zh-hant/columns/taiwan-stop-line-reversing-scooter-dashcam": {
+    "description": "轎車越過停止線倒退碰上後方機車，亮起倒車燈只提示動向，駕駛依道路交通安全規則第110條第2款仍須謹慎緩慢後倒並注意車後人車。條文未把所有交岔路口一概列為禁倒車地點；虛構影像呈現兩車動向與碰觸順序，實際違規、倒車前原始影像與修復費用仍須分別查證。",
+    "title": "越過停止線倒退碰上後方機車：道安規則第110條、原始影像與修復費用"
+  },
+  "/zh-hant/columns/taiwan-strike-employer-damages-retaliation-mediation-arbitration": {
+    "description": "因工會活動或爭議行為遭違法解僱、降調或減薪，依工會法第35條無效。勞工可自知悉違反事由或事實發生次日起九十日內，向中央主管機關申請裁決。同一爭議在調解、仲裁或裁決期間，勞方不得罷工，資方不得給予不利待遇。損失算得出來，不代表都能向會員求償。"
+  },
+  "/zh-hant/columns/taiwan-subsidiary-annual-shareholders-meeting-director-term": {
+    "description": "每會計年度終了，營業報告書、財務報表和盈餘分派或虧損撥補，要提請股東同意或股東常會承認。多名股東的股份有限公司，須於年度終了後六個月內開常會，有正當事由並經主管機關核准的除外。政府或法人股東一人的股份有限公司，由董事會行使股東會職權，仍須在期限內承認決算。",
+    "title": "台灣公司年度決算承認與股東會期限：單一法人股東、有限公司與董事任期"
+  },
+  "/zh-hant/columns/taiwan-subsidiary-board-video-proxy-written-vote": {
+    "description": "董事在國外參與台灣董事會，依公司法第205條原則應親自出席，以視訊會議參與者視為親自出席。委託其他董事代理須章程訂定，每次出具列明授權範圍的委託書，代理人以受一人委託為限；當次議案不集會書面表決須章程訂明並經全體董事同意，公開發行股票公司不適用。",
+    "title": "董事在國外開台灣子公司董事會：公司法第205條視訊、代理與書面表決"
+  },
+  "/zh-hant/columns/taiwan-subsidiary-capital-increase-remittance-differs-approved-amount": {
+    "description": "外國母公司匯入的現金增資，股款明細表要填實際繳款日期與金額，不是核准函上的數字。結售為新臺幣的，投資額採扣除手續費及其他相關費用後的淨額；以匯入外匯投資的，依受款銀行核發交易憑證時的買匯匯率換算。變更登記的資本額，應先經會計師查核簽證。",
+    "title": "外資子公司增資匯款與核准額不符：投資額審定、會計師簽證與變更登記"
+  },
+  "/zh-hant/columns/taiwan-subsidiary-corporate-income-tax-calendar": {
+    "description": "曆年制在台子公司每年5月辦理上年度營所稅結算，9月按上年度應納稅額的一半暫繳。未分配盈餘加徵5%，申報時要分清所得年度與盈餘年度。例如2026年的申報期限因假日順延至6月1日，當天截止的是2025年度營所稅結算申報，以及2024年度未分配盈餘申報。"
+  },
+  "/zh-hant/columns/taiwan-summons-defendant-witness-warrant-wanted-notice": {
+    "description": "拿到地檢署傳票，先確認自己是被告或證人。被告經合法傳喚無正當理由不到場，依刑事訴訟法第75條得用拘票拘提而無罰鍰，逃亡或藏匿得通緝。證人經合法傳喚無正當理由不到場，得由法院裁定科新臺幣三萬元以下罰鍰（截至2026年10月）並得拘提，裁定可抗告。",
+    "title": "收到地檢署傳票卻無正當理由不到場，被告會被拘提嗎？證人會被處罰鍰嗎？"
+  },
+  "/zh-hant/columns/taiwan-suspended-sentence-obligations-revocation": {
+    "description": "法院宣告的緩刑期間為二年至五年，自裁判確定日起算，與檢察官緩起訴不同。依刑法第74條，宣告刑二年以下與和解並非必然緩刑，還須符合前案條件並經法院審酌。附加賠償、義務勞務與依第93條付保護管束皆須核對判決附件，再犯與違反負擔的撤銷門檻也各有不同。"
+  },
+  "/zh-hant/columns/taiwan-taoyuan-agricultural-disaster-certificate-low-interest-loan": {
+    "description": "農業部11月4日公告薔琵颱風農業低利貸款，涵蓋桃園九區特定作物及塑膠布溫網室塑膠布（網）。符合資格的自然人須於公告翌日起10個工作日內向公所申請受災證明書，再於核發翌日起30個工作日內向經辦機構申貸，金額仍須按實際受災及復耕、復建、復養需要審核。"
+  },
+  "/zh-hant/columns/taiwan-tax-agreement-mutual-agreement-procedure-double-taxation-relief": {
+    "description": "在台子公司與日本、韓國或越南就同一筆利潤重複課稅時，復查三十天與相互協議的三年要分開算。三個協定都沒有仲裁條款，主管機關的義務是致力協議，沒有要求一定達成；協議達成後，執行不受雙方國內法期間限制。美國母公司沒有協定可用。",
+    "title": "台灣與日韓越重複課稅時，相互協議的三年期限與復查的三十天怎麼算？"
+  },
+  "/zh-hant/columns/taiwan-tax-audit-reexamination-appeal-deadlines": {
+    "description": "核定通知書有應納或應補徵稅額時，復查的三十日自繳納期間屆滿翌日起算；沒有應納稅額的，自送達翌日起算。復查是訴願前必經程序，申請時不必先繳稅。郵寄申請看郵戳日期，親自送件看國稅局收件日。沒有復查就直接訴願，程序上不被允許。"
+  },
+  "/zh-hant/columns/taiwan-telemedicine-foreign-residents-prescription-nhi": {
+    "description": "持外僑居留證視訊看診，要先確認符合哪種通訊診療條件，並核對醫療機構的實施計畫。十種特殊照護之外，山地、離島、偏僻地區與急迫情形另有規定。部分類型禁止初診，其處方限於病情穩定的複診；另有類型初診也可能開立處方。健保投保資格與能否給付，要分開看。"
+  },
+  "/zh-hant/columns/taiwan-tenant-early-lease-termination-notice-penalty": {
+    "title": "一年住宅租約提前終止：定型化契約通知期限、違約金與無賠償終止事由"
+  },
+  "/zh-hant/columns/taiwan-threats-coercion-messages-evidence": {
+    "description": "收到威脅訊息或被堵住去路時，先離開危險再整理報案資料。刑法第305條恐嚇罪看加害生命、身體、自由、名譽或財產之威脅，第304條強制罪看強暴脅迫使人做無義務之事或妨害權利。報案應留帳號、完整對話與現場行為，和解後檢察官仍可能續查，持續騷擾另有保護措施。"
+  },
+  "/zh-hant/columns/taiwan-traffic-accident-delayed-death-causation-negligent-homicide": {
+    "description": "車禍先以過失傷害處理，若事故與日後死亡有因果關係，仍可能改論過失致死；過失傷害是告訴乃論，過失致死則不是。新北地院一審就腦傷後六個月死亡，依長期臥床、肺炎與醫院及法醫回函，認定有相當因果關係。骨折後死亡的另一案，二審仍只認定過失傷害。",
+    "title": "臺灣車禍幾個月後死亡：改論過失致死的相當因果關係與撤回告訴效力"
+  },
+  "/zh-hant/columns/taiwan-traffic-accident-procedure": {
+    "description": "交通事故致人傷亡時，駕駛人應立即救護、報警並保全證據。對方口頭同意或錄音錄影，不能取代這些必要措施；移動車輛也不等於離開現場。僅有財物損害而未採取必要措施便離開，可能受行政處罰，道路交通管理處罰條例第62條要另檢視。傷死後離場是否成立刑法第185條之4，仍須依具體事實判斷。",
+    "title": "台灣交通事故處理與求償：現場報警、證據保全、過失責任與和解書要點"
+  },
+  "/zh-hant/columns/taiwan-traffic-ticket-other-driver-notice": {
+    "description": "車借給別人開，逕行舉發通知單卻寄給車主時，若認為違規應由開車的人負責，應於應到案日期前附證據及應歸責人證明文件，向處罰機關告知。收到通知單後三十日內，也可按罰鍰基準繳納、不經裁決結案。通知單若延遲送達，不能只憑單上日期判斷告知期限。",
+    "title": "逕行舉發交通罰單開給車主，開車的卻是別人：告知應歸責人期限與文件"
+  },
+  "/zh-hant/columns/taiwan-transfer-pricing-documentation-thresholds": {
+    "title": "外商在台子公司移轉訂價三層文據：集團主檔、國別報告門檻與送交期限"
+  },
+  "/zh-hant/columns/taiwan-truck-blocking-multiple-dashcam-evidence": {
+    "description": "大貨車駕駛主張紅色小客車撞上貨車側邊，臺中地院卻從四組行車紀錄器畫面看見貨車加速貼近、超車，再阻擋紅車的行進路線。法院依這些連續動作認定駕駛故意攔擋，在111年度交字第12號行政判決中駁回他撤銷交通裁罰的請求。碰撞位置只是法院勘驗的線索之一。"
+  },
+  "/zh-hant/columns/taiwan-uninsured-settlement-excludes-compulsory-insurance-fund-deduction": {
+    "description": "和解書寫明不含強制險，對方若未投保，仍不能憑此向汽車交通事故特別補償基金另外領足。強制汽車責任保險法第43條第2項不像第31條設有私人約定例外，基金補償時應扣除受害人已收賠償。從新竹與臺南兩案，區分實際收款、法定扣除、基金追償及付款與損害分項核對。"
+  },
+  "/zh-hant/columns/taiwan-union-agreement-collective-contract-individual-employment-effect": {
+    "description": "工會代表有權協商，簽訂團體協約仍須確認授權。除依章程辦理外，可召開會員大會或會員代表大會，由過半數會員或會員代表出席，經出席者三分之二以上決議通過。另一種方式是通知全體會員後，取得四分之三以上會員的書面同意。未依規定辦理的協約，在補行程序追認前不生效力。",
+    "title": "工會簽約後會員有異議，如何看簽約授權、定期協約三年上限與勞動條件？"
+  },
+  "/zh-hant/columns/taiwan-unlicensed-victim-no-contributory-negligence": {
+    "description": "無照騎車會被裁罰，但未必當然構成車禍與有過失。臺灣高等法院2017年判決中，肇事者跨越中央雙黃線提前左轉撞死直行騎士並抗辯對方無照，法院認定車禍純因肇事者過失造成，與被害人有無駕照無關；被害車輛有無投保強制險，也不影響向特別補償基金請求。",
+    "title": "臺灣無照騎車被撞的賠償認定：高院判決看與有過失、強制險與補償基金"
+  },
+  "/zh-hant/columns/taiwan-unpaid-overtime-pay": {
+    "title": "台灣加班費沒給或少給：勞動基準法加給下限、出勤紀錄與請求時效"
+  },
+  "/zh-hant/columns/taiwan-unpaid-tax-exit-ban-responsible-person-liability": {
+    "title": "在台子公司欠稅多少可能限制負責人出境？已確定案件與救濟中的門檻"
+  },
+  "/zh-hant/columns/taiwan-unpaid-wages-insolvent-employer-payment-fund": {
+    "description": "雇主歇業、清算或宣告破產時，未滿六個月的積欠工資，與第一順位抵押權、質權或留置權擔保的債權同一順位，按比例受償。公司仍在營業、只是薪水遲發，還不符合這條。退休金和資遣費由基金一起墊償時，上限是六個月平均工資，且不保證能全額受償。",
+    "title": "雇主歇業、清算或宣告破產後，欠薪、退休金與資遣費如何受償及墊償？"
+  },
+  "/zh-hant/columns/taiwan-unsignalized-roundabout-entry-collision": {
+    "description": "只憑車頭碰上車側的照片或刮痕位置，難以判定兩車進入圓環的先後。依道路交通安全規則第102條第1項第9款，無號誌圓環的進入車須讓已進入圓環車道的車輛先行。實際檢視除須留意有號誌或多車道圓環的差別及環內車注意義務外，也需保留兩車接近入口的連續原始影像。"
+  },
+  "/zh-hant/columns/taiwan-used-car-purchase-accident-flood-mileage-defect": {
+    "description": "買到泡水車、事故車或里程被調低的車，發現應由出賣人負責的瑕疵應即通知。解除或減價可寫在同一封信，也可於六個月內另行表示。出賣人說不知道，擔保責任不會因此消失；故意不告知瑕疵時，買方即使有重大過失，出賣人仍要負責。瑕疵擔保另有五年期間，詐欺撤銷的期間是一年。",
+    "title": "買到泡水車、事故車或調表車：中古車瑕疵擔保6個月、5年與詐欺撤銷"
+  },
+  "/zh-hant/columns/taiwan-vat-foreign-digital-services-registration": {
+    "description": "境外公司在台無固定營業場所，銷售電子勞務給境內自然人的年銷售額超過新臺幣60萬元，就要辦稅籍登記，每兩個月報繳5%營業稅。這項門檻自2025年4月7日起由48萬元調高。判斷個人買方是否在境內，除住所或居所，也看設備位置、帳單地址及IP位址等交易資訊。",
+    "title": "境外電商銷售電子勞務到台灣，何時要辦稅籍登記、由誰報繳營業稅？"
+  },
+  "/zh-hant/columns/taiwan-video-timing-sidewalk-bicycle-alley-scooter-evidence": {
+    "description": "板橋簡易庭勘驗巷口車禍的四支錄影，發現其中一支畫面曾定格、加速，無法如實呈現機車當時的車速。法院也參考其他角度的畫面與現場狀況，一審駁回自行車騎士請求的18萬7,147元及利息。騎士已提起上訴，這項證據判斷與賠償結果都出自一審判決。"
+  },
+  "/zh-hant/columns/taiwan-visa-residence-work-study-family": {
+    "description": "符合條件的外國專業人才，以免簽或停留簽證入境，且已經許可或依法免許可從事專業工作，可直接向移民署申請居留。正式就學與華語研習則受簽證目的與入境方式限制。聘書不等於工作許可，就業服務法第43條以雇主申請為原則，專業人才法另有個人申請及免許可規定。",
+    "title": "外國人來台工作、留學、華語研習或依親：該辦哪種簽證、居留與工作許可"
+  },
+  "/zh-hant/columns/taiwan-visitor-commercial-activity-deportation-entry-ban": {
+    "description": "邀請外國創作者來台宣傳，現場做了什麼會進入移民機關的調查。入出國及移民法第29條禁止使外國人從事與許可停留或居留原因不符的活動。免簽入境並未取得工作許可。目的不符可能被限令十日出國或直接驅逐，十天不是每件都先給；禁止入國年限視處分理由，自出國翌日起算。",
+    "title": "邀外國人免簽來台商業宣傳：移民法第29條、工作許可與禁止入國管制"
+  },
+  "/zh-hant/columns/taiwan-voluntary-resignation-severance": {
+    "title": "台灣自願離職何時能領資遣費？勞動基準法第14條終止契約事由與例外"
+  },
+  "/zh-hant/columns/taiwan-warning-account-foreigners": {
+    "description": "銀行接獲刑案通報後，應暫停警示帳戶的全部交易功能，同一開戶人的其他存款帳戶則受部分交易限制。對列管有疑義，可向銀行問明案號，再洽原通報機關。銀行須依該機關通報或於警示期滿後才能解除限制。被害人匯入而未被提領的款項能否發還，另依通報時點判斷。"
+  },
+  "/zh-hant/columns/taiwan-wedding-photo-banquet-contract-cancellation-deposit": {
+    "description": "喜宴定金不得超過預定總價的兩成，除非雙方約定不收。解約能退多少，要看訂約日距餐會日多久，以及解約通知哪一天到達業者。退九成的區間另有但書，業者保留的定金超過1萬元的部分仍應返還。婚紗攝影沒有退費比例表，違反公告的定型化契約條款無效。",
+    "title": "婚期延後或取消，喜宴定金能退多少？婚紗攝影契約終止後的費用怎麼算"
+  },
+  "/zh-hant/columns/taiwan-workplace-bullying-investigation-hearing-judgment": {
+    "description": "臺北高等行政法院撤銷一件職場霸凌記兩大過免職處分，指出審議前預定懲處結果、未給予陳述機會且事後復審答辯不能補正，及調查報告矛盾等瑕疵。撤銷不等於認定沒有霸凌；私人企業法源與公務員不同，職安法霸凌防治新制已明定公平調查、陳述答辯與即時保護義務。",
+    "title": "職場霸凌免職案為何被撤銷？先宣布懲處再開會的瑕疵與企業職安法義務"
+  },
+  "/zh-hant/columns/taiwan-workplace-sexual-harassment-employer-obligations": {
+    "title": "雇主接獲性騷擾申訴後的通知與結案期限，員工何時可逕向主管機關申訴？"
+  },
+  "/zh-hant/columns/taiwanese-spouse-divorce-agreement-registration": {
+    "description": "跨國夫妻協議離婚，先依雙方國籍、住所及共同生活背景判斷準據法。適用台灣民法第1050條時，須有書面、二人以上證人簽名及戶政登記。戶政司範本另說明，證人須具完全行為能力，並親見或親聞雙方確有離婚真意。若協議寫有「拋棄其餘請求」，應在簽名前釐清範圍。",
+    "title": "與台灣配偶協議離婚：簽字前先確認準據法、證人簽名、條款與戶政登記"
+  },
+  "/zh-hant/columns/taiwanese-spouse-divorce-cross-border-parenting": {
+    "description": "雙方同意離婚，不代表也同意孩子移居海外，即使由一方單獨行使親權，仍須確認他方同意需求、既有裁判限制與準據法。適用台灣法時，法院依民法第1055條之1以子女最佳利益綜合審酌，移居方案應具體說明時差聯繫、就學與醫療銜接、假期跨境會面及扶養費給付。",
+    "title": "與台灣配偶離婚後想帶孩子移居海外：親職計畫、跨境會面與扶養費安排"
+  },
+  "/zh-hant/columns/taiwanese-spouse-divorce-from-abroad": {
+    "description": "人在海外與台灣配偶離婚，是否需要回台，要看案件進度、能否委託他人辦理登記，以及法院是否要求本人到場。準備送達資料時，可列出最後共同住所、已知現址或工作地點，註明查證日期。若海外已有案件，也要先確認手上的文書；收到法院來信，應及時處理。",
+    "title": "人在海外與台灣配偶離婚一定要回台嗎？送達地址、既有案件與到場條件"
+  },
+  "/zh-hant/columns/taken-taiwan-police-station-first-24-hours-not-release": {
+    "description": "檢察官訊問後認為有羈押必要，應自拘提或逮捕時起24小時內向法院聲請，這不是放人的時間。只收到通知書到場說明，這段期間尚未起算。等候通譯最多6小時、表明要選任辯護人後等候最多4小時，不計入這段時間。交保之後，人還是不一定出得了境。"
+  },
+  "/zh-hant/columns/topics/company": {
+    "description": "香港公司來台投資是否觸及陸資審查、增資款與核准函金額不符如何排程審定與變更登記，以及合夥開店退夥與欠款分擔，都是公司設立與投資專欄的收錄主題。頁面另整理晶片出口管制草案、營業秘密與經濟部許可、外商據點被駭通報、董事異議及客戶公司清算債權申報。",
+    "title": "台灣公司設立與投資專欄：陸資、增資與合夥 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/columns/topics/criminal": {
+    "description": "收到刑事判決或證人傳票該怎麼處理，和解金還沒付能否先撤回刑事告訴？此刑事訴訟專欄依主題分類整理昊鼎文章，涵蓋違法吸金、境外詐騙追訴、幫助詐欺、限制出境、傷害驗傷提告、性侵害報案與羈押接見，也收錄20日上訴、緩起訴、緩刑撤銷及易科罰金與社會勞動。",
+    "title": "台灣刑事訴訟主題專欄：上訴、緩起訴與羈押 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/columns/topics/entertainment": {
+    "description": "圍繞韓星李在龍被控撞車後再喝酒、在台灣能否躲過酒駕責任等娛樂法律話題，昊鼎專欄於此獨立頁面依主題分類整理相關文章。目前目錄收錄前述針對撞車後再喝酒與台灣酒駕責任的討論篇目，讓關注娛樂法律話題的讀者能從單一分類入口直接檢索並點閱對應文章內容。",
+    "title": "娛樂法律話題專欄：撞車後再喝酒與台灣酒駕 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/columns/topics/family": {
+    "description": "跨國婚姻與離婚涉及的剩餘財產分配、配偶海外財產、外遇求償蒐證界線，以及家事暫時處分、履行勸告與怠金、改定監護權和禁止出境裁定，均分類收錄於此專欄。文章亦涵蓋跨國同婚戶政登記、繼親收養與子女姓氏、婚約解除、托嬰受傷賠償、配偶欠款及扶養減免。",
+    "title": "台灣跨國婚姻與離婚專欄：監護權與財產分配 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/columns/topics/inheritance": {
+    "description": "家人過世沒留遺囑，誰能繼承、各分多少？如果家人留下債務，拋棄繼承和限定責任該怎麼選？台灣繼承專欄也收錄旅日子女辦理拋棄繼承的三個月期限與駐日代表處驗證，以及死亡前二年內贈與的遺產稅、久未辦理繼承登記和外國人繼承台灣不動產等問題。",
+    "title": "台灣繼承專欄：遺產稅、拋棄繼承與不動產 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/columns/topics/labor": {
+    "description": "勞基法沒有試用期，試用期沒過仍適用資遣規則，不定期契約勞工離職也涉及提前通知天數。勞動與僱傭專欄整理通勤職災認定、八小時職災通報、職場霸凌免職、罷工保護與勞工訴訟費用，並收錄外籍主管責任制、承攬契約風險、跳槽離職證明、家庭看護與眷屬健保。",
+    "title": "台灣勞動與僱傭專欄：職災、資遣與外籍聘僱 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/columns/topics/lawyer": {
+    "description": "人在海外，怎麼委任台灣律師？這個主題頁面依分類整理委任台灣律師相關的昊鼎專欄文章，目前於頁面上已收錄探討人在海外怎麼委任台灣律師的篇目。想查閱海外委任台灣律師專欄文章的讀者，可直接從這個主題分類進入對應頁面閱讀，無須在全站專欄中逐篇搜尋。",
+    "title": "委任台灣律師主題專欄：人在海外怎麼委任 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/columns/topics/litigation": {
+    "description": "香港法院的民事判決已經確定，可以直接在台灣聲請強制執行嗎？股票成交後，交割日帳戶餘額不足，會構成違約交割嗎？訴訟與糾紛專欄也收錄車禍責任與特別補償基金求償，以及房東以欠租為由換鎖時房客可以主張哪些權利、裝潢工程延誤或出現瑕疵時屋主可以怎麼處理。",
+    "title": "台灣訴訟與糾紛專欄：車禍求償與強制執行 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/columns/topics/other": {
+    "description": "從國外帶狗貓回台灣，一定要隔離嗎？在寵物店買的狗貓帶回家幾天就生病，能要求退費嗎？台灣其他法律資訊專欄也收錄寵物美容或寄宿期間發生事故時的業者責任、空拍機的註冊門檻與飛行限制，以及臺中市登山搜救費的上限、在家收費照顧孩子的托育登記問題。",
+    "title": "台灣其他法律資訊專欄：寵物、空拍機與登山 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/columns/topics/tax": {
+    "description": "外籍配偶當年在台不滿183天，該合併申報還是單獨課稅？長輩留下美股或日股，遺產稅要用哪一天的股價？台灣稅務專欄也收錄跨境交易的扣繳、母子公司借款與印花稅問題，以及外商在台子公司欠稅時，限制負責人出境的200萬元門檻與解除條件。",
+    "title": "台灣稅務專欄：跨境扣繳、外商稅負與報稅 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/columns/topics/visa": {
+    "description": "來台工作、讀書或依親，該辦哪一種簽證？台灣簽證與居留專欄整理外僑居留證的初次申辦、延期與資料變更，也收錄就業金卡的申請方式，以及一般申請人、配偶與專業人才申請永久居留的條件。其他主題包括香港居民申請定居、外籍學生的工作許可與每週工時。",
+    "title": "台灣簽證與居留專欄：居留證、依親與歸化 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/columns/unordered-cash-on-delivery-parcel-taiwan": {
+    "description": "收到貨到付款包裹，可先向收件人核對商家、品項、金額及訂單編號。確認未訂購時，中華郵政的代收貨款郵件可以拒收，其他物流業者的拒收與退回方式可向官方客服確認。若家人已經代付，應保留包裝、託運單與付款紀錄，儘速詢問配送業者是否已將款項交給寄件人。",
+    "title": "沒下單的貨到付款包裹如何處理：拒收規定、家人已代付與郵局退款條件"
+  },
+  "/zh-hant/columns/us-living-trust-will-taiwan-property": {
+    "description": "光憑美國的遺囑或可撤銷生前信託，台北的房子和台灣存款都不會直接移轉。登記簿上沒有移轉給受託人並辦理信託登記，公寓在過世時仍是他的財產。遺囑成立及效力依立遺囑時的本國法；方式也可以依訂立地法或死亡時住所地法。帳戶還在他名下時，受託人能否只憑信託文件提領，要先問銀行。",
+    "title": "美國遺囑與生前信託管得到台灣房產存款嗎？信託登記、準據法與特留分"
+  },
+  "/zh-hant/columns/withdraw-capital-taiwan-company": {
+    "description": "出資款進入台灣公司的帳戶後，就屬於公司財產。即使持有全部股權，股東也不能只憑當初出資就把公司存款轉回個人帳戶。公司清償借款、分配盈餘或辦理減資，各有不同條件。若打算永久結束公司，須處理解散與清算；若只辦停業，公司仍然存續，也仍有申報義務。"
+  },
+  "/zh-hant/contact": {
+    "description": "初次詢問請將案件或業務概要及聯絡方式寄至 wei@hoveringlaw.com.tw，勿附身分證字號、護照號碼或銀行帳戶資料。實際諮詢使用英文、中文、日文或韓文。如需以其他語言溝通，請在信中註明，事務所會先確認可行方式，無法保證提供口譯。",
+    "title": "法律諮詢聯絡方式、電子郵件與台北台中據點 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/criminal-litigation": {
+    "description": "在境外犯加重詐欺罪，即使外國判決已確定，回台灣後仍可能因同一行為被追訴。若刑罰已在外國全部或部分執行，台灣法院得免除全部或部分刑罰的執行。其他問題包括收到威脅訊息後如何報案、遭遇性侵害後如何驗傷採證，以及家人被羈押後能否接見。",
+    "title": "台灣刑事訴訟專欄：報案蒐證、偵查與羈押 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/disclaimer": {
+    "description": "本站文章與影片僅供一般參考，具體案件仍須依事實、法規與時間點個別判斷。瀏覽網站、寄信或傳送訊息，不當然成立委任關係。正式法律服務須經案件檢視與雙方確認。外部連結供讀者查閱，本站對第三方內容的正確性及即時性不作保證，過往案例也不代表未來必有相同結果。",
+    "title": "免責聲明：一般資訊性質與委任關係成立條件 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/faq": {
+    "description": "外國公司在台灣設立子公司或分公司，責任由誰承擔？子公司是獨立法人，分公司的責任由外國本公司承擔，設立分公司還須撥付專用營運資金。辦理公司登記需要營業地址，可使用共享辦公空間或商業登記地址，但有些產業可能需要實際營業場所。",
+    "title": "常見問題：公司設立、資遣費與車禍處理 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/guides/taiwan-company-setup": {
+    "description": "台灣公司設立沒有統一的法定最低資本額，會計師查核資本額時仍須考量設立成本。外國投資人通常先辦名稱預查與授權書公證，必要時向經濟部投資審議司申請核准，再開立籌備處帳戶、匯入資本並辦理查核。設立時程依投資核准、銀行審查及產業許可而異。"
+  },
+  "/zh-hant/korean-lawyer-in-taiwan": {
+    "description": "曾雋崴是台灣執業律師，通過韓國語能力測驗 TOPIK 6，可在台北直接以韓文與客戶討論案件事實、文件及程序。他也通過日檢 N1，可用日文討論台灣法律問題，並以繁體中文處理訴訟與契約。事務所另提供國際交易及外國企業來台投資的英文諮詢。",
+    "title": "台北會說韓文的台灣律師曾雋崴與諮詢服務 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/lawyers": {
+    "description": "由主持律師曾雋崴帶領的團隊承辦台灣法律事務及韓台跨境案件，事務所提供韓文、中文、日文與英文溝通。團隊涵蓋專長行政爭訟與民事案件的台灣律師、辦理公司設立與外國人投資核准的法務專員、負責跨語言聯繫的韓國事務長，以及協助稅務財務評估的合作會計師。",
+    "title": "曾雋崴律師與團隊：成員背景與合作會計師 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/lawyers/wei-tseng": {
+    "description": "曾雋崴律師能以韓文、中文、日文直接與客戶溝通，事務所另提供英文諮詢。主要處理台灣公司設立、投資法律顧問、民事訴訟與損害賠償、商標專利、簽證居留，以及家事與勞動爭議。頁內列有律師資格、學經歷與常見問題，律師資訊也可經 YouTube 及 Naver 部落格查證。",
+    "title": "曾雋崴台灣律師簡介：語言能力與服務領域 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/pricing": {
+    "description": "一般法律諮詢須預約，面談或視訊每小時基本費用為新台幣3,000元。單一股東設立資本額在新台幣400萬元以下的公司，基本費用為5萬元，特殊型態另行報價。年度法律顧問基本費用為每年5萬元。民刑事訴訟依個案報價，各項服務的確切費用以初次諮詢後的書面報價為準。",
+    "title": "本所法律諮詢、民刑事訴訟與公司設立收費標準 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/privacy": {
+    "description": "聯絡本所或預約諮詢時，本所可能蒐集姓名、聯絡方式、公司名稱、案件概要及附件。網站也可能記錄連線資料與搜尋字詞。這些資料僅用於回覆詢問、安排會議、評估案件需求、維護網站安全與改善服務品質。若案件處理需要，本所可能在必要範圍內將資料提供給合作的會計、翻譯或行政支援專業人員。",
+    "title": "隱私權政策：個人資料蒐集、使用目的與聯絡 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/semiconductor": {
+    "description": "寫給規劃進入台灣市場的材料、零組件及設備企業。這是與台灣交易的半導體企業法務指引，內容涵蓋 TSMC 供應鏈、營業秘密、出口管制、工程師轉職與競業、公司設立、IP 與專利、契約與款項等台灣半導體供應鏈常見法律與經營議題，並可前往半導體供應商法務說明。"
+  },
+  "/zh-hant/services": {
+    "description": "個人與家庭、勞資與智慧財產及在台外國企業事務，包括契約與車禍損害賠償、離婚親權繼承、刑事偵查與風險評估、解僱資遣費、商標著作權及在台投資顧問。外國當事人進行台灣訴訟程序時，可全程以中文、韓文、日文或英文溝通，有台灣法律問題可來信諮詢。",
+    "title": "台灣法律服務：民刑事、家事、勞資與投資 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/services/civil": {
+    "description": "昊鼎處理貨款未付、預付後未交貨、驗收與品質等契約糾紛，也承辦交通事故及人身傷害求償。傷者可能請求的項目包括醫療費、必要的看護費與交通費，以及復原期間有證明的收入損失。非財產上損害依個案酌定，消費者保護法第51條的懲罰性賠償另有法定要件。",
+    "title": "台灣民事訴訟與損害賠償：契約、貨款與車禍 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/services/criminal": {
+    "description": "準備偵查中的陳述與通譯需求時，先確認是證人、犯罪嫌疑人或其他身分，以及通知由哪個機關發出。告訴乃論之罪的告訴期間，自告訴權人知悉犯人時起算六個月，並非所有刑案都適用同一期限。告訴人不服不起訴處分，得於接受處分書後十日內經原檢察官聲請再議，仍須核對資格、例外及送達所涉及的期間計算。",
+    "title": "台灣刑事訴訟：偵查應對、律師接見與代理 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/services/family": {
+    "description": "在台灣，雙方可以依民法第1050條辦理協議離婚，也可以在法院調解或和解離婚，或由法院裁判離婚。跨國婚姻另須確認管轄、準據法及戶籍程序。涉及外國裁判時，還須確認其在台灣的效力。未成年子女的親權與會面交往，應以子女最佳利益判斷。",
+    "title": "台灣家事法律服務：離婚、財產分配與繼承 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/services/investment": {
+    "description": "子公司、分公司與聯絡處的稅負及參與政府採購的資格有所不同。外國投資人設立公司，常見順序為公司名稱預查、委託書公證，必要時向經濟部投資審議司申請核准，再以公司籌備處名義開立預備帳戶、資本匯入與查核。公司登記與稅籍登記完成後，再將預備帳戶轉為正式帳戶；步驟與時程依個案而異。",
+    "title": "台灣投資與公司設立：型態選擇、審查與登記 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/services/ip": {
+    "description": "台灣商標採先申請主義。韓國企業進入台灣市場前，須先確認商標是否已在台註冊。要在台灣取得商標註冊，即使已在韓國註冊，仍須另行申請。本所協助在台韓國企業規劃專利申請、監控著作權侵權，也處理金融商品爭議、投資契約違約求償及股東間的經營權爭議。",
+    "title": "台灣智慧財產與金融爭議：商標專利與投資 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/services/labor": {
+    "description": "在台灣，雇主依勞動基準法第11條預告終止契約，與勞工依第14條不經預告終止契約，適用事由不同。計算資遣費時，若新舊制年資並存，應分段計算。契約因法定事由終止時，新制年資原則上每滿一年發給半個月平均工資，未滿一年按比例計算，最高為六個月平均工資。",
+    "title": "台灣勞動與僱傭爭議：解僱、資遣費與契約 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/taiwan-litigation-lawyer": {
+    "description": "韓國當事人在台灣遇到契約糾紛、交通事故、刑事調查或家事爭議，可先按時間整理經過、對方資料與損害範圍，再依案情準備契約、通訊紀錄、診斷書或警方資料。評估和解前應確認責任歸屬，安排文件送達與提出時間時，也要把翻譯所需時間算進去。",
+    "title": "台灣訴訟法律諮詢：民刑事、家事與準備資料 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/taiwan-semiconductor-supplier-legal": {
+    "description": "台灣晶圓廠或OSAT（後段封裝測試）要求供應商登錄時，有時會一併要求設立在地公司。我們會依對方表格與往來郵件，確認是否非設立法人不可，或以分公司、既有代理商架構仍可繼續供貨。材料多為定期交貨，設備常涉及安裝與現場服務；品質保證範圍、交期延誤與召回費用，我們會依契約文字逐項核對。",
+    "title": "海外半導體材料與設備供應商在台法務說明 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/tax-accounting": {
+    "title": "外商在台稅務會計：營所稅、扣繳與移轉訂價 | 昊鼎國際法律事務所"
+  },
+  "/zh-hant/traffic-accidents": {
+    "description": "在台灣發生車禍後，除了處理警方資料、醫療費用、保險與和解，若即將前往美國、日本或韓國，也要安排離台後如何聯絡及辦理後續程序。若被害人在車禍數月後死亡，原本的過失傷害案件能否改論過失致死，仍要看證據能否證明車禍與死亡有因果關係。"
+  },
+  "/zh-hant/videos": {
+    "description": "WEI Lawyer YouTube 頻道、Naver 部落格、個人網站與昊鼎官方律師頁面，皆可於此集中查閱。內容對應台灣主持律師曾雋崴承辦的法律主題，涵蓋台灣公司設立、在台投資顧問、契約審閱、民事損害賠償、商標專利、簽證居留及家事勞動爭議。",
+    "title": "曾雋崴律師影音與公開頻道、部落格及簡介 | 昊鼎國際法律事務所"
+  }
+}

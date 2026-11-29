@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { withSeoPageCopy } from '@/lib/seo-page-copy';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
@@ -13,7 +14,7 @@ import {
 
 export const dynamic = 'force-dynamic';
 
-export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+async function buildPageMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   if (!isCriminalBoardLocale(locale)) notFound();
   const copy = criminalBoardCopy[locale];
@@ -84,4 +85,9 @@ export default async function CriminalLitigationPage({ params, searchParams }: {
       </div>
     </div>
   );
+}
+
+export async function generateMetadata(props: Parameters<typeof buildPageMetadata>[0]): Promise<Metadata> {
+  const { locale } = await props.params;
+  return withSeoPageCopy(await buildPageMetadata(props), `/${locale}/criminal-litigation`);
 }

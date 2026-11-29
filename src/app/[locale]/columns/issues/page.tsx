@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { withSeoPageCopy } from '@/lib/seo-page-copy';
 import { notFound } from 'next/navigation';
 import JsonLd from '@/components/JsonLd';
 import PageHeader from '@/components/PageHeader';
@@ -25,7 +26,7 @@ function first(value: string | string[] | undefined): string | undefined {
   return Array.isArray(value) ? value[0] : value;
 }
 
-export async function generateMetadata(props: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+async function buildPageMetadata(props: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await props.params;
   if (!isIssueBoardLocale(locale) || getAllIssuePosts(locale).length === 0) return {};
   const copy = issueBoardCopy[locale];
@@ -99,4 +100,9 @@ export default async function IssueBoardPage(props: {
   if (isApplePresentationLocale(locale)) return <ZhHantColumnsShell locale={locale}>{body}</ZhHantColumnsShell>;
   // en redesign (Opus 5.5 en lane): same blocks inside the en wrapper with the en columns-index styling.
   return locale === 'en' ? <EnIssuesShell>{body}</EnIssuesShell> : body;
+}
+
+export async function generateMetadata(props: Parameters<typeof buildPageMetadata>[0]): Promise<Metadata> {
+  const { locale } = await props.params;
+  return withSeoPageCopy(await buildPageMetadata(props), `/${locale}/columns/issues`);
 }

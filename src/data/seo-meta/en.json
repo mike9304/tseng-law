@@ -1,0 +1,1409 @@
+{
+  "/en/about": {
+    "description": "Attorneys from National Taiwan University founded Hovering in 2016. Its Kaohsiung office handles corporate governance and its Taichung office handles IP.",
+    "title": "Taiwan Law Firm Background, Team & Offices | Hovering Law"
+  },
+  "/en/accessibility": {
+    "description": "Keyboard navigation, heading structure, contrast, and desktop or mobile layouts guide site improvements. Report issues by email or the contact page.",
+    "title": "Website Accessibility Statement & Feedback | Hovering Law"
+  },
+  "/en/columns": {
+    "title": "Taiwan Law Columns: Setup, Labor & Family | Hovering Law"
+  },
+  "/en/columns/baby-taiwan-nationality-birth-registration": {
+    "description": "Expecting a baby in a U.S.-Taiwan family? Separate citizenship, birth records, Taiwan household registration and passports, with official guidance.",
+    "title": "A U.S.-Taiwan Baby: Citizenship, Birth Records, Registration"
+  },
+  "/en/columns/cannabis-thc-cbd-taiwan-penalties-us-visitors": {
+    "description": "Taiwan treats cannabis possession, use and transport differently, and CBD medicines have separate rules. Legality in a US state does not authorize import.",
+    "title": "Cannabis, THC and CBD in Taiwan: Possession and Imports"
+  },
+  "/en/columns/closing-taiwan-subsidiary-branch-liquidation-tax-filings": {
+    "description": "A Taiwan subsidiary’s final-period return is due within 45 days of dissolution approval. The liquidation return can fall due while liquidation is underway."
+  },
+  "/en/columns/enforce-foreign-judgment-in-taiwan": {
+    "description": "To enforce a foreign judgment in Taiwan, creditors often need proof of finality and records showing how the defendant learned of the original proceedings.",
+    "title": "How to Enforce a Foreign Judgment Against Assets in Taiwan"
+  },
+  "/en/columns/enforcing-us-arbitral-award-in-taiwan": {
+    "description": "Taiwan is not a New York Convention state, but its Arbitration Act lets a court recognize a US award by ruling, making it enforceable like a judgment.",
+    "title": "Enforcing a US Arbitral Award in Taiwan: Recognition Ruling"
+  },
+  "/en/columns/foreign-heir-taiwan-succession-law-land": {
+    "description": "Which law decides who inherits land in Taiwan? Limits on foreign ownership apply, and the land office needs estate tax clearance before changing the title."
+  },
+  "/en/columns/foreign-professional-dismissed-taiwan": {
+    "description": "Told your Taiwan job is ending? Check the legal ground, notice pay, severance and any resignation paper first, then what it means for your permit."
+  },
+  "/en/columns/foreigners-buying-property-in-taiwan": {
+    "description": "Taiwan lists South Korea and Japan as fully reciprocal and US buyers by state. Restrictions on assigning presale contracts took effect on July 1, 2023."
+  },
+  "/en/columns/global-minimum-tax-pillar-two-taiwan-subsidiary": {
+    "description": "As of October 2026, official Taiwan texts showed no Pillar Two top-up tax. A Vietnamese parent may still have to test its group's Taiwan profits at 15%.",
+    "title": "Pillar Two and a Taiwan Subsidiary: Parent Runs 15% Test"
+  },
+  "/en/columns/hire-taiwan-lawyer-from-abroad": {
+    "description": "Hiring a Taiwan lawyer from abroad? If you have no place of service in Taiwan, you must name a local service agent when you file or appeal a civil case.",
+    "title": "Hiring a Taiwan Lawyer From Abroad: Retainer, Fees, Papers"
+  },
+  "/en/columns/hiring-in-taiwan-without-local-entity-eor-pe-work-permits": {
+    "description": "A US company can hire staff in Taiwan without a subsidiary. Taiwan labor law applies, and work permits for foreign hires require a Taiwanese employer.",
+    "title": "Hiring in Taiwan Without an Entity: EOR, PE and Work Permits"
+  },
+  "/en/columns/immigration-officer-impersonation-arc-taiwan": {
+    "description": "A call about your Taiwan ARC may need a prompt response. Verify the office, document request and payment channel via NIA contacts you find yourself."
+  },
+  "/en/columns/issues": {
+    "description": "Short explainers set out the Taiwan law behind recent news on tax, visas, and disputes. Each article reflects the reports and law as of publication.",
+    "title": "Taiwan Law in the News: English Explainers | Hovering Law"
+  },
+  "/en/columns/issues/binance-hack-loss-promise-taiwan-account-holders": {
+    "description": "Binance said it would cover the funds stolen from its hot wallets. For Taiwan residents, trading losses and withdrawal delays raise separate questions.",
+    "title": "Binance Hack Loss Promise and Taiwan Resident Account Claims"
+  },
+  "/en/columns/issues/elvis-catalog-filing-taiwan-fair-use": {
+    "description": "Authentic Brands sued Anthropic over 274 Elvis songs. Training copies made in Taipei fall under Taiwan's reproduction right and fair-use factors.",
+    "title": "The Elvis Lawsuit and Fair Use for Training Copies in Taiwan"
+  },
+  "/en/columns/issues/family-office-outside-kaohsiung-english": {
+    "description": "A Taiwan bank's family-office contract should explain fees, outside advisers and data sharing. Check separately whether each will or trust is completed."
+  },
+  "/en/columns/issues/foreign-residents-taiwan-election-campaign": {
+    "description": "Taiwan restricts invitations to foreign nationals to promote a candidate in specified ways, with a narrow spouse exception. Paid work raises other issues.",
+    "title": "Foreign Residents and Taiwan Election Campaigns: The Line"
+  },
+  "/en/columns/issues/grab-foodpanda-taiwan-merger-review-singapore-platforms": {
+    "description": "On October 13, Taiwan’s FTC was still reviewing Grab’s bid for foodpanda’s Taiwan business. The FTC had extended the review period through October 27.",
+    "title": "Grab–foodpanda in Taiwan: Review Status and Closing Terms"
+  },
+  "/en/columns/issues/heirs-transfer-taiwan-listed-shares-deceased-relative": {
+    "description": "Shares in a Taiwan securities account do not pass to heirs automatically. Heirs search holdings, apply via the broker and need an estate tax certificate.",
+    "title": "Inheriting Taiwan Listed Shares: Holdings Search, Transfer"
+  },
+  "/en/columns/issues/kaohsiung-fab-contractor-accident": {
+    "description": "Four contractor workers died at TSMC's Kaohsiung site. Taiwan law separates urgent reporting, site coordination, compensation and fault-based liability.",
+    "title": "Kaohsiung Fab Accident: Owner and Contractor Safety Duties"
+  },
+  "/en/columns/issues/marriage-leave-14-days-foreign-employers": {
+    "description": "From 1 October 2026, employers in Taiwan pay for 14 days of marriage leave, then may claim a full subsidy for days 9–14 from the Bureau of Labor Insurance.",
+    "title": "Taiwan 14-Day Marriage Leave: Payroll and Subsidy Steps"
+  },
+  "/en/columns/issues/micron-ceo-margins-taoyuan-strike-vote": {
+    "description": "Micron's Taoyuan union began voting on whether to authorize a strike. The CEO's remarks on bonuses did not change the employer's duties in the dispute."
+  },
+  "/en/columns/issues/micron-taoyuan-mediation-union-vote-agreement": {
+    "description": "After a November 26 session, Micron's Taoyuan union is due to submit its proposal on December 2, and talks resume December 4. A proposal is no agreement.",
+    "title": "Micron Taoyuan mediation: when a proposal is not agreement"
+  },
+  "/en/columns/issues/paid-bar-host-work-taiwan-arc": {
+    "description": "Paid customer hosting at a bar can fall under Taiwan's immigration social-customs criterion without a conviction. Decisions can be contested on facts.",
+    "title": "Paid Bar Host Work and Your Taiwan Residence Permit Status"
+  },
+  "/en/columns/issues/platforms-asked-to-label-generative-images": {
+    "description": "Taiwan's synthetic-image labeling plan is still being negotiated. For paid ads, the Fraud Crime Hazard Prevention Act already requires deepfake disclosure.",
+    "title": "Taiwan Synthetic Image Labels and the Paid-Ad Deepfake Rule"
+  },
+  "/en/columns/issues/staged-collision-gps-indictment-personal-data": {
+    "description": "New Taipei prosecutors indicted five people over an alleged staged collision that injured a comedian. An indictment is a charge, not a conviction.",
+    "title": "Alleged Staged Scooter Crash: Five Indicted in New Taipei"
+  },
+  "/en/columns/issues/supreme-court-ai-appellate-briefs": {
+    "description": "In a criminal appeal, Taiwan’s Supreme Court distinguished how the brief was drafted from whether it identified exactly how the judgment violated the law."
+  },
+  "/en/columns/issues/taiwan-3m-private-placement-share-resale-restrictions": {
+    "description": "Genius Electronic Optical's private placement to 3M has closing conditions. Taiwan's resale periods run from share delivery, with statutory exceptions."
+  },
+  "/en/columns/issues/taiwan-6g-trial-network-approval-service-fees": {
+    "description": "For overseas suppliers planning trials on Taiwan's 6G-FORMOSA network, the network manager's approval, permitted experiments and rules on user fees matter.",
+    "title": "Taiwan 6G Trials: Network Approval and the Limits on Fees"
+  },
+  "/en/columns/issues/taiwan-air-permit-renewal-pending-review": {
+    "description": "In Taiwan, a plant may keep operating after its air permit expires if it applied for renewal on time and agency review is holding up the decision.",
+    "title": "Taiwan Air Permits: Operating While a Renewal Is Pending"
+  },
+  "/en/columns/issues/taiwan-bank-broker-cross-credit-check-investment-loans": {
+    "description": "In Taiwan, new personal investment loans and certain new or increased broker credit lines trigger different checks. Each requires the borrower's consent.",
+    "title": "When Taiwan Banks and Brokers Check a Borrower's Credit"
+  },
+  "/en/columns/issues/taiwan-biotech-platform-patent-knowhow-sublicensing": {
+    "description": "For Taiwan invention patents and know-how protected as a trade secret, sublicensing rights under an exclusive biotech license differ by type of asset."
+  },
+  "/en/columns/issues/taiwan-blocks-grab-foodpanda-uber-stake": {
+    "description": "On October 21, 2026, Taiwan’s FTC blocked Grab’s bid for foodpanda’s Taiwan business, citing Uber’s minority stake and rejecting the remedies Grab offered."
+  },
+  "/en/columns/issues/taiwan-branch-prc-control-third-country-investor": {
+    "description": "A reported dispute over a Singapore company's Taiwan branch turns on mainland control. Review both ownership and control before choosing an approval route.",
+    "title": "PRC control and whether it changes a Taiwan branch approval"
+  },
+  "/en/columns/issues/taiwan-cfc-financial-statements-deadline-fvpl-election": {
+    "description": "Calendar-year businesses with an approved extension must supply 2025 CFC financial statements by December 1, 2026. Missing them can risk the FVPL election."
+  },
+  "/en/columns/issues/taiwan-chip-bill-export-permit-china-foreign-companies": {
+    "description": "A Legislative Yuan hearing examined a draft requiring permits to ship certain chips to China, with up to 10 years in prison proposed. Nothing has passed.",
+    "title": "Taiwan Chip Bill: China Export Permits and Transshipment"
+  },
+  "/en/columns/issues/taiwan-company-crypto-binance-hack-tax-loss": {
+    "description": "Taiwan's 2022 tax guidance covers bad debts from the FTX bankruptcy. For Binance, a company's tax treatment depends on its loss and its accounting records.",
+    "title": "Binance Hack: Tax Loss for a Taiwan Company or Individual"
+  },
+  "/en/columns/issues/taiwan-company-offshore-fund-gains-income-tax": {
+    "description": "The Northern Area tax bureau says a company with its head office in Taiwan must include gains from selling offshore funds in its annual taxable income.",
+    "title": "Taiwan Company Tax Return: Offshore Fund Disposal Gains"
+  },
+  "/en/columns/issues/taiwan-comparative-product-tests-misleading-advertising": {
+    "description": "Taiwan's FTC fined a seller whose comparison ignored a rival device's operating conditions and firmware updates. The test method and claim both matter."
+  },
+  "/en/columns/issues/taiwan-corporate-litigation-damages-income-recognition": {
+    "description": "In a Taipei tax bureau example, a company had to report damages for the year the judgment became final. The transfer date alone cannot settle the tax year."
+  },
+  "/en/columns/issues/taiwan-cyberlink-app-suspension-material-disclosure": {
+    "description": "CyberLink's suspended Apple downloads raise a timing question. Taiwan's reporting deadline for material events turns on the event, with added TWSE rules."
+  },
+  "/en/columns/issues/taiwan-dividends-resident-foreigners-8-5-credit-or-28-percent": {
+    "description": "Taiwan tax residents make one choice for all household dividends from Taiwan. They can claim an 8.5% credit capped at NT$80,000 or pay a separate 28% tax.",
+    "title": "Taiwan Dividend Tax for Residents: 8.5% Credit or 28% Rate"
+  },
+  "/en/columns/issues/taiwan-drone-cooperation-foreign-operator-flight-permission": {
+    "description": "A foreign-led drone demo in Taiwan raises separate questions: foreign credentials, the operator's legal identity and the proposed flight location."
+  },
+  "/en/columns/issues/taiwan-drug-detention-family-abroad": {
+    "description": "If a relative is held in Taiwan over a drug allegation, families abroad can ask about contact limits, counsel, an interpreter and prisoner transfer."
+  },
+  "/en/columns/issues/taiwan-employee-stock-trust-foreign-employees-leaving-taiwan": {
+    "description": "From December 21, foreign staff of Taiwan's listed firms and affiliates can join employee stock ownership trusts. Leaving Taiwan affects dividend tax.",
+    "title": "Leaving Taiwan With Shares Held in an Employee Stock Trust"
+  },
+  "/en/columns/issues/taiwan-factory-injury-medical-form": {
+    "description": "Hurt at a factory in Taiwan? Get care even if your employer withholds the medical form. The Labor Insurance Bureau can issue it after checking the facts.",
+    "title": "Taiwan Factory Injury: Getting Care Without the Medical Form"
+  },
+  "/en/columns/issues/taiwan-festival-security-restraint-mutual-injury-complaints": {
+    "description": "After a Nuit Blanche scuffle in Taipei, both men plan injury complaints. Who may restrain whom, a separate fine and residence-permit effects are covered.",
+    "title": "Taiwan Event Security Restraint and Mutual Injury Complaints"
+  },
+  "/en/columns/issues/taiwan-financial-agentic-ai-consultation-data-use": {
+    "description": "Taiwan’s FSC sought input on systems that can call tools in finance. Permission to read a bank file does not authorize a supplier to initiate payments.",
+    "title": "Does Read Access Let a Taiwan Bank’s Supplier Send Payments?"
+  },
+  "/en/columns/issues/taiwan-firewalking-injury-voluntary-participation-liability": {
+    "description": "Burns at a temple firewalking ceremony raise Civil Code questions of unlawful injury, fault and causation. A participant's negligence can cut compensation.",
+    "title": "Taiwan Firewalking Injuries: Negligence and Fault Issues"
+  },
+  "/en/columns/issues/taiwan-food-imports-overseas-recall-labeling": {
+    "description": "TFDA said an Australian Nissin noodle recall does not apply to Taiwan, where labels declare milk. Actual stock and the recall trigger decide the response.",
+    "title": "Taiwan Food Imports: Overseas Recalls and Labeling Rules"
+  },
+  "/en/columns/issues/taiwan-foreign-employee-shareholding-trust-opening": {
+    "description": "Taiwan plans to open employee shareholding trusts to foreign staff of qualifying listed groups. Eligibility, contributions and payout terms shape benefits."
+  },
+  "/en/columns/issues/taiwan-foreign-issuer-independent-director-vacancies": {
+    "description": "Taiwan fined the responsible person at Yeong Guan Energy for missing the 60-day deadline to hold a shareholders’ meeting to elect replacement directors."
+  },
+  "/en/columns/issues/taiwan-fund-manager-personal-trades-reporting": {
+    "description": "Taiwan is reviewing fund-industry personal trading limits. Existing transaction reports, family-interest disclosures and recusal duties remain relevant."
+  },
+  "/en/columns/issues/taiwan-hiring-public-judgments-criminal-record-data": {
+    "description": "When may a Taiwan hiring team collect criminal-record information? Public access, a lawful exception and job-related necessity are distinct issues."
+  },
+  "/en/columns/issues/taiwan-home-safety-therapy-services-professional-qualifications": {
+    "description": "In Taiwan, the work a home-safety provider does determines which qualifications apply. Whether it requires a physician's referral is a separate issue.",
+    "title": "Taiwan Home-Safety Services and Therapy Licensing Rules"
+  },
+  "/en/columns/issues/taiwan-ifrs18-management-performance-measures-audit-proposal": {
+    "description": "Taiwan's regulator proposed aligning auditor procedures with IFRS 18. Issuer disclosures on management performance measures are scheduled to start in 2028."
+  },
+  "/en/columns/issues/taiwan-investor-meeting-material-information-trading-ban": {
+    "description": "Taiwan's trading restriction can last 18 hours after a listed company's material information is publicly disclosed. What the investor learned matters.",
+    "title": "Taiwan Investor Meetings and the 18-Hour Trading Restriction"
+  },
+  "/en/columns/issues/taiwan-invoice-lottery-foreign-residents-prize-claims": {
+    "description": "A passport can prove identity for a Taiwan invoice prize claim. Business-buyer invoices and invoices used to apply for a tourist VAT refund are excluded.",
+    "title": "Taiwan Invoice Lottery Claims by Foreign Residents: Rules"
+  },
+  "/en/columns/issues/taiwan-job-ad-salary-disclosure-proposal": {
+    "description": "Taiwan is considering a higher salary-disclosure threshold, but the current rule still covers job vacancies with regular monthly pay below NT$40,000.",
+    "title": "Taiwan Job Ads: The Current Salary Disclosure Rule Explained"
+  },
+  "/en/columns/issues/taiwan-kenting-typhoon-warning-zone-foreign-visitors": {
+    "description": "In a typhoon warning zone on Kenting’s coast, unauthorized entry can lead to a fine even without a personal warning. Refusal to leave is a separate ground."
+  },
+  "/en/columns/issues/taiwan-mailed-plants-seeds-recipient-quarantine": {
+    "description": "If mailed seeds or plants arrive in Taiwan without quarantine clearance, the recipient can be required to apply at once to the plant quarantine authority.",
+    "title": "Seeds mailed to Taiwan: the recipient's quarantine step"
+  },
+  "/en/columns/issues/taiwan-micron-group-enterprise-union-registration": {
+    "description": "A Taiwan corporate union can span qualifying related companies. Organizers have 30 days from their inaugural meeting to file the registration application.",
+    "title": "Micron Union Application and Taiwan Corporate-Group Unions"
+  },
+  "/en/columns/issues/taiwan-minimum-wage-repeat-violation-fines-2027": {
+    "description": "From January 1, 2027, Taiwan's labor penalty rules will count repeat violations of the same provision over three years. Local fine schedules also matter."
+  },
+  "/en/columns/issues/taiwan-new-york-power-of-attorney-breach-revocation": {
+    "description": "Taiwan's consular bureau says the New York breach left authentication intact. For powers governed by Taiwan law, the Civil Code still governs revocation."
+  },
+  "/en/columns/issues/taiwan-office-artwork-tax-depreciation": {
+    "description": "Taipei's tax bureau says collectible artwork and antiques displayed in business premises cannot be depreciated for enterprise income tax in Taiwan.",
+    "title": "Can Companies in Taiwan Depreciate Collectible Office Art?"
+  },
+  "/en/columns/issues/taiwan-offshore-wind-supervised-payment-subcontractor": {
+    "description": "An owner's offer to pay a subcontractor directly may cover only an approved invoice. Whether the owner owes the remaining balance is a separate question.",
+    "title": "Who Owes the Balance on a Taiwan Wind Project Subcontract?"
+  },
+  "/en/columns/issues/taiwan-parent-subsidiary-merger-cfc-income-return": {
+    "description": "A November 20 ruling moves the CFC calculation from an absorbed Taiwan subsidiary's final return to the surviving parent's annual return. It still files.",
+    "title": "Taiwan parent-subsidiary merger: who reports the CFC income"
+  },
+  "/en/columns/issues/taiwan-postpartum-center-suspension-refund-rights": {
+    "description": "After a Kaohsiung postpartum center suspended care, Taiwan's mandatory contract terms set refund and damages rules depending on why a stay cannot continue."
+  },
+  "/en/columns/issues/taiwan-ppp-selection-committee-bid-adviser-conflict": {
+    "description": "A bidder for a Taiwan infrastructure PPP may be ineligible for first or second place if a panel member helps it apply after receiving selection materials.",
+    "title": "Taiwan Infrastructure Bids: Panel Member Help to Applicants"
+  },
+  "/en/columns/issues/taiwan-presale-home-deposit-contract-review": {
+    "description": "Taiwan's Fair Trade Commission fined a developer and a sales agency for demanding a deposit before buyers could take a presale contract away to read it.",
+    "title": "Taiwan Presale Contracts: Reading Terms Before a Deposit"
+  },
+  "/en/columns/issues/taiwan-prescription-medicine-driving-criminal-test": {
+    "description": "A prescription alone does not settle a Taiwan drug-driving case. From October 31, 2026, driving after using controlled drugs carries license revocation.",
+    "title": "Prescription Medicine and Drug Driving Law in Taiwan Today"
+  },
+  "/en/columns/issues/taiwan-pride-workplace-sexual-orientation-discrimination": {
+    "description": "In Taiwan, an employee or applicant alleging sexual-orientation discrimination shifts the burden of proof with a prima facie showing of unequal treatment.",
+    "title": "Taiwan Workplace Sexual-Orientation Discrimination and Proof"
+  },
+  "/en/columns/issues/taiwan-proposed-cash-aprc-spouse-arc": {
+    "description": "Taiwan's October 2026 cash-payment plan names permanent residents and resident spouses of nationals. The budget is under review; a work ARC is not named."
+  },
+  "/en/columns/issues/taiwan-proteomics-partnership-human-research-consent": {
+    "description": "Alamar's protein-analysis platform is now in Taiwan. Projects using human samples or medical data need assessment under Taiwan's human research law.",
+    "title": "Taiwan Proteomics Research: Ethics Review and Human Samples"
+  },
+  "/en/columns/issues/taiwan-railway-track-trespass-fine-alishan-tent": {
+    "description": "Taiwan bars pedestrians from track areas closed to the public unless an announced exception applies. Fines under the Railway Act start at NT$10,000.",
+    "title": "Taiwan Railway Tracks: When Walking on Them Draws a Fine"
+  },
+  "/en/columns/issues/taiwan-ride-hail-passenger-abandonment-lay-judge-trial": {
+    "description": "In a Route 64 passenger death trial in New Taipei, prosecutors allege abandonment resulting in death. The ride-hail driver admits only negligent homicide."
+  },
+  "/en/columns/issues/taiwan-sales-returns-tax-year-evidence": {
+    "description": "A sales return is booked in the year the goods come back. Goods sold in December 2024 and returned in January 2025 belonged in 2025. Proof is required.",
+    "title": "Taiwan sales returns: the tax year is when goods come back"
+  },
+  "/en/columns/issues/taiwan-senior-nhi-subsidy-returning-parent-enrollment": {
+    "description": "For a returning parent with ROC nationality, NHI enrollment depends on household registration and insurance history. An old card cannot establish coverage.",
+    "title": "Returning to Taiwan: A Parent's NHI Enrollment Date Rules"
+  },
+  "/en/columns/issues/taiwan-server-patent-investigation-contract-costs": {
+    "description": "A US patent investigation of Taiwan server suppliers has no infringement finding. A contract may separate claim-triggered costs from post-finding losses.",
+    "title": "Taiwan Supply Contracts and Patent Defense Cost Clauses"
+  },
+  "/en/columns/issues/taiwan-shares-offshore-collateral-pledge-creation": {
+    "description": "Taiwan rules define institutions and shares eligible for offshore collateral, and the financing agreement does not replace the local pledge-entry process.",
+    "title": "Taiwan Shares as Offshore Collateral: Pledge and Custody"
+  },
+  "/en/columns/issues/taiwan-sinopac-unauthorized-bank-transfer-consumer-complaint": {
+    "description": "For eligible Taiwan bank customers, the 30-day and 60-day periods turn on when the bank receives the complaint and when its reply reaches the customer.",
+    "title": "Unauthorized Bank Transfers in Taiwan: Complaint Deadlines"
+  },
+  "/en/columns/issues/taiwan-stablecoin-draft-issuer-permission": {
+    "description": "Once in force, Taiwan's virtual-asset law will offer a trading approval route for stablecoins used in covered services. Operator licensing is separate.",
+    "title": "Overseas Stablecoin on a Taiwan Platform: Approval Route"
+  },
+  "/en/columns/issues/taiwan-strike-vote-employer-profit-sharing": {
+    "description": "A Taiwan union strike vote raises questions about lawful strike procedure and employee pay. Company articles and existing records guide the response."
+  },
+  "/en/columns/issues/taiwan-subsidiary-intercompany-loan-debt-to-equity": {
+    "description": "Foreign shareholders can use claims against a Taiwan company limited by shares as capital. The board sets the offset. Foreign investment approval applies."
+  },
+  "/en/columns/issues/taiwan-successive-inheritance-home-sale-tax-shares": {
+    "description": "A November 24 notice describes one home inherited in two stages. One half used the older sale-tax regime and the other the newer house-and-land regime.",
+    "title": "Successive inheritance of one Taiwan home and two sale taxes"
+  },
+  "/en/columns/issues/taiwan-systex-tender-offer-withdrawal-payment": {
+    "description": "Taiwan Mobile's Systex tender offer met its conditions. For overseas holders, the announcement can restrict withdrawal; the prospectus governs payment.",
+    "title": "Taiwan Tender Offers: Withdrawal, Payment, Unbought Shares"
+  },
+  "/en/columns/issues/taiwan-tax-appeal-property-disposal-ban": {
+    "description": "In Taiwan, re-examination can delay referral for compulsory execution. The tax office may still restrict the transfer of property worth the unpaid tax.",
+    "title": "Taiwan Tax Re-Examination and Property Transfer Restrictions"
+  },
+  "/en/columns/issues/taiwan-techcrunch-demo-patent-grace-period": {
+    "description": "A public demo abroad can matter for a Taiwan patent filing. The public-disclosure grace period and the foreign-priority deadline run from different events.",
+    "title": "Taiwan Patent Grace Period After a Public Demo Overseas"
+  },
+  "/en/columns/issues/taiwan-thai-farm-recruitment-work-permit-raid": {
+    "description": "TikTok videos led Taiwan's immigration agency to 20 overstaying Thai nationals and five suspected illegal employers. Each worker must be authorized."
+  },
+  "/en/columns/issues/taiwan-tisa-tax-deduction-proposal-foreign-residents": {
+    "description": "Taiwan’s Cabinet backed a TISA deduction of up to NT$24,000 per eligible person per year. A foreign resident’s eligibility depends on future legislation."
+  },
+  "/en/columns/issues/taiwan-typhoon-champi-insurance-notice-payment": {
+    "description": "Taiwan's regulator urged insurers to process Typhoon Champi claims. Coverage, notice and payment are separate; the five-day notice rule has exceptions.",
+    "title": "Typhoon Champi Insurance Claims: Taiwan Notice and Payment"
+  },
+  "/en/columns/issues/taiwan-us-rd-platform-subsidy-ip-ownership": {
+    "description": "Taiwan companies funded through the new Taiwan–US R&D platform must sign an A+ grant contract covering milestones, payments and research-result ownership.",
+    "title": "Taiwan–US A+ R&D Grants: What the Contract Must Cover Now"
+  },
+  "/en/columns/issues/taiwan-work-injury-return-to-work-plan-disagreement": {
+    "description": "In Taiwan, either side can seek help after a work injury. If the worker cannot resume the old job, a suitable reassignment requires both parties’ consent.",
+    "title": "Taiwan Workplace Injury: Return-to-Work Plans in Dispute"
+  },
+  "/en/columns/issues/us-301-proposal-taiwan-supplier-price": {
+    "description": "The November 25 proposal sets no final duty and does not itself change a price. One option is up to 15% net of most-favored-nation and existing 301 rates.",
+    "title": "Proposed U.S. Section 301 tariffs and a Taiwan supply price"
+  },
+  "/en/columns/korean-national-dies-in-taiwan-inheritance-estate-tax": {
+    "description": "When a Korean national living in Taiwan dies there, Korean law generally decides the heirs, while Taiwan taxes only Taiwan assets and limits deductions."
+  },
+  "/en/columns/marrying-taiwanese-national-registration-checklist": {
+    "description": "Where will a U.S.-Taiwan couple marry? Plan document verification, household registration and spouse visas before booking travel and appointments."
+  },
+  "/en/columns/micron-taiwan-trade-secret-cases-lessons-for-us-companies": {
+    "description": "UMC, Fujian Jinhua and individuals saw different outcomes in Micron's DRAM dispute. The Taiwan court required evidence of measures to prevent misuse.",
+    "title": "Micron's Taiwan Dispute: Trade Secrets, Employees and Proof"
+  },
+  "/en/columns/recovering-unpaid-invoices-from-taiwan-customers": {
+    "description": "Under Taiwan law, a merchant has two years to claim the price of goods sold. A demand letter stops the clock only if the merchant sues within six months.",
+    "title": "When a Taiwan Customer Fails to Pay an Invoice for Goods"
+  },
+  "/en/columns/selling-shares-taiwan-company-securities-transaction-tax-agreements": {
+    "description": "A foreign parent selling shares in its Taiwan subsidiary bears a 0.3% tax on the price if the shares qualify as securities. The buyer collects the tax."
+  },
+  "/en/columns/singapore-arbitration-clause-taiwan-supply-contract": {
+    "description": "A Singapore buyer of Taiwan goods should tie the arbitration clause to the contracting supplier, its assets and Taiwan enforcement before signing."
+  },
+  "/en/columns/singapore-brand-franchising-taiwan-fair-trade-disclosure-ten-day-rule": {
+    "description": "A franchisor generally must give seven categories at least ten days before a franchise or binding deposit is signed and allow at least five days to review."
+  },
+  "/en/columns/singapore-company-taiwan-employment-non-compete-severance-trade-secrets": {
+    "description": "Under Taiwan's Labor Standards Act, a post-employment non-compete without reasonable compensation is void. Unpaid regional boilerplate does not hold up."
+  },
+  "/en/columns/singapore-employee-assigned-taiwan-salary-tax-183-days-new-agreement": {
+    "description": "Taiwan can tax salary for work done there even on Singapore payroll. Under the new agreement, relief requires the 183-day limit and two other tests."
+  },
+  "/en/columns/singapore-engineers-short-term-contract-work-taiwan-work-permit-30-90-days": {
+    "description": "For qualifying installation work in Taiwan, an entry visa or entry permit counts as a work permit if the engineer stays in Taiwan for no more than 30 days.",
+    "title": "Do engineers need a Taiwan work permit for installation?"
+  },
+  "/en/columns/singapore-holding-company-taiwan-investment-screening-mainland-capital-rules": {
+    "description": "A third-area company is a Mainland investor if Mainland parties hold more than 30% of its shares or capital, directly or indirectly, or can control it."
+  },
+  "/en/columns/singapore-taiwan-tax-agreement-2027-dividends-interest-royalties-service-pe": {
+    "description": "For Taiwan withholding tax, 10% treaty caps may apply to qualifying dividends, interest and royalties payable to Singapore residents from January 1, 2027."
+  },
+  "/en/columns/taiwan-accident-police-records": {
+    "description": "Police records after a crash in Taiwan can be requested in stages. Using the national portal and appointing someone to act for you each have conditions.",
+    "title": "Paperwork After a Crash in Taiwan: Police Records and Agents"
+  },
+  "/en/columns/taiwan-account-provider-scam-victim-civil-damages": {
+    "description": "A scam victim can sue the holder of a Taiwan account used in a scam, even after prosecutors declined to charge. Four rulings turned on the holder's fault."
+  },
+  "/en/columns/taiwan-amusement-park-water-park-injury-liability-insurance": {
+    "title": "Taiwan Amusement Park Injury: Is a No-Liability Line Valid?"
+  },
+  "/en/columns/taiwan-apartment-ev-charger-common-area-judgment": {
+    "description": "Wiring an EV charger in a Taiwan parking bay may require consent to use shared areas. A court upheld removal because the resident had not obtained consent."
+  },
+  "/en/columns/taiwan-apartment-guard-desk-parcel-loss-security-company-liability": {
+    "description": "If a parcel goes missing at a guard desk in Taiwan, who employs the guard and who signed the security contract help determine whom the resident can sue."
+  },
+  "/en/columns/taiwan-apartment-management-committee-fees-rules": {
+    "description": "Taiwan's Condominium Administration Act decides who pays for shared parts, how a committee collects unpaid fees and how building rules bind tenants."
+  },
+  "/en/columns/taiwan-apartment-neighbor-secondhand-smoke-rules-remedies": {
+    "description": "Taiwan bans smoking in elevators. A neighbor's flat isn't on the list, but smoking indoors is banned if a pregnant woman or a child under three is present."
+  },
+  "/en/columns/taiwan-apartment-parking-space-common-area-exclusive-use-dispute": {
+    "description": "Many basement parking spaces in Taiwan are common areas. Who can park in a given space depends on how it is registered and what the building rules say.",
+    "title": "Taiwan Apartment Parking Spaces: Common Area and Lotteries"
+  },
+  "/en/columns/taiwan-arc-first-application": {
+    "title": "First Taiwan ARC Application: Deadline, Documents, Channels"
+  },
+  "/en/columns/taiwan-assault-injury-self-defense-compensation": {
+    "description": "After assault in Taiwan, medical records, video and a complaint serve different purposes. Ordinary injury has a six-month complaint clock, with exceptions.",
+    "title": "Assault in Taiwan: Injury Evidence, Self-Defense, Damages"
+  },
+  "/en/columns/taiwan-bank-inheritance-us-power-of-attorney": {
+    "description": "Before signing a power of attorney in the U.S., confirm the Taiwan bank's inheritance rules, the agent's powers and the document-authentication route."
+  },
+  "/en/columns/taiwan-branch-tax-head-office-expense-allocation": {
+    "description": "A Taiwan branch may deduct part of its head office’s overhead if it meets two tests and files a CPA-certified report. Revenue usually determines the share."
+  },
+  "/en/columns/taiwan-bringing-dog-cat-import-quarantine-rabies": {
+    "description": "Dogs and cats from rabies-free places can enter Taiwan without quarantine with the right papers. For pets from other places, seven days is the default.",
+    "title": "Bringing a Dog or Cat to Taiwan: Rabies Quarantine Rules"
+  },
+  "/en/columns/taiwan-broken-engagement-gifts-betrothal-money-return": {
+    "description": "If a Taiwan engagement is void, rescinded or revoked, either party may seek the return of gifts made because of it. Fault matters for a damages claim."
+  },
+  "/en/columns/taiwan-business-acquisition-engineer-employment": {
+    "description": "US buyers of a Taiwan business should tell a share purchase from a change of employer when planning employee notices and recognition of prior service."
+  },
+  "/en/columns/taiwan-business-partnership-contract-profit-exit-joint-liability": {
+    "description": "Friends can run a shop in Taiwan as partners without a written contract. Each partner is jointly liable for debts the partnership's assets cannot cover."
+  },
+  "/en/columns/taiwan-business-tax-vat-e-invoice-foreign-subsidiary": {
+    "description": "A Taiwan subsidiary pays 5% business tax on output minus input tax, filing every two months by the 15th. Exports are zero-rated; e-invoices have deadlines."
+  },
+  "/en/columns/taiwan-cfc-overseas-subsidiary-tax": {
+    "description": "Taiwan's corporate CFC rules may require a parent to report profits a low-tax overseas subsidiary retains. The control test and exemptions matter.",
+    "title": "Taiwan CFC Rules: When Overseas Subsidiary Profits Count"
+  },
+  "/en/columns/taiwan-cfc-rules-vietnamese-subsidiary-incentives": {
+    "description": "As of October 2026, Vietnam's standard 20% rate is above Taiwan's 14% CFC line and its 10% incentive rate below. Taiwan judges such regimes case by case."
+  },
+  "/en/columns/taiwan-child-support-enforcement-cross-border": {
+    "title": "Taiwan Child Support: Enforcing Orders and Foreign Judgments"
+  },
+  "/en/columns/taiwan-civil-evidence-preservation-before-lawsuit": {
+    "description": "Taiwan allows a motion to preserve evidence before suit. The legal ground, where the evidence is, the facts to prove and notice to others shape it."
+  },
+  "/en/columns/taiwan-civil-lawsuit-loser-pays-lawyer-fees-court-costs": {
+    "description": "Winning a Taiwan civil suit normally recovers court costs, not district- or high-court lawyer bills. Capped fee-shifting applies only in narrow cases.",
+    "title": "Taiwan civil lawsuits: does the loser pay lawyer's fees?"
+  },
+  "/en/columns/taiwan-civil-plaintiff-withdrawal-defendant-response-consent": {
+    "description": "Once a defendant has argued the merits, withdrawing a civil suit in Taiwan requires the defendant's consent. Ten days of silence can count as consent.",
+    "title": "Taiwan civil lawsuit withdrawal: consent and ten-day rule"
+  },
+  "/en/columns/taiwan-civil-us-company-opponent-document-production": {
+    "description": "In ordinary Taiwan civil cases, a motion for an opponent's records must identify the documents, the facts to prove and why the opponent must produce them."
+  },
+  "/en/columns/taiwan-commercial-court-jurisdiction-threshold": {
+    "title": "Taiwan Commercial Court: New Thresholds From October 1, 2026"
+  },
+  "/en/columns/taiwan-commuting-accident-occupational-injury-insurance": {
+    "description": "A commuting accident in Taiwan can count as a work injury on the usual home-work route at an appropriate time, unless one of nine exclusions applies."
+  },
+  "/en/columns/taiwan-company-dissolution-liquidation": {
+    "description": "Dissolution registration starts Taiwan liquidation but clears no tax, labor or creditor claims. Foreign parents need a checklist before remitting capital.",
+    "title": "Closing a Taiwan Subsidiary or Branch: When Cash Can Leave"
+  },
+  "/en/columns/taiwan-company-establishment-basics": {
+    "description": "Foreign investors can enter Taiwan through a subsidiary, branch or representative office. Registration does not settle work permits, residence or licenses."
+  },
+  "/en/columns/taiwan-company-liquidation-creditor-claim-notice": {
+    "description": "A Taiwan company limited by shares is liquidating. Read its creditor notice, file unpaid invoices within the stated period and keep proof of the filing."
+  },
+  "/en/columns/taiwan-company-missed-cpa-audit-moea-filing-director-fines": {
+    "description": "If a Taiwan company approves financial statements without a required CPA audit, each responsible person at fault can face a fine of NT$10,000 to NT$50,000."
+  },
+  "/en/columns/taiwan-company-records-us-form-5471": {
+    "description": "Once a Form 5471 duty is confirmed, a Taiwan company's records help US preparers if periods, currencies and accounting adjustments are clearly marked."
+  },
+  "/en/columns/taiwan-company-responsible-person-liability": {
+    "description": "Article 23 of Taiwan's Company Act makes a responsible person jointly liable with the company if their unlawful act in its business harms someone else.",
+    "title": "Taiwan Company Responsible Persons: Duties and Liability"
+  },
+  "/en/columns/taiwan-complaint-only-offense-settlement-withdrawal-deadline": {
+    "description": "In Taiwan, prosecuting injury under Article 277(1) requires a complaint unless a public official committed the offense while carrying out official duties.",
+    "title": "Taiwan Injury Settlement: Who Can Withdraw the Complaint"
+  },
+  "/en/columns/taiwan-consignment-shop-secondhand-luxury-unpaid-proceeds-loss": {
+    "description": "A Taiwan consignment shop usually owes you the sale proceeds minus its agreed commission. If it sells below your set price, it also owes you the shortfall."
+  },
+  "/en/columns/taiwan-contract-penalty-clause-reduction-civil-code-252-2026-judgments": {
+    "description": "Taiwan courts may reduce an excessive contract penalty, including after partial performance. In 2026, courts reduced some penalties and upheld others."
+  },
+  "/en/columns/taiwan-copyright-employee-freelancer-work-ownership": {
+    "description": "Under Taiwan's Copyright Act an employee is the author of on-the-job work, and a paid freelancer keeps the copyright unless the contract says otherwise."
+  },
+  "/en/columns/taiwan-cosmetic-clinic-procedure-side-effects-prepaid-package-refund": {
+    "description": "Taiwan treats laser, Botox and filler as medical acts. Damages need fault, suits need mediation, and unused sessions are refundable if mandate rules apply."
+  },
+  "/en/columns/taiwan-cosmetics-market-entry-company-setup-pif-registration-legal-sales-guide": {
+    "description": "Foreign brands can sell cosmetics through an importer or operate directly in Taiwan. Registration and product information file duties vary by product type."
+  },
+  "/en/columns/taiwan-cpa-audit-tax-certification-bookkeeping": {
+    "description": "Paid-in capital, revenue or the number of employees with Labor Insurance can trigger a CPA audit in Taiwan. Tax returns are subject to a separate CPA test."
+  },
+  "/en/columns/taiwan-cram-school-language-course-withdrawal-refund": {
+    "description": "A registered Taiwan cram school may keep at most NT$1,000 if you quit before the start date, and the whole term's fee once a third of the term has passed."
+  },
+  "/en/columns/taiwan-cram-school-teacher-one-year-contract-non-renewal-severance": {
+    "description": "Year-round Taiwan cram-school work may be open-ended despite one-year contracts. If so, non-renewal needs a statutory ground, usually with severance."
+  },
+  "/en/columns/taiwan-criminal-accessory-civil-suit-fraud": {
+    "description": "Filing a criminal complaint in Taiwan does not itself recover fraud losses. A victim may seek damages in the criminal case once proceedings begin in court.",
+    "title": "Taiwan Fraud Loss: Claiming Damages Inside the Criminal Case"
+  },
+  "/en/columns/taiwan-criminal-exit-ban-foreign-defendant-temporary-travel": {
+    "description": "One New Taipei court refused a foreign defendant's trip home, then allowed it from March 15 to April 3 on an NT$100,000 deposit. Here is what changed."
+  },
+  "/en/columns/taiwan-criminal-judgment-summary-appeal-service": {
+    "description": "A Taiwan criminal judgment can start a 20-day appeal period once served. The filing route depends on whether it is an ordinary or a summary judgment.",
+    "title": "Taiwan Criminal Judgment Received: Appeal Period Start Date"
+  },
+  "/en/columns/taiwan-criminal-settlement-withdraw-complaint": {
+    "description": "Withdrawing a Taiwan criminal complaint before payment can stand even if no money arrives. Check the offense, the deadline and the effect on accomplices."
+  },
+  "/en/columns/taiwan-criminal-witness-summons-refuse-testimony": {
+    "description": "A witness summons in a Taiwan criminal case states when and where to appear. A prosecutor signs during an investigation, and a judge signs during trial."
+  },
+  "/en/columns/taiwan-cross-border-counterfeit-purchase-customs-seizure": {
+    "description": "Taiwan bars infringing imports even for personal use. Importing counterfeit goods with intent to sell or knowingly reselling them can be a trademark crime."
+  },
+  "/en/columns/taiwan-cross-border-e-services-income-tax-foreign-platforms": {
+    "description": "When foreign sellers earn Taiwan-source fees for real-time e-services, Taiwan business buyers withhold 20%. Sellers report sales to consumers in May.",
+    "title": "Taiwan Tax on Foreign E-Services and When Buyers Withhold"
+  },
+  "/en/columns/taiwan-crypto-custodian-shutdown-virtual-asset-act-not-in-force": {
+    "description": "As of November 11, 2026, Taiwan's Virtual Asset Service Act is not in force. Registered custodians must already keep customer virtual assets separate."
+  },
+  "/en/columns/taiwan-crypto-exchange-account-fraud-control-warning-foreign-residents": {
+    "title": "Frozen on a Taiwan Crypto Exchange: 20-Day and 48-Hour Rules"
+  },
+  "/en/columns/taiwan-crypto-exchange-account-takeover-unauthorized-withdrawal-liability": {
+    "description": "A password and one-time code alone do not decide who bears a withdrawal loss in Taiwan. The exchange's security controls and any fault on your part matter.",
+    "title": "Taiwan crypto account takeover: unauthorized withdrawals"
+  },
+  "/en/columns/taiwan-crypto-tax-audit-letter-exchange-location-cost-basis": {
+    "description": "Taiwan tax bureaus send crypto-trading inquiries. If gains count as overseas income, a Form 8949 list needs Bank of Taiwan rates and Chinese translation.",
+    "title": "Crypto Sales by Americans in Taiwan and Form 8949 Records"
+  },
+  "/en/columns/taiwan-customs-valuation-related-party-imports-transfer-pricing": {
+    "description": "A related-party link alone does not let Taiwan Customs reject an import price. Its year-end transfer pricing scheme covers only entries flagged at import."
+  },
+  "/en/columns/taiwan-defective-shipment-inspection-notice": {
+    "description": "For a sale governed by Taiwan law, buyers must promptly inspect the goods and immediately notify the seller of defects for which the seller is responsible.",
+    "title": "When a Taiwan Shipment Fails Inspection: Notice and Samples"
+  },
+  "/en/columns/taiwan-deferred-prosecution-conditions-revocation": {
+    "description": "In Taiwan, the deferred prosecution period starts when the decision becomes final. Missing a payment or another required step can cause the case to reopen."
+  },
+  "/en/columns/taiwan-departure-income-tax-agent-article-72": {
+    "description": "Article 72: certain departing taxpayers may appoint a Taiwan resident agent only in special circumstances, with approval. Unpaid tax can affect departure."
+  },
+  "/en/columns/taiwan-detention-center-family-visits-lawyer-contact": {
+    "description": "Family visits to a Taiwan detention center depend on facility rules and court restrictions on contact. Defense lawyers have separate safeguards for visits."
+  },
+  "/en/columns/taiwan-digital-nomad-visa-taiwan-client-work": {
+    "description": "Digital nomad visitor visas in Taiwan exclude services to Taiwan entities, even if paid abroad. Local work may require authorization or an exemption.",
+    "title": "Taiwan digital nomad visa: freelancing for Taiwan clients"
+  },
+  "/en/columns/taiwan-dividend-withholding-foreign-parent-tax-agreement-rates": {
+    "description": "Taiwan withholds 21% on dividends to a foreign parent, and no US agreement is in force to lower it. Japan and Korea cap it at 10%, and Vietnam at 15%."
+  },
+  "/en/columns/taiwan-dog-bite-owner-liability-civil-code-190": {
+    "title": "Dog Bite Liability in Taiwan: Who Pays Under Article 190?"
+  },
+  "/en/columns/taiwan-drone-flying-rules-registration-privacy-fines": {
+    "description": "In Taiwan, individuals must register drones with a maximum take-off weight of 250 g or more. Schools and legal entities must register drones of any weight."
+  },
+  "/en/columns/taiwan-drunk-rider-death-fund-refund": {
+    "description": "After a drunk rider died in a crash with an uninsured truck, a Kaohsiung court ordered the rider's mother to repay the NT$1 million she got from the fund.",
+    "title": "Taiwan Court Orders Mother to Repay NT$1M After Fatal Crash"
+  },
+  "/en/columns/taiwan-dry-cleaner-damaged-lost-clothing-compensation": {
+    "description": "A Taiwan dry cleaner owes the proven value of ruined clothes less depreciation, or a multiple of the cleaning fee up to a cap. Check the garment at pickup."
+  },
+  "/en/columns/taiwan-employee-compensation-bonus-rsu-leaving-before-payout": {
+    "description": "A Taiwan employer's bonus that counts as wages must, as a rule, be paid in full; forfeiture of unvested RSUs from a US parent is usually set by its plan."
+  },
+  "/en/columns/taiwan-employee-resignation-notice-indefinite-contract": {
+    "description": "An employee ending an indefinite-term contract in Taiwan must give notice based on continuous service. A longer period in an offer letter needs review."
+  },
+  "/en/columns/taiwan-employer-pays-salary-in-usdt-wage-rules-tax": {
+    "description": "A USDT salary clause in Taiwan must fit a narrow in-kind wage exception. Otherwise the employer owes NT dollars, and pay in any form remains taxable."
+  },
+  "/en/columns/taiwan-engineer-employee-invention-ownership-chip-companies": {
+    "description": "Under Taiwan's Patent Act, an employer generally owns inventions made on the job and owes the employee fair pay unless their contract provides otherwise.",
+    "title": "Who owns an engineer's invention under Taiwan patent law?"
+  },
+  "/en/columns/taiwan-equipment-installation-project-tax-permanent-establishment": {
+    "description": "A head office's direct equipment sale to a Taiwan buyer is ordinary trade. On-site installation fees face 20% withholding, or 3% under Article 25."
+  },
+  "/en/columns/taiwan-estate-tax-foreign-decedent": {
+    "description": "If a non-ROC national who lived abroad dies owning Taiwan property, estate tax reaches only property in Taiwan, with the return due within six months.",
+    "title": "Taiwan Estate Tax After a Death Abroad: Assets in Taiwan"
+  },
+  "/en/columns/taiwan-estate-tax-listed-shares-closing-price-valuation": {
+    "title": "Taiwan Listed Shares in a US Estate: Form 706 and Tax Credit"
+  },
+  "/en/columns/taiwan-export-controls-shtc-entity-list-us-ear-compliance": {
+    "description": "Since June 2025, exports from Taiwan to Huawei, SMIC and other listed entities need Taiwan permits. These do not resolve U.S. EAR licensing requirements."
+  },
+  "/en/columns/taiwan-fake-trading-platform-withdrawal-fee-payouts-account-trace": {
+    "description": "Taiwan can hold funds sent to a fake platform if they reached a bank or e-payment account or a crypto exchange in Taiwan, even if wired from a US bank."
+  },
+  "/en/columns/taiwan-false-financial-report-investor-civil-damages": {
+    "description": "In Taiwan, good-faith buyers, sellers and holders of securities may seek damages if a material misstatement in the issuer’s financial report causes loss.",
+    "title": "False Financial Reports in Taiwan: Who Can Claim Damages"
+  },
+  "/en/columns/taiwan-film-license-corporate-party-us-declaration": {
+    "description": "A Taiwan film dispute turned on the named licensee, earlier admissions and what a US judgment proved. Platform availability did not settle the claim.",
+    "title": "Taiwan Film License Dispute: Which Group Company Held Rights"
+  },
+  "/en/columns/taiwan-foreign-company-cyber-incident-personal-data-scope": {
+    "description": "A US company’s data breach in Taiwan may trigger personal data duties. Reporting requirements depend on which entity is involved and which law applies."
+  },
+  "/en/columns/taiwan-foreign-debt-lawsuit-without-foreign-judgment-governing-law": {
+    "description": "A creditor can bring a new lawsuit in Taiwan over a U.S. loan if the borrower is domiciled in Taiwan. No prior U.S. judgment is required for that claim.",
+    "title": "Suing in Taiwan Over a U.S. Debt: Governing Law, Cost Bond"
+  },
+  "/en/columns/taiwan-foreign-employer-labor-dispute-strike": {
+    "description": "Taiwan law generally bars strikes over wages already owed under a contract. A strike for a pay raise requires both mediation and a separate union vote.",
+    "title": "Taiwan Wage Disputes: Mediation and the Union Strike Vote"
+  },
+  "/en/columns/taiwan-foreign-household-helper-caregiver-hiring-employer-duties-dependents": {
+    "description": "Taiwan separates helpers and caregivers. Hiring routes, kinship and residence tests, permit limits, employer duties, contracts, rest and dependants differ.",
+    "title": "Taiwan Household Helpers and Caregivers: Eligibility, Duties"
+  },
+  "/en/columns/taiwan-foreign-spouse-residence": {
+    "title": "Foreign Spouse in Taiwan: ARC, Extension, Divorce and Death"
+  },
+  "/en/columns/taiwan-foreign-spouse-residence-expired-in-prison-release-detention-reapply": {
+    "description": "Taiwan's immigration agency may hold a foreigner ordered deported for up to 15 days on its own decision, only on an Immigration Act Article 38 ground.",
+    "title": "Taiwan Prison Release With an Expired ARC: Detention Limits"
+  },
+  "/en/columns/taiwan-foreign-student-part-time-work-permit-hours": {
+    "description": "Foreign students who need a Taiwan work permit apply directly. It lasts up to one year. Outside winter and summer breaks, the weekly limit is 20 hours."
+  },
+  "/en/columns/taiwan-forklift-road-death-employer-settlement-fund": {
+    "description": "After a fatal forklift crash, a 2017 Taichung court ordered the employer and driver to pay the compensation fund NT$2,007,760 despite a settlement."
+  },
+  "/en/columns/taiwan-franchise-foreign-brand-entry": {
+    "description": "Foreign brands entering Taiwan choose a company, branch or master franchise. Investment filings, trademark licenses and Fair Trade franchise rules differ.",
+    "title": "Foreign Brand in Taiwan: Company, Branch or Master Franchise"
+  },
+  "/en/columns/taiwan-free-trade-zone-bonded-factory-science-park-tax": {
+    "description": "Goods re-exported through a Taiwan free trade zone, bonded warehouse or logistics center bear no duty or VAT. The FTZ income tax exemption needs approval."
+  },
+  "/en/columns/taiwan-fx-remittance-declaration": {
+    "description": "In Taiwan, when a conversion into or out of New Taiwan dollars reaches NT$500,000, the person who owns or needs the funds must declare it through a bank."
+  },
+  "/en/columns/taiwan-gambling-link-paid-promotion-principal-accomplice-proceeds": {
+    "description": "Sharing gambling-site ads in Taiwan can mean criminal participation without betting. Courts weigh intent, role and work even without proven payment.",
+    "title": "Taiwan Gambling-Site Promotion: Principal or Accomplice?"
+  },
+  "/en/columns/taiwan-gift-tax-foreigners": {
+    "description": "Taiwan's gift tax generally covers only local property for foreign donors. Rules for nationals apply for two years after voluntary loss of ROC nationality.",
+    "title": "Taiwan Gift Tax: When a Foreigner Gives Property in Taiwan"
+  },
+  "/en/columns/taiwan-gift-voucher-store-closure-performance-guarantee-refund": {
+    "description": "A paid gift voucher sold in Taiwan must name who guarantees its face value for at least a year. Here is whom to claim from when the shop has closed."
+  },
+  "/en/columns/taiwan-gold-card-work-outside-approved-field": {
+    "description": "Holders of a Taiwan Gold Card may take professional work outside their approved field without a new permit. Tax relief is narrower and field-linked.",
+    "title": "Taiwan Gold Card: working in another field and tax rules"
+  },
+  "/en/columns/taiwan-guide-assistance-dogs-public-access-refusal": {
+    "description": "Taiwan bars public venues from charging extra for qualified assistance dogs. Failure to comply with an improvement order leads to a fine and training.",
+    "title": "Taiwan Assistance Dog Access: Can a Business Refuse Entry?"
+  },
+  "/en/columns/taiwan-gym-injury-lawsuit": {
+    "description": "A gym injury in Taiwan can lead to criminal and civil steps. Time limits, evidence, damages categories and gym liability insurance are all covered here."
+  },
+  "/en/columns/taiwan-hair-salon-perm-dye-damage-prepaid-card-refund": {
+    "description": "In Taiwan, a hair salon waiver signed before treatment cannot excuse gross negligence. For a refund on a prepaid salon card, the fee is capped at 3%."
+  },
+  "/en/columns/taiwan-high-skilled-naturalization-citizenship": {
+    "description": "In August 2026, Taiwan approved its 400th high-skill naturalization. The two-year route dates to 2024. Paper review is limited to some permanent residents.",
+    "title": "Taiwan High-Skill Naturalization: Two-Year Residence Path"
+  },
+  "/en/columns/taiwan-home-renovation-contract-delay-defects-extra-cost": {
+    "description": "Who pays for extra renovation work in Taiwan depends on whether the quote was fixed or an estimate, who ordered the work and when. The Civil Code governs."
+  },
+  "/en/columns/taiwan-hotel-minsu-theft-guest-injury-innkeeper-liability": {
+    "description": "A guest’s claim against a Taiwan hotel for lost belongings expires six months after discovery or six months after the guest leaves, whichever comes first."
+  },
+  "/en/columns/taiwan-import-duty-business-tax-commodity-tax-foreign-supplier": {
+    "description": "Taiwan Customs collects import duty, 5% business tax, commodity tax on seven product groups and a 0.04% fee. General-method importers credit the 5% tax.",
+    "title": "Taiwan Import Charges: Duty, 5% Business Tax, Commodity Tax"
+  },
+  "/en/columns/taiwan-industrial-innovation-act-rd-investment-tax-credits": {
+    "description": "Through 2029, eligible Taiwan subsidiaries can claim 15% of R&D costs or 5% of smart machinery and AI spending, up to 30% of annual corporate tax payable.",
+    "title": "Tax Credits for R&D and Equipment at Taiwan Subsidiaries"
+  },
+  "/en/columns/taiwan-inheritance-custody-analysis": {
+    "description": "Under Taiwan law, who inherits, what a surviving spouse can claim and who exercises parental rights for a minor child are separate questions after a death."
+  },
+  "/en/columns/taiwan-inheritance-registration-deadline-unregistered-land": {
+    "description": "Taiwan gives heirs six months to register inherited land. A fine may follow, then notice and listed management after a year, and a public tender later."
+  },
+  "/en/columns/taiwan-injury-crash-stayed-at-scene-leaving-taiwan-flight": {
+    "description": "If you gave aid, reported the crash and gave a statement, Taiwan's hit-and-run law does not by its terms bar a flight days later. An exit restriction may."
+  },
+  "/en/columns/taiwan-insider-trading-spouse-tipped-before-earnings-announcement": {
+    "description": "If your spouse tips you on precise, material news learned at work for the issuer, avoid trading its listed or OTC shares until 18 hours after publication.",
+    "title": "Taiwan insider trading by a spouse: can both be charged?"
+  },
+  "/en/columns/taiwan-insurance-beneficiary-suspected-in-insured-death-family-claims": {
+    "description": "In Taiwan, a beneficiary who intentionally causes the insured's death loses the payout. A criminal case does not itself pause the two-year claim period."
+  },
+  "/en/columns/taiwan-insurance-renewal-notice-backdating-denied": {
+    "title": "Taiwan Court Rejects Backdating for Lapsed Scooter Insurance"
+  },
+  "/en/columns/taiwan-intestate-succession-order-shares-representation": {
+    "description": "If a Taiwanese parent dies without a will, leaving a spouse and three children, each takes a quarter of the estate. Later ranks of relatives take nothing."
+  },
+  "/en/columns/taiwan-investment-delaware-llc-identity-authority": {
+    "description": "A Delaware LLC investing in a Taiwan company needs records linking its legal identity, ownership and signing authority to the investor in the application."
+  },
+  "/en/columns/taiwan-investor-company-records-access": {
+    "description": "US investors denied records by a Taiwan company should check company type, shareholder status and reporting rights before choosing how to pursue documents.",
+    "title": "Taiwan Company Withholds Records: What US Investors Check"
+  },
+  "/en/columns/taiwan-labor-lawsuit-court-lawyer-interpreter-costs-legal-aid": {
+    "description": "For an American employee of a Taiwan company, court fees, a private lawyer's retainer and language help follow different rules; winning does not repay all."
+  },
+  "/en/columns/taiwan-labor-mediation-foreign-employee": {
+    "description": "Foreign employees in Taiwan can ask the local labor bureau to mediate wage or dismissal disputes. Residence status is a separate issue during the dispute."
+  },
+  "/en/columns/taiwan-labor-severance-law": {
+    "description": "Taiwan employers owe severance for economic dismissals and when workers quit on Article 14 grounds like unpaid wages. Some dismissals carry no such duty.",
+    "title": "Taiwan Severance Pay: When Does an Employer Have to Pay It?"
+  },
+  "/en/columns/taiwan-landlord-enters-rental-changes-lock-tenant-rights": {
+    "description": "In Taiwan, tenants locked out over rent have a year to claim possession. If trespass occurred, file the complaint within six months of learning who did it."
+  },
+  "/en/columns/taiwan-landlord-entry-rental-home-repairs": {
+    "title": "Taiwan Rental Repair Visits While You Are Away: Your Duties"
+  },
+  "/en/columns/taiwan-left-turn-vs-straight-motorcycle": {
+    "description": "In Taiwan, drivers turning left must yield to oncoming scooters going straight. In three civil cases, courts put the drivers' fault at 70%, 60% and 50%.",
+    "title": "Left-Turning Cars and Oncoming Scooters: Taiwan Fault Splits"
+  },
+  "/en/columns/taiwan-logistics-business-setup": {
+    "title": "Taiwan Logistics Business and Motor Freight Carrier License"
+  },
+  "/en/columns/taiwan-mandatory-employment-period": {
+    "description": "A signed minimum-service-period clause is not enforceable by that fact alone. Article 15-1, a reasonable scope and the reason employment ended all matter.",
+    "title": "Taiwan Minimum Service Period Clauses and Training Costs"
+  },
+  "/en/columns/taiwan-marital-property-division-us-assets": {
+    "description": "How Taiwan divides marital property with an American spouse: which law applies, how US accounts and a 401(k) fit, short deadlines, and freezing assets."
+  },
+  "/en/columns/taiwan-marketplace-seller-when-local-entity-business-tax-registration": {
+    "title": "US Sellers on Taiwan Marketplaces: Branch Registration Risk"
+  },
+  "/en/columns/taiwan-matchmaking-agency-contract-cancellation-refund": {
+    "description": "Taiwan caps the handling fee for ending paid, in-person matchmaking early at 10% of the remaining contract value if the service is mainly for dating.",
+    "title": "Taiwan Matchmaking Agency Refunds Under 2026 Contract Terms"
+  },
+  "/en/columns/taiwan-medical-malpractice-foreign-patient": {
+    "description": "Foreign patients can ask a Taiwan hospital for a copy of their chart. For cases covered by Taiwan's medical dispute law, mediation precedes a civil suit.",
+    "title": "Injured at a Taiwan Hospital: Chart, Mediation and Lawsuit"
+  },
+  "/en/columns/taiwan-minor-rider-parents-liability-insurance-lapse": {
+    "title": "Taiwan Teen Scooter Crash: Lapsed Cover, Parents Also Liable"
+  },
+  "/en/columns/taiwan-mistaken-bank-transfer-unjust-enrichment": {
+    "description": "Taiwan law may require return of a mistaken transfer. Four payment types limit recovery; the recipient's knowledge and remaining benefit affect the duty.",
+    "title": "Mistaken Transfer to a Taiwan Account: Who Must Pay It Back"
+  },
+  "/en/columns/taiwan-mixed-family-baby-surname-chinese-name-passport-home-registration": {
+    "description": "If either parent has a valid or cancelled Taiwan household registration, use the child's English name from the household transcript to apply for a CRBA."
+  },
+  "/en/columns/taiwan-mixed-technology-contract-source-contribution-evidence": {
+    "description": "When a US supplier's service relies on a Taiwan team, work records can affect source and attribution. A licence in the same contract needs evidence too."
+  },
+  "/en/columns/taiwan-mountain-rescue-costs-permit-fines-hikers": {
+    "description": "On designated Taichung hiking routes, rescue bills are capped at NT$300,000 or NT$500,000. The cap is lost if the hiker lacks the permit or insurance."
+  },
+  "/en/columns/taiwan-moving-company-damaged-belongings-extra-charges-contract": {
+    "description": "Under Taiwan's rules for movers' standard-form contracts, extra fees must follow the agreed pricing method. Damage notice periods are three or ten days."
+  },
+  "/en/columns/taiwan-national-park-filming-fine-administrative-appeal": {
+    "description": "Fines for prohibited acts in Taiwan's national parks cap at NT$3,000 after a statutory currency conversion; appeals are due within 30 days of service.",
+    "title": "Filming in Taiwan’s National Parks and Contesting a Fine"
+  },
+  "/en/columns/taiwan-neighbor-cctv-camera-facing-home-privacy": {
+    "description": "Taiwan's Civil Code lets you ask a court to stop a threatened privacy intrusion, but a neighbor's camera may fall outside the Personal Data Protection Act.",
+    "title": "Neighbor's Camera Facing Your Home in Taiwan: Privacy Law"
+  },
+  "/en/columns/taiwan-neighbor-construction-damage-cracks-assessment-compensation": {
+    "description": "When digging next door cracks a home in Taipei or New Taipei, city review sets builder deadlines, while compensation is decided under the Civil Code."
+  },
+  "/en/columns/taiwan-neighbor-noise-apartment-police-civil-claim": {
+    "description": "Under Article 72 of Taiwan's Social Order Maintenance Act, police can fine a noisy neighbor who disturbs public peace and ignores an order to stop."
+  },
+  "/en/columns/taiwan-neighbor-tree-branches-drainage-boundary-wall-civil-code": {
+    "description": "In Taiwan, ask a neighbor to cut overhanging branches before cutting them yourself. Eaves may not pour rain next door, and a house over the line may stay."
+  },
+  "/en/columns/taiwan-nhi-dependents-foreign-employee-family-six-months": {
+    "description": "Foreign workers' family members usually wait six months for Taiwan NHI, while a professional's spouse and minor children join with residence papers."
+  },
+  "/en/columns/taiwan-nominee-company-director-laundering-resignation-registration": {
+    "description": "When a Taiwan company account moves fraud or gambling money, the director on the register can be questioned as an accomplice without making a transfer."
+  },
+  "/en/columns/taiwan-non-prosecution-reconsideration-deadline": {
+    "description": "In Taiwan, if a non-prosecution decision is open to reconsideration, complainants have ten days after receipt to file through the original prosecutor.",
+    "title": "Non-Prosecution in Taiwan: Ten Days to Seek Reconsideration"
+  },
+  "/en/columns/taiwan-non-prosecution-reconsideration-private-prosecution": {
+    "description": "In Taiwan, the 10 days for reconsideration start the day after service of a decision not to charge. If refused, a complainant may seek leave to prosecute."
+  },
+  "/en/columns/taiwan-online-consumer-dispute-foreigners": {
+    "description": "Foreign buyers in a dispute with a Taiwan business can contact the seller, a consumer organisation or a local consumer service centre. Keep the receipt.",
+    "title": "Taiwan Purchase Dispute: Where a Foreign Buyer Can Complain"
+  },
+  "/en/columns/taiwan-online-game-account-suspension-virtual-item-fraud": {
+    "title": "Taiwan Online Game Account Bans: Suspensions and Item Fraud"
+  },
+  "/en/columns/taiwan-online-game-coins-refund-judgment": {
+    "description": "Unused paid points and in-game coins can be treated differently in a Taiwan refund claim. A Keelung court refused a refund where no paid points remained."
+  },
+  "/en/columns/taiwan-online-purchase-seven-day-return-exceptions": {
+    "description": "If you buy unseen from a Taiwan firm, you generally have seven days after receipt to cancel with no reason or fee. Opening to check usually keeps it.",
+    "title": "Returning an online order in Taiwan after you open the box"
+  },
+  "/en/columns/taiwan-online-subscription-auto-renewal-digital-content": {
+    "description": "In Taiwan, consumers lose the seven-day right to cancel a digital content purchase only if all legal conditions are met. They can seek to stop renewal.",
+    "title": "Taiwan Free Trial Became a Paid Subscription: What to Cancel"
+  },
+  "/en/columns/taiwan-overseas-company-data-breach-notice-resident-damages-claim": {
+    "description": "For a US citizen in Taipei, the first question is whether Taiwan's data law reaches a foreign company; outside Taiwan it covers only ROC nationals' data."
+  },
+  "/en/columns/taiwan-overseas-draftee-departure-documents-return-2026": {
+    "description": "Document approval comes before exit permission under Taiwan's September 2025 overseas-draftee procedure. Temporary departure has a four-month rule.",
+    "title": "Taiwan Overseas Draftee Rules and Exit Permission (2026)"
+  },
+  "/en/columns/taiwan-overseas-fx-broker-account-hacked-criminal-complaint-jurisdiction": {
+    "description": "Taiwan allows six months to file a complaint for unauthorized access to a forex account, starting when the victim learns the identity of the offender."
+  },
+  "/en/columns/taiwan-overseas-surrogacy-child-parentage-spouse-adoption-registration": {
+    "description": "A New Taipei court approved a spouse's adoption after surrogacy abroad, citing consent and child-welfare findings. It is one route, not a general rule."
+  },
+  "/en/columns/taiwan-overtaking-accident-liability": {
+    "title": "Overtaking Accident Liability in Taiwan and Article 101"
+  },
+  "/en/columns/taiwan-parent-company-pollution-liability-us-investor": {
+    "description": "A Taiwan pollution judgment linked parent-company liability to control, knowledge and asset transfers. Acquisition diligence needs a response record.",
+    "title": "Taiwan Factory Pollution: What the Parent Companies Knew"
+  },
+  "/en/columns/taiwan-parent-debt-renunciation-heir-in-japan": {
+    "description": "For an heir in Japan, the three-month period to renounce starts when they learn they can inherit from a Taiwanese parent. Authentication adds no time."
+  },
+  "/en/columns/taiwan-parent-instructions-director-dissent-supervisor-stop-notice": {
+    "description": "A Taiwan subsidiary's statutory supervisor can order the board or a director to stop unlawful conduct. Did the US parent advise the board or direct it?"
+  },
+  "/en/columns/taiwan-partial-payment-multiple-debts-appropriation-order": {
+    "description": "Under Taiwan law, if debts to one creditor require the same kind of performance, the payer can specify which debt a partial payment covers when paying.",
+    "title": "Taiwan Civil Code: allocating a partial payment to debts"
+  },
+  "/en/columns/taiwan-payroll-foreign-employees-withholding-social-insurance": {
+    "description": "Work done in Taiwan is usually taxed there even if a US parent pays. In 2026, nonresidents face 18% withholding, or 6% on monthly pay up to NT$44,250."
+  },
+  "/en/columns/taiwan-pedestrian-defendant-negligent-injury-accident": {
+    "description": "In Taiwan, negligent injury requires a complaint. A court upheld a pedestrian's conviction even though it found the scooter rider chiefly at fault."
+  },
+  "/en/columns/taiwan-pedestrian-public-facility-injury-state-compensation-abroad": {
+    "description": "A defective public walkway can support a Taiwan state-compensation claim. For a US visitor back home, reciprocity and two limitation periods matter."
+  },
+  "/en/columns/taiwan-permanent-residence-aprc": {
+    "description": "Compare Taiwan APRC routes under the Immigration Act and Foreign Professionals Act: how years count, the conduct test, and what can cost you the card."
+  },
+  "/en/columns/taiwan-personal-data-access-copy-request": {
+    "title": "Asking a Taiwan Business for a Copy of Your Personal Data"
+  },
+  "/en/columns/taiwan-pet-grooming-boarding-injury-loss-liability": {
+    "description": "In Taiwan, operators need a licence to board dogs or cats. Grooming contracts require shops to act promptly and pay for harm caused by their own fault."
+  },
+  "/en/columns/taiwan-pet-shop-puppy-kitten-sick-after-purchase-refund": {
+    "description": "If a pet was ill when risk passed to the buyer, usually at delivery, Taiwan law allows rescission unless clearly unfair. The buyer may seek a price cut."
+  },
+  "/en/columns/taiwan-phone-laptop-repair-data-loss-damage-overcharge": {
+    "description": "Taiwan has no official standard terms for phone or laptop repair, so contract-for-work, consumer and data law cover lost photos, new damage and bills.",
+    "title": "Taiwan Phone and Laptop Repair: Lost Photos, Higher Bills"
+  },
+  "/en/columns/taiwan-photo-posted-without-consent-portrait-right-privacy": {
+    "description": "In Taiwan, if a photo infringes your personality rights, you can ask a court to order its removal without proving fault. Separate rules apply to damages.",
+    "title": "Photos Posted Without Consent in Taiwan: Portrait Rights"
+  },
+  "/en/columns/taiwan-police-criminal-record-certificate-omitted-conviction": {
+    "description": "A Taiwan police certificate can omit specified convictions without erasing the case. Sentence type, completion date and later record affect what it shows."
+  },
+  "/en/columns/taiwan-police-prosecutor-interpreter-oath-challenge-foreign-suspect": {
+    "description": "Interpreters working for Taiwan prosecutors and judges swear to interpret fairly and honestly. The rules governing police questioning carry no such oath."
+  },
+  "/en/columns/taiwan-police-questioning-foreigner-rights": {
+    "description": "In Taiwan, a police notice or prosecutor's summons may identify you as a suspect or witness. If you are unsure, ask the officer or clerk before you go."
+  },
+  "/en/columns/taiwan-postal-parcel-courier-lost-damaged-compensation-limits": {
+    "description": "For a lost domestic parcel weighing up to 5 kg, Chunghwa Post pays market value up to NT$575 unless it is insured. Claims lapse six months after mailing.",
+    "title": "Taiwan Lost Parcel Compensation: Postal Caps and Couriers"
+  },
+  "/en/columns/taiwan-postpartum-care-center-cancellation-refund-infection": {
+    "description": "Taiwan caps postpartum care center deposits at 10% of the total cost. If a mother or baby gets an infection, a claim may be based on contract or tort."
+  },
+  "/en/columns/taiwan-prenup-marital-property-agreement-court-registration": {
+    "description": "Signing a US prenup does not automatically create Taiwan's separate-property regime. Choice of law, property rules, and third-party limits may apply."
+  },
+  "/en/columns/taiwan-presale-mortgage-notice-handover-judgment": {
+    "description": "Taiwan’s current presale rules require handover notice within six months of receiving the occupancy permit. The contract in this case allowed four months."
+  },
+  "/en/columns/taiwan-preschool-daycare-child-injury-liability-records": {
+    "description": "After a child is hurt at an infant daycare center in Taiwan, parents have 14 days to request footage. Different rules apply to kindergarten recordings."
+  },
+  "/en/columns/taiwan-private-loan-interest-cap-iou-repayment": {
+    "description": "Taiwan caps agreed interest on private loans at 16% a year. Only the excess is void. If no due date was set, demand repayment and allow at least one month."
+  },
+  "/en/columns/taiwan-private-settlement-claim-fund-limitation": {
+    "description": "A Taoyuan court ordered a rider to pay the fund NT$1,419,327 plus interest despite a private settlement. The time limit began when the fund paid out.",
+    "title": "Taiwan Fund Sues Uninsured Rider Years After a 2021 Crash"
+  },
+  "/en/columns/taiwan-prize-draw-winner-not-paid-tax-withholding": {
+    "description": "A Taiwan business withholds 10% on a resident's prize unless the tax is NT$2,000 or less. For a non-resident, the business withholds 20% of the prize."
+  },
+  "/en/columns/taiwan-probation-period-dismissal-notice-severance": {
+    "description": "Taiwan employers need legal grounds to dismiss workers on probation. An Article 11 layoff requires prorated severance and has a 10-day reporting deadline."
+  },
+  "/en/columns/taiwan-property-damage-crash-move-car-photos-repair-claim": {
+    "description": "Taiwan's Road Traffic Accident Handling Regulations require drivers to record the scene and move the cars when no one is hurt and the cars still drive."
+  },
+  "/en/columns/taiwan-public-contract-mediation-arbitration-same-claim": {
+    "description": "In a Taiwan public works case, a contractor lost its arbitration award for money because the mediation recommendation covered only a request for more time.",
+    "title": "Why a Taiwan Hospital Contractor Lost Its Arbitration Award"
+  },
+  "/en/columns/taiwan-recruiter-mainland-china-candidate-data-transfer-restriction": {
+    "description": "Licensed recruitment agencies in Taiwan face limits on sending personal data to mainland China. A US provider's address does not show where the data goes.",
+    "title": "Taiwan Recruiters and Mainland China Data Transfer Rules"
+  },
+  "/en/columns/taiwan-related-party-loan-interest-thin-capitalization": {
+    "description": "Taiwan limits interest deductions when a covered company's related-party debt exceeds three times equity. The rule exempts banks and insurance companies."
+  },
+  "/en/columns/taiwan-rental-car-uninsured-driver-fund-recourse": {
+    "description": "In a 2018 New Taipei ruling, a rental car lacked compulsory insurance. The driver blamed the firm, yet the court ordered NT$532,995 paid to the fund.",
+    "title": "Uninsured Rental Car Crash in Taiwan: Who Pays the Fund?"
+  },
+  "/en/columns/taiwan-rental-deposit-foreign-tenant": {
+    "description": "Taiwan caps most residential deposits at two months' rent. A refund is due once the lease ends, the tenant returns the home and lease debts are settled.",
+    "title": "Getting a Taiwan Rental Deposit Back as a Foreign Tenant"
+  },
+  "/en/columns/taiwan-rental-holding-deposit-dingjin": {
+    "description": "A holding deposit paid in Taiwan before the lease was signed can be returned, lost or doubled. The parties' agreement and who caused the failure matter."
+  },
+  "/en/columns/taiwan-representative-office-tax-what-it-may-do": {
+    "description": "A buying-only Taiwan representative office owes no VAT or corporate income tax on funds its head office sends. It must withhold tax when it pays salaries.",
+    "title": "Taiwan Representative Office: What It May Do and Must File"
+  },
+  "/en/columns/taiwan-resale-home-loan-shortfall-cash-difference-rescission": {
+    "description": "If a Taiwan bank approves less than a resale home contract assumes, the buyer's options depend on which terms apply and who is responsible for the gap.",
+    "title": "Taiwan Home Loan Shortfall: Pay Cash, Cancel or Forfeit?"
+  },
+  "/en/columns/taiwan-resident-tax-overseas-parents-children-dependent-exemption-documents": {
+    "description": "Taiwan tax residents may claim qualifying parents or children abroad, but family ties alone do not show support; records and 2026 tax year rules decide."
+  },
+  "/en/columns/taiwan-restaurant-food-poisoning-compensation-health-bureau-report": {
+    "description": "The cause of food poisoning in Taiwan determines whether to seek compensation under the Food Safety Act, the Consumer Protection Act or the Civil Code."
+  },
+  "/en/columns/taiwan-ride-hailing-platform-dispatch-license-accident-liability": {
+    "description": "A US team planning a Taiwan ride-hailing launch needs to check current permissions. The October 22 proposal did not start the one-year licensing period."
+  },
+  "/en/columns/taiwan-right-turn-crosswalk-pedestrian-dashcam": {
+    "description": "A green light does not cancel a right-turning driver's duty to yield at a Taiwan crosswalk. A fictional scene separates signal, contact and civil claim."
+  },
+  "/en/columns/taiwan-road-rage-baseball-bat-fracture-damages": {
+    "title": "Keelung Traffic Quarrel, Bat Attack and an NT$2.08M Award"
+  },
+  "/en/columns/taiwan-road-rage-freeway-chase-own-dashcam-too": {
+    "description": "A freeway chase ended in a collision. The Supreme Court dismissed a driver's appeal after he failed to identify a legal error, so his conviction stands."
+  },
+  "/en/columns/taiwan-road-rage-freeway-cut-in-sentence-reduced": {
+    "description": "A truck driver cut into a taxi's lane four times and braked three times near Linkou. The High Court cut his sentence: the taxi fought for the lane too."
+  },
+  "/en/columns/taiwan-road-rage-reversing-into-tailgater-no-self-defense": {
+    "description": "Honked at on a New Taipei expressway, a driver reversed into the car behind three times. Courts rejected self-defence: five months for endangering traffic."
+  },
+  "/en/columns/taiwan-road-rage-started-did-not-matter-driver-blocked": {
+    "description": "A driver in Taiwan blocked a car twice and approached with a wooden bat. The court imposed three months in prison for coercion, convertible to a fine."
+  },
+  "/en/columns/taiwan-road-rage-two-second-stop-taipei-not-enough": {
+    "description": "A car and a motorcycle stopped in separate Taipei incidents. Courts cancelled the driver's penalties but upheld the rider's after dashcam review."
+  },
+  "/en/columns/taiwan-same-sex-marriage-foreign-partner-registration": {
+    "description": "Taiwanese citizens can register same-sex marriages in Taiwan even if a partner's home law does not recognize them. Mainland partners follow separate rules."
+  },
+  "/en/columns/taiwan-securities-broker-employee-dispute-sfipc-mediation-foreign-investor": {
+    "description": "A foreign investor in a dispute with a Taiwan brokerage over an employee's trades can seek mediation through the SFIPC or turn to the Financial Ombudsman."
+  },
+  "/en/columns/taiwan-seized-phone-property-return": {
+    "description": "A seized phone in Taiwan may be returned before the case ends. A court can review a prosecutor's seizure decision. Keep the receipt and case number.",
+    "title": "Getting a Seized Phone Back in Taiwan Before the Case Ends"
+  },
+  "/en/columns/taiwan-semiconductor-market-entry": {
+    "description": "Semiconductor materials, components and equipment firms should map Taiwan contracts, inventory and staffing before choosing a subsidiary, branch or agent."
+  },
+  "/en/columns/taiwan-semiconductor-outsourced-testing-supplier-liability": {
+    "description": "A Taiwan chip supplier may be responsible for an outside testing lab's mistakes. Contract terms, promised tests and proof of loss shape the buyer's claim."
+  },
+  "/en/columns/taiwan-sentence-fine-conversion-probation-deportation-foreigner": {
+    "description": "In Taiwan, a prison term of up to six months may qualify for conversion to a fine if the offense carries a maximum penalty of five years in prison or less."
+  },
+  "/en/columns/taiwan-settlement-undisclosed-fund-refund": {
+    "description": "A rider took NT$150,000 in settlement, then signed a form denying receipt of compensation. A Taipei court ordered the rider to repay NT$33,256 to the fund."
+  },
+  "/en/columns/taiwan-sexual-assault-report-adult-foreign-victim": {
+    "description": "An adult sexual-assault victim in Taiwan can seek care and make a report. Consent, a support person, protected proceedings and complaint exceptions matter.",
+    "title": "Reporting Sexual Assault in Taiwan: English-Speaking Adults"
+  },
+  "/en/columns/taiwan-shared-flat-roommates-sublet-deposit-utilities": {
+    "description": "For leases covered by Taiwan's Rental Housing Act, subletting a room requires the landlord's written consent. Leases under 30 days follow the Civil Code."
+  },
+  "/en/columns/taiwan-shop-lease-end-restoration-improvement-costs-transfer": {
+    "description": "When a Taiwan shop lease ends, a landlord who knew of the fit-out and did not object must repay costs if the work added value, up to the value remaining."
+  },
+  "/en/columns/taiwan-short-sentence-fine-community-service-suspension": {
+    "description": "A short Taiwan prison sentence may allow fine conversion or community service, subject to approval. Suspension has separate conditions and deadlines."
+  },
+  "/en/columns/taiwan-short-swing-profit-six-months-disgorgement-officer": {
+    "description": "Covered insiders of a Taiwan listed company who sell and buy back shares within six months may owe matched profits even after an overall trading loss.",
+    "title": "Taiwan short-swing profit rule: six-month insider trades"
+  },
+  "/en/columns/taiwan-short-term-rental-daily-rent-apartment-illegal-hotel-fines": {
+    "description": "Public nightly or weekly stays for profit require registration, owned or rented. An ad without a certificate can cost NT$100,000 before anyone books.",
+    "title": "Nightly rental of a spare room in Taiwan needs registration"
+  },
+  "/en/columns/taiwan-sick-leave-half-pay-ten-day-protection": {
+    "description": "Ordinary sick leave in Taiwan carries half pay for up to 30 days a year. Employers pay half without labor-insurance benefits or top up a lower benefit.",
+    "title": "Taiwan Sick Leave: Half Pay and Adverse Action Protection"
+  },
+  "/en/columns/taiwan-small-claims-appeal-from-abroad-deadline-violation-of-law": {
+    "title": "Taiwan Small Claims Appeals From the US and the Time to File"
+  },
+  "/en/columns/taiwan-small-claims-simplified-civil-procedure": {
+    "title": "Taiwan Small Claims of NT$100,000 or Less: Costs and Appeals"
+  },
+  "/en/columns/taiwan-spouse-debt-family-living-expenses-joint-liability": {
+    "description": "Each spouse in Taiwan pays his or her own debts, but debts for family living expenses bind both jointly and severally. Two district rulings show how."
+  },
+  "/en/columns/taiwan-spouse-life-insurance-insured-written-consent-beneficiary-revocation": {
+    "description": "A death policy someone else buys on you in Taiwan is void without your written consent and an agreed sum insured. You may withdraw consent at any time."
+  },
+  "/en/columns/taiwan-stalking-harassment-act-written-warning-protection-order": {
+    "description": "If an investigation finds suspected stalking, Taiwan police must warn. For the basic offense, complain within six months of identifying the offender."
+  },
+  "/en/columns/taiwan-stepchild-arc-without-adoption-foreign-parent-remarriage": {
+    "description": "A child under 18 may seek a Taiwan ARC through a foreign parent with eligible status, without stepparent adoption. The ARC depends on the parent's status.",
+    "title": "Can a child get a Taiwan ARC without stepparent adoption?"
+  },
+  "/en/columns/taiwan-stigmatized-property-death-in-house-disclosure-rescission": {
+    "description": "Taiwan resale forms ask about non-natural deaths in the home. The Civil Code sets deadlines for buyers to seek a price reduction or rescind the sale."
+  },
+  "/en/columns/taiwan-stock-options-rsu-foreign-parent-employee-tax": {
+    "description": "Taiwan taxes a foreign parent's stock options in the exercise year, prorated by days in Taiwan; the subsidiary files in January. No RSU ruling was found."
+  },
+  "/en/columns/taiwan-stocks-direct-investment-tax": {
+    "description": "Holding Taiwan-listed shares and ETFs directly can bring Taiwan transaction tax and dividend withholding, plus US tax and reporting. Fund type matters.",
+    "title": "Taiwan Shares and ETFs for US Investors: Taiwan and US Tax"
+  },
+  "/en/columns/taiwan-stop-line-reversing-scooter-dashcam": {
+    "description": "In a fictional film, a car backs into a scooter at a Taiwan stop line. Drivers must signal, reverse slowly and watch for other vehicles and pedestrians."
+  },
+  "/en/columns/taiwan-strike-employer-damages-retaliation-mediation-arbitration": {
+    "description": "A Taiwan subsidiary's response to a strike may involve damages or dismissals. The reasons, the procedural stage and the employee's deadline each matter.",
+    "title": "Taiwan Strike and US Headquarters: Damages and Dismissals"
+  },
+  "/en/columns/taiwan-subsidiary-annual-shareholders-meeting-director-term": {
+    "description": "A Taiwan company needs yearly accounts approval even with one foreign parent. Company type decides who approves, and directors may serve past their term."
+  },
+  "/en/columns/taiwan-subsidiary-capital-increase-remittance-differs-approved-amount": {
+    "description": "On an approved share transfer, withdrawal or capital reduction in Taiwan, a U.S. parent can apply to convert the investment amount the ministry verified."
+  },
+  "/en/columns/taiwan-subsidiary-corporate-income-tax-calendar": {
+    "description": "Taiwan subsidiaries using a calendar year file income tax returns in May and prepay in September. A 5% surtax on undistributed earnings may also apply."
+  },
+  "/en/columns/taiwan-summons-defendant-witness-warrant-wanted-notice": {
+    "description": "Skipping a lawful Taiwan summons without good reason can bring a warrant for a defendant. A witness may also be fined up to NT$30,000 as of October 2026.",
+    "title": "Taiwan Summons: Ignoring It as a Defendant or as a Witness"
+  },
+  "/en/columns/taiwan-supplier-bank-account-change-bec": {
+    "description": "A changed bank account in a familiar email thread can leave a Taiwan supplier's invoice disputed. How to verify authority and keep evidence after payment.",
+    "title": "Did Your Taiwan Supplier Approve the New Payment Account?"
+  },
+  "/en/columns/taiwan-supplier-return-molds-test-fixtures": {
+    "description": "US buyers moving production from Taiwan should establish who owns the molds, assess the supplier's right to retain them and agree a physical handover plan."
+  },
+  "/en/columns/taiwan-surgery-consent-form-chinese-informed-consent-explanation": {
+    "description": "Before planned surgery in Taiwan, a hospital must explain why the operation is needed and either its success rate or its possible complications and risks.",
+    "title": "Taiwan surgery consent forms: what hospitals must explain"
+  },
+  "/en/columns/taiwan-tax-agreement-mutual-agreement-procedure-double-taxation-relief": {
+    "description": "Taiwan's tax agreements with Japan, Korea and Vietnam allow a mutual agreement request within three years of first notice. US groups use domestic remedies."
+  },
+  "/en/columns/taiwan-tax-audit-reexamination-appeal-deadlines": {
+    "title": "Taiwan Tax Assessments: 30 Days to Apply for Re-examination"
+  },
+  "/en/columns/taiwan-telemedicine-foreign-residents-prescription-nhi": {
+    "description": "In Taiwan, an ARC alone does not establish whether you can have a video visit or whether NHI will pay for it. The type of care and past visits matter.",
+    "title": "Taiwan Telemedicine for Foreign Residents: Prescriptions"
+  },
+  "/en/columns/taiwan-tenant-early-lease-termination-notice-penalty": {
+    "description": "If a Taiwan residential lease allows early exit at will, give at least one month's notice. A penalty for leaving without it cannot exceed one month's rent.",
+    "title": "Leaving a One-Year Taiwan Lease Early: Notice and Penalty"
+  },
+  "/en/columns/taiwan-trade-secrets-act-civil-remedies-injunctions-us-tech": {
+    "description": "U.S. chip firms can seek civil relief in Taiwan without a conviction. They file separate requests to stop misuse, preserve evidence and limit who sees it.",
+    "title": "Taiwan Trade Secret Litigation: Injunctions and Evidence"
+  },
+  "/en/columns/taiwan-traffic-accident-delayed-death-causation-negligent-homicide": {
+    "description": "If a crash in Taiwan caused a later death, the driver may face negligent homicide charges even if the complaint for negligent injury is withdrawn.",
+    "title": "Taiwan crash and delayed death: negligent homicide rules"
+  },
+  "/en/columns/taiwan-traffic-ticket-other-driver-notice": {
+    "description": "If you believe another driver was responsible, notify Taiwan's penalty authority before the appearance date with your evidence and that driver's documents."
+  },
+  "/en/columns/taiwan-transfer-pricing-documentation-thresholds": {
+    "title": "Taiwan Transfer Pricing Files: Local File, Master File, CbCR"
+  },
+  "/en/columns/taiwan-union-agreement-collective-contract-individual-employment-effect": {
+    "title": "Taiwan Union Agreement Expires: Do Employment Terms End?"
+  },
+  "/en/columns/taiwan-unpaid-tax-exit-ban-responsible-person-liability": {
+    "description": "Unpaid final tax and fines of NT$2 million may lead to an exit ban on a Taiwan subsidiary's chairman. Below NT$20 million, debt alone does not trigger one."
+  },
+  "/en/columns/taiwan-unpaid-wages-insolvent-employer-payment-fund": {
+    "description": "After closure, liquidation or adjudicated bankruptcy in Taiwan, wages owed for less than six months rank alongside claims secured by a first mortgage.",
+    "title": "Unpaid Wages When a Taiwan Employer Closes or Goes Bankrupt"
+  },
+  "/en/columns/taiwan-us-citizen-arrest-ait-local-defense": {
+    "description": "A US citizen arrested in Taiwan can ask the authorities to contact AIT. Consular help, Taiwan defense counsel and interpreting each play a different part."
+  },
+  "/en/columns/taiwan-us-citizen-government-records-access-information-request": {
+    "description": "Foreign applicants may request Taiwan agency records under a home-country access condition. US citizens can cite FOIA guidance and name the record.",
+    "title": "Taiwan Government Records Requests by US Citizens: Rules"
+  },
+  "/en/columns/taiwan-us-civil-case-taiwan-evidence-court-request": {
+    "description": "When a U.S. court asks a Taiwan court to hear a witness in a civil case, it must identify the parties, the witness and the matters to be investigated.",
+    "title": "Evidence in Taiwan for a U.S. Civil Case: Court Requests"
+  },
+  "/en/columns/taiwan-us-dollar-debt-nt-dollar-check-currency-agreement": {
+    "description": "Cashing an NT-dollar check alone does not prove the parties changed a US-dollar payment agreement. Emails and amounts credited can help show what is owed.",
+    "title": "NT-dollar checks for US-dollar invoices under Taiwan law"
+  },
+  "/en/columns/taiwan-us-driver-license-exchange-state-nationality-reciprocity": {
+    "description": "For foreign nationals, exchanging a US license in Taiwan depends on the issuing state's reciprocity. Taiwan nationals have an exception to that rule.",
+    "title": "US driver's license exchange in Taiwan: state reciprocity"
+  },
+  "/en/columns/taiwan-us-employee-signature-authority-fbar-records-handoff": {
+    "description": "A US employee with signature authority over a Taiwan employer's account may need to file an FBAR even if the company owns the funds. Exceptions can apply.",
+    "title": "Taiwan Employer Account Authority: FBAR for US Employees"
+  },
+  "/en/columns/taiwan-us-executive-share-bonus-payment-promise": {
+    "title": "A Taiwan Employer’s Stock Bonus Promise and Proof of Loss"
+  },
+  "/en/columns/taiwan-us-judgment-oem-factory-return-molds-tooling": {
+    "description": "To enforce a final US judgment in Taiwan for the return of named molds, the owner needs a local court's permission. A separate order may protect the molds."
+  },
+  "/en/columns/taiwan-usdt-sent-to-wrong-exchange-account-recovery": {
+    "description": "An unjust-enrichment claim over misdirected USDT in Taiwan requires a link between your loss and the benefit the recipient received without legal cause.",
+    "title": "Recovering USDT sent to the wrong Taiwan exchange account"
+  },
+  "/en/columns/taiwan-vat-foreign-digital-services-registration": {
+    "description": "Foreign companies with no fixed place of business in Taiwan must register for VAT once annual e-service sales to individuals in Taiwan exceed NT$600,000.",
+    "title": "Taiwan VAT Registration for Foreign App and SaaS Sellers"
+  },
+  "/en/columns/taiwan-visitor-commercial-activity-deportation-entry-ban": {
+    "description": "A short visit to Taiwan can lead to removal and a ban on returning. Activity evidence, the basis for the ban and the challenge deadline all matter."
+  },
+  "/en/columns/taiwan-warning-account-foreigners": {
+    "description": "When police or prosecutors flag a Taiwan bank account as a warning account, the bank freezes it. How holders object and how victims reclaim funds left."
+  },
+  "/en/columns/taiwan-wedding-photo-banquet-contract-cancellation-deposit": {
+    "description": "For wedding banquets in Taiwan, deposit refunds depend on when the venue receives notice of cancellation. Terms more favorable to the consumer prevail."
+  },
+  "/en/columns/taiwan-withholding-tax-payments-to-foreign-companies": {
+    "description": "A Taiwan subsidiary must withhold 20% on Taiwan-source royalties paid to a parent with no Taiwan office or business agent unless a tax agreement applies."
+  },
+  "/en/columns/taiwan-work-permit-side-gig-other-employer": {
+    "description": "A Taiwan work permit covers work for the employer that applied for it. In a 2023 case, a ticketed show for another employer cost a US teacher a new permit.",
+    "title": "Side Gigs on a Taiwan Work Permit: Revocation and Look-Back"
+  },
+  "/en/columns/taiwan-workplace-bullying-investigation-hearing-judgment": {
+    "description": "A Taiwan court set aside a civil servant’s dismissal in a bullying case. It cited the early penalty announcement and missed opportunities to respond.",
+    "title": "Taiwan Bullying Case: Penalty Announced Before Deliberation"
+  },
+  "/en/columns/taiwan-workplace-sexual-harassment-employer-obligations": {
+    "description": "Taiwan employers must act on a sexual harassment complaint at once. The two months to close the investigation run from the day after they receive it."
+  },
+  "/en/columns/taiwan-zero-recruitment-fee-forced-labor-rules-us-chip-supply-chain": {
+    "description": "Taiwan caps what brokers may charge migrant workers. A US trade deal, signed but not yet in force, would bar worker-paid recruitment fees in manufacturing."
+  },
+  "/en/columns/taiwanese-spouse-divorce-agreement-registration": {
+    "description": "Before signing a divorce agreement with a Taiwanese spouse, check terms, witnesses, registration, overseas documents and any separate child arrangements."
+  },
+  "/en/columns/taiwanese-spouse-divorce-cross-border-parenting": {
+    "description": "Planning a child's life across two countries after divorce from a Taiwanese spouse: check authority and orders, then prepare care and contact plans.",
+    "title": "Divorcing a Taiwanese Spouse and Parenting Across Borders"
+  },
+  "/en/columns/taiwanese-spouse-divorce-from-abroad": {
+    "description": "If your spouse is in Taiwan, clarify what you both agree to, check the address for service and see whether the divorce requires you to attend in person.",
+    "title": "Preparing for a Taiwan Divorce Consultation From Abroad"
+  },
+  "/en/columns/taken-taiwan-police-station-first-24-hours-not-release": {
+    "description": "After an arrest in Taiwan, 24 hours is the prosecutor's deadline to seek court detention, not a release time. Bail and exit bans are separate decisions.",
+    "title": "Arrested in Taiwan: What the First 24 Hours Really Mean"
+  },
+  "/en/columns/terminating-taiwan-distributor-us-exporter": {
+    "description": "Taiwan has no dealer-protection statute. Whether you owe notice or compensation depends on your contract and the Civil Code's commercial-agent rules."
+  },
+  "/en/columns/topics/company": {
+    "description": "Taiwan company setup and investment columns cover branch registration, capital increases, and CPA audits. They also address trade secrets and shares.",
+    "title": "Taiwan Company Setup & Investment Columns | Hovering Law"
+  },
+  "/en/columns/topics/criminal": {
+    "description": "Taiwan criminal law topics include phone numbers used in scams, counterfeit goods held by customs, gambling links and interpreters at police stations.",
+    "title": "Criminal Litigation Topic: Taiwan Insights | Hovering Law"
+  },
+  "/en/columns/topics/family": {
+    "description": "Prenups, same-sex marriage registration, and marital property division appear in Taiwan family law columns, along with surrogacy and divorce support."
+  },
+  "/en/columns/topics/inheritance": {
+    "description": "Who inherits in Taiwan without a will, and does a US living trust reach local assets? Columns cover estate tax, bank accounts, and renouncing debts.",
+    "title": "Taiwan Inheritance and Estate Tax Columns | Hovering Law"
+  },
+  "/en/columns/topics/labor": {
+    "description": "Employers and workers in Taiwan face rules on probation, overtime, contract non-renewal, and bonuses. Employment columns examine caregivers and RSUs.",
+    "title": "Taiwan Employment & Workplace Law Columns | Hovering Law"
+  },
+  "/en/columns/topics/lawyer": {
+    "description": "If you win a civil lawsuit in Taiwan, does the losing side pay your lawyer's fees? These columns also cover instructing a Taiwan lawyer from abroad.",
+    "title": "Working With a Taiwan Lawyer: Law Columns | Hovering Law"
+  },
+  "/en/columns/topics/litigation": {
+    "description": "Can a US judgment help recover molds from a Taiwan factory? Other topics include payment disputes, consent to surgery, and criminal charges after a crash.",
+    "title": "Taiwan Litigation and Disputes Law Columns | Hovering Law"
+  },
+  "/en/columns/topics/other": {
+    "description": "Exchanging a US driver's license, flying a drone, or importing a pet involves Taiwan rules. Other columns examine telemedicine and mountain rescues.",
+    "title": "Other Legal Topics in Taiwan: Law Columns | Hovering Law"
+  },
+  "/en/columns/topics/tax": {
+    "description": "Taiwan tax topics include the Taiwan–Singapore agreement that applies from 2027, crypto sales by Americans living in Taiwan, US estates, and FBAR duties.",
+    "title": "Taiwan Tax Columns for Cross-Border Issues | Hovering Law"
+  },
+  "/en/columns/topics/visa": {
+    "description": "Do engineers from Singapore need a work permit to install equipment in Taiwan? Other topics include Gold Card work limits, digital nomad visas, and ARCs.",
+    "title": "Taiwan Visas, ARC & Residence Law Columns | Hovering Law"
+  },
+  "/en/columns/tsmc-arizona-chips-act-taiwan-outbound-approval": {
+    "description": "TSMC Arizona's CHIPS award, Taiwan investment approval and technology rules have different scopes, with distinct implications for U.S. suppliers."
+  },
+  "/en/columns/unpaid-invoices-taiwan-buyer-payment-order-attachment": {
+    "description": "A US seller can pursue a Taiwanese buyer with an NT$500 court payment order, but where Taiwan law governs, price-of-goods claims expire in two years.",
+    "title": "Collecting Unpaid Invoices for Goods from a Buyer in Taiwan"
+  },
+  "/en/columns/us-ai-chip-taiwan-packaging-capacity-prepayment-refund": {
+    "description": "A Taiwan packaging prepayment may reserve a production slot without a delivery date. The contract should explain what happens to money if work slips."
+  },
+  "/en/columns/us-brand-taiwan-first-to-file-trademark-chinese-name-customs-enforcement": {
+    "description": "Taiwan grants trademark rights through registration, not use. US brands should register English and Chinese marks and record them with Taiwan Customs.",
+    "title": "US brands in Taiwan: file the trademark before sales begin"
+  },
+  "/en/columns/us-buyer-taiwan-ai-chip-startup-investment-approval-closing": {
+    "description": "Before committing to buy a private Taiwan AI-chip firm, US buyers should check who owns or controls them and which approval and merger filing rules apply.",
+    "title": "Buying a Taiwan AI-Chip Startup: Investor Status and Closing"
+  },
+  "/en/columns/us-company-taiwan-close-company-venture-equity-veto-rights": {
+    "description": "A Close Company has at most 50 shareholders unless the authority raises it, and articles must limit transfers. Veto shares and written votes may be used."
+  },
+  "/en/columns/us-company-taiwan-personal-data-cross-border-transfer-saas-compliance": {
+    "description": "Taiwan's data law applies when a non-government body handles Taiwan nationals' data abroad. As of November 24, 2026, the 2025 amendments are not in force.",
+    "title": "Taiwan personal data rules for US SaaS firms and local users"
+  },
+  "/en/columns/us-divorce-decree-recognition-taiwan": {
+    "description": "A final US divorce decree does not change Taiwan's household register by itself. How registration works, what Article 402 asks, and when a court decides."
+  },
+  "/en/columns/us-equipment-vendor-field-engineers-taiwan-labor-law": {
+    "description": "Limits on working hours in Taiwan apply to field engineers employed there by a US equipment vendor. The Labor Standards Act has no exemption for that job."
+  },
+  "/en/columns/us-living-trust-will-taiwan-property": {
+    "description": "A U.S. will and revocable living trust do not alone transfer a Taipei apartment or a Taiwan bank deposit. Taiwan law tests each document separately."
+  },
+  "/en/columns/us-parent-child-taken-to-taiwan-custody": {
+    "description": "Taiwan is outside the Hague Abduction Convention. How do its family courts weigh a child's best interests and handle a custody order from a U.S. court?"
+  },
+  "/en/columns/us-taiwan-double-taxation-semiconductor-expansion": {
+    "description": "U.S. chip suppliers face Taiwan withholding on royalties and service fees while tax relief bills stay pending. Contract terms shape the cost of expansion.",
+    "title": "U.S.-Taiwan Chip Investment: Royalties, Fees and Treaty Gap"
+  },
+  "/en/columns/us-victim-scam-funds-taiwan-bank-complaint": {
+    "description": "If scam money reached a Taiwan account, a victim abroad can file a criminal complaint in Taiwan through an agent. What can police and banks hold or return?"
+  },
+  "/en/columns/vietnamese-companies-taiwan-vietnam-tax-agreement": {
+    "description": "Taiwan withholds 21% on dividends and 20% on royalties paid abroad. Its 1998 agreement with Vietnam sets lower ceilings for Vietnamese beneficial owners."
+  },
+  "/en/contact": {
+    "description": "Email wei@hoveringlaw.com.tw with a brief case summary, any connection to Taiwan, any deadlines and your contact details. Leave out sensitive information.",
+    "title": "Contact a Taiwan Lawyer: Email & Locations | Hovering Law"
+  },
+  "/en/criminal-litigation": {
+    "description": "Taiwan criminal cases from reporting and investigation through detention, trial, appeals and sentencing, from fraud to exit bans, with official sources.",
+    "title": "Taiwan Criminal Litigation & Trial Columns | Hovering Law"
+  },
+  "/en/disclaimer": {
+    "description": "Website articles and videos offer general information only. Browsing or emailing creates no attorney-client relationship without mutual confirmation.",
+    "title": "Legal Disclaimer: General Information Only | Hovering Law"
+  },
+  "/en/guides/taiwan-company-setup": {
+    "description": "Compare a Taiwan company, branch, or representative office before filing. Registration, investment review, banking, tax, and permits run separately."
+  },
+  "/en/korean-lawyer-in-taiwan": {
+    "description": "Taipei attorney Wei Tseng advises Korean clients in Korean on Taiwan company setup, investment, residence cards, civil litigation and criminal matters.",
+    "title": "Korean-Speaking Taiwan Attorney in Taipei | Hovering Law"
+  },
+  "/en/lawyers/wei-tseng": {
+    "title": "Wei Tseng: Taiwan Partner Attorney Profile | Hovering Law"
+  },
+  "/en/pricing": {
+    "description": "Compare fees for consultations, litigation, company setup and annual retainers in Taiwan. Litigation fees vary with the type and complexity of the case.",
+    "title": "Taiwan Legal Service Fees and Fee Schedule | Hovering Law"
+  },
+  "/en/privacy": {
+    "description": "The 2026-07-30 privacy policy details how Hovering handles inquiry submissions, technical logs, cookies, retention, deletion, and incident response.",
+    "title": "Privacy Policy: Inquiry & Website Data Use | Hovering Law"
+  },
+  "/en/semiconductor": {
+    "description": "Materials, components, and equipment firms planning Taiwan entry can read columns on TSMC supply chains, trade secrets, export controls, and patents.",
+    "title": "Taiwan Semiconductor Entry: Legal Columns | Hovering Law"
+  },
+  "/en/services": {
+    "description": "Taiwan legal services cover investment, disputes, and advisory work, including dismissal, severance, minimum-service clauses, divorce, and custody.",
+    "title": "Taiwan Legal Services for Overseas Clients | Hovering Law"
+  },
+  "/en/services/civil": {
+    "description": "Civil litigation in Taiwan covers contract breach, unpaid invoices, undelivered orders, tort, consumer claims, and personal-injury or accident cases.",
+    "title": "Taiwan Civil Litigation: Contracts & Torts | Hovering Law"
+  },
+  "/en/services/criminal": {
+    "description": "In Taiwan, Article 237 of the Code of Criminal Procedure sets the deadline to file a complaint when one is required. Your role matters during questioning.",
+    "title": "Taiwan Criminal Litigation & Defense Help | Hovering Law"
+  },
+  "/en/services/family": {
+    "description": "Cross-border cases can involve custody or inheritance. In Taiwan, divorce can be by mutual consent, by court mediation or settlement, or by court judgment.",
+    "title": "Taiwan Family Cases: Divorce & Inheritance | Hovering Law"
+  },
+  "/en/services/investment": {
+    "description": "Legal support for overseas investors in Taiwan covers entity choice, investment approval, registration, capital remittance, banking, and tax review.",
+    "title": "Taiwan Investment & Company Setup Services | Hovering Law"
+  },
+  "/en/services/ip": {
+    "description": "Taiwan’s first-to-file trademark system makes early filing important. The firm also handles patent and copyright protection as well as investment disputes.",
+    "title": "Taiwan IP, Trademarks & Financial Disputes | Hovering Law"
+  },
+  "/en/services/labor": {
+    "description": "In Taiwan, the grounds for ending employment affect notice and severance. Statutory time limits and service under the old and new systems also matter.",
+    "title": "Taiwan Labor Law: Dismissal and Severance | Hovering Law"
+  },
+  "/en/taiwan-litigation-lawyer": {
+    "description": "Review of a contract dispute or unpaid invoice linked to Taiwan can begin while you are abroad. It may cover evidence, service of documents and deadlines."
+  },
+  "/en/taiwan-semiconductor-supplier-legal": {
+    "description": "Taiwan fabs and OSAT houses sometimes request a local entity. Review vendor forms, branch or distributor options, contracts, stays, and collections."
+  },
+  "/en/tax-accounting": {
+    "description": "Foreign companies with a Taiwan subsidiary or branch can check corporate tax calendars, dividend withholding, transfer pricing, and audit thresholds."
+  },
+  "/en/traffic-accidents": {
+    "description": "Police records, medical costs, insurance and settlement after a Taiwan traffic accident, and what to arrange if you return to the US, Japan or Korea.",
+    "title": "Taiwan Traffic Accidents: Records & Claims | Hovering Law"
+  },
+  "/en/videos": {
+    "description": "Find Taiwan attorney Wei Tseng’s WEI Lawyer YouTube channel, Naver Blog and profile links, with topics ranging from company setup to trademark filings.",
+    "title": "Taiwan Attorney Wei Tseng: Media & Profile | Hovering Law"
+  }
+}

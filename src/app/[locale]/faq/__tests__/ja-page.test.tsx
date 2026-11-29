@@ -1,5 +1,6 @@
 import React from 'react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { resolveSeoPageText } from '@/lib/seo-page-copy';
 
 const mocks = vi.hoisted(() => ({
   buildPublishedSitePageMetadata: vi.fn(),
@@ -76,14 +77,16 @@ describe('WO-I18N-P01 Japanese FAQ page', () => {
   it('builds Japanese metadata with the Japanese canonical, locale, and all indexable public alternates', async () => {
     const metadata = await generateMetadata({ params: Promise.resolve({ locale: 'ja' }) });
 
-    expect(metadata.title).toBe(pageCopy.ja.faq.title);
-    expect(metadata.description).toBe(pageCopy.ja.faq.description);
+    const expected = resolveSeoPageText('/ja/faq', pageCopy.ja.faq);
+
+    expect(metadata.title).toEqual(expected.title);
+    expect(metadata.description).toBe(expected.description);
     expect(new URL(String(metadata.alternates?.canonical)).pathname).toBe('/ja/faq');
     expect(metadata.other?.['content-language']).toBe('ja');
     expect(metadata.openGraph).toMatchObject({
       locale: 'ja_JP',
-      title: pageCopy.ja.faq.title,
-      description: pageCopy.ja.faq.description,
+      title: expected.socialTitle,
+      description: expected.description,
     });
 
     const languages = metadata.alternates?.languages as Record<string, string>;

@@ -1,5 +1,6 @@
 import React from 'react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { getSeoPageCopy, resolveSeoPageText } from '@/lib/seo-page-copy';
 
 const mocks = vi.hoisted(() => ({
   buildPublishedSitePageMetadata: vi.fn(),
@@ -75,7 +76,10 @@ describe('videos route builder parity', () => {
 
     const result = await generateMetadata({ params: Promise.resolve({ locale: 'ko' }) });
 
-    expect(result).toBe(metadata);
+    // Search-result copy written for /ko/videos replaces the title and description; the rest stays the builder's.
+    const copy = getSeoPageCopy('/ko/videos');
+    expect(result.title).toEqual(copy?.title ? { absolute: copy.title } : metadata.title);
+    expect(result.description).toBe(copy?.description);
     expect(mocks.buildPublishedSitePageMetadata).toHaveBeenCalledWith('ko', 'videos');
   });
 
@@ -133,8 +137,10 @@ describe('videos route builder parity', () => {
   it('builds Japanese metadata with Japanese keywords and all four public alternates', async () => {
     const metadata = await generateMetadata({ params: Promise.resolve({ locale: 'ja' }) });
 
-    expect(metadata.title).toBe(pageCopy.ja.videos.title);
-    expect(metadata.description).toBe(pageCopy.ja.videos.description);
+    const expected = resolveSeoPageText('/ja/videos', pageCopy.ja.videos);
+
+    expect(metadata.title).toEqual(expected.title);
+    expect(metadata.description).toBe(expected.description);
     expect(metadata.keywords).toEqual(expect.arrayContaining([
       '曾雋崴弁護士',
       '台湾法律動画',
@@ -144,8 +150,8 @@ describe('videos route builder parity', () => {
     expect(metadata.other?.['content-language']).toBe('ja');
     expect(metadata.openGraph).toMatchObject({
       locale: 'ja_JP',
-      title: pageCopy.ja.videos.title,
-      description: pageCopy.ja.videos.description,
+      title: expected.socialTitle,
+      description: expected.description,
     });
 
     const languages = metadata.alternates?.languages as Record<string, string>;

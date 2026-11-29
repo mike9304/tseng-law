@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { GUIDANCE_LOCALES_4, GUIDANCE_PAGE_KEYS } from '@/lib/public-guidance';
 import { buildAbsoluteUrl, DEFAULT_SOCIAL_IMAGE_PATH } from '@/lib/seo';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { resolveSeoPageText } from '@/lib/seo-page-copy';
 import MainSiteCatchAllPage, { generateMetadata } from '../[[...slug]]/page';
 
 const resolvers = vi.hoisted(() => ({
@@ -65,7 +66,14 @@ describe('catchall missing-page metadata', () => {
     resolvers.legacyMetadata.mockReturnValue(validMetadata);
     const metadata = await generateMetadata({ params: Promise.resolve({ locale, slug: ['about'] }) });
 
-    expect(metadata).toBe(validMetadata);
+    // The page keeps its own metadata; only the search-result copy written for the path may replace the text.
+    const expected = resolveSeoPageText(`/${locale}/about`, {
+      title: 'Existing valid page title',
+      description: 'Existing valid description',
+    });
+    expect(metadata.title).toEqual(expected.title);
+    expect(metadata.description).toBe(expected.description);
+    expect(metadata.alternates).toBe(validMetadata.alternates);
     expect(metadata.robots).toEqual({ index: true, follow: true });
   });
 

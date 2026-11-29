@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { withSeoPageCopy } from '@/lib/seo-page-copy';
 import {
   normalizeSiteLocale,
   siteLocales,
@@ -11,7 +12,7 @@ import { buildBreadcrumbJsonLd, buildSeoMetadata } from '@/lib/seo';
 import JaPageShell from '@/components/ja-design/JaPageShell';
 import jaLegalStyles from '@/components/ja-design/JaLegal.module.css';
 
-export async function generateMetadata(props: { params: Promise<{ locale: SiteLocale }> }): Promise<Metadata> {
+async function buildPageMetadata(props: { params: Promise<{ locale: SiteLocale }> }): Promise<Metadata> {
   const params = await props.params;
   const locale = normalizeSiteLocale(params.locale);
   const content = legalPageContent[locale].accessibility;
@@ -63,4 +64,9 @@ export default async function AccessibilityPage(props: { params: Promise<{ local
   );
   // ja 昊 V2 inner pages (2026-10-02): the same blocks inside the ja wrapper (JaLegal.module.css).
   return locale === 'ja' ? <JaPageShell page="accessibility" className={jaLegalStyles.root}>{body}</JaPageShell> : body;
+}
+
+export async function generateMetadata(props: Parameters<typeof buildPageMetadata>[0]): Promise<Metadata> {
+  const { locale } = await props.params;
+  return withSeoPageCopy(await buildPageMetadata(props), `/${locale}/accessibility`);
 }

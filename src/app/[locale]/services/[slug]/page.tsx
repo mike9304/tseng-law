@@ -1,5 +1,6 @@
 import CriminalBoardLink from '@/components/CriminalBoardLink';
 import type { Metadata } from 'next';
+import { withSeoPageCopy } from '@/lib/seo-page-copy';
 import { notFound, permanentRedirect } from 'next/navigation';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -205,7 +206,7 @@ function summarize(text: string, maxLength = 160) {
   return text.length > maxLength ? `${text.slice(0, maxLength - 1).trimEnd()}…` : text;
 }
 
-export async function generateMetadata(props: { params: Promise<{ locale: SiteLocale; slug: string }> }): Promise<Metadata> {
+async function buildPageMetadata(props: { params: Promise<{ locale: SiteLocale; slug: string }> }): Promise<Metadata> {
   const params = await props.params;
   const locale = normalizeSiteLocale(params.locale);
   const area = await getServiceRecord(locale, params.slug);
@@ -530,4 +531,9 @@ export default async function ServiceDetailPage(props: { params: Promise<{ local
   // ja and en redesigns (Opus 5.5 lanes, 2026-10-01): same blocks inside each locale's scoped wrapper.
   if (ja) return <JaPageShell page="service-detail" className={jaStyles.root}>{content}</JaPageShell>;
   return en ? <EnPageShell page="service-detail">{content}</EnPageShell> : content;
+}
+
+export async function generateMetadata(props: Parameters<typeof buildPageMetadata>[0]): Promise<Metadata> {
+  const { locale, slug } = await props.params;
+  return withSeoPageCopy(await buildPageMetadata(props), `/${locale}/services/${slug}`);
 }

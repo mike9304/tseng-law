@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { withSeoPageCopy } from '@/lib/seo-page-copy';
 import SemiconductorGuidePublic from '@/components/semiconductor-drafts/SemiconductorGuidePublic';
 import { normalizeSiteLocale, siteLocales, type SiteLocale } from '@/lib/locales';
 import { SEMICONDUCTOR_GUIDE_PATH, semiconductorGuideCopy } from '@/lib/semiconductor-public';
@@ -6,7 +7,7 @@ import { buildSeoMetadata } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
-export async function generateMetadata(props: {
+async function buildPageMetadata(props: {
   params: Promise<{ locale: SiteLocale }>;
 }): Promise<Metadata> {
   const params = await props.params;
@@ -36,4 +37,9 @@ export default async function SemiconductorGuidePage(props: {
   const params = await props.params;
   const locale = normalizeSiteLocale(params.locale);
   return <SemiconductorGuidePublic locale={locale} />;
+}
+
+export async function generateMetadata(props: Parameters<typeof buildPageMetadata>[0]): Promise<Metadata> {
+  const { locale } = await props.params;
+  return withSeoPageCopy(await buildPageMetadata(props), `/${locale}/semiconductor`);
 }

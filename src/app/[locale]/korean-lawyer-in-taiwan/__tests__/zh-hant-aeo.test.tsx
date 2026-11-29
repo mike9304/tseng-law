@@ -1,6 +1,7 @@
 import { renderToStaticMarkup } from 'react-dom/server';
 import { parseDocument } from 'htmlparser2';
 import { describe, expect, it } from 'vitest';
+import { resolveSeoPageText } from '@/lib/seo-page-copy';
 import Page, { generateMetadata } from '../page';
 import { landingContent } from '../content';
 import { buildLocaleLlmsTxt } from '@/lib/llms-txt';
@@ -22,8 +23,12 @@ describe('zh-hant Korean consultation search page', () => {
     const faq = structured.find(n => n['@type'] === 'FAQPage');
     const person = structured.find(n => n['@type'] === 'Person');
     const metadata = await generateMetadata(params('zh-hant'));
-    expect(metadata.title).toBe(landingContent['zh-hant'].metaTitle);
-    expect(metadata.description).toBe(landingContent['zh-hant'].description);
+    const expected = resolveSeoPageText('/zh-hant/korean-lawyer-in-taiwan', {
+      title: landingContent['zh-hant'].metaTitle,
+      description: landingContent['zh-hant'].description,
+    });
+    expect(metadata.title).toEqual(expected.title);
+    expect(metadata.description).toBe(expected.description);
     expect(metadata.alternates?.canonical).toBe('https://tseng-law.com/zh-hant/korean-lawyer-in-taiwan');
     expect(ns.filter(n => n.name === 'h1').map(visible)).toEqual([landingContent['zh-hant'].title]);
     expect(ns.filter(n => n.name === 'dt' && n.attribs.class?.includes('faqQuestion')).map(visible)).toEqual(landingContent['zh-hant'].faq.map(x => x.q));

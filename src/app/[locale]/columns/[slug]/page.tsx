@@ -1,4 +1,5 @@
 import { withSeoPageCopy } from '@/lib/seo-page-copy';
+import { landingKindForTopic, seaBusinessLinkFor, siteLandingLink } from '@/lib/column-guide-links';
 import type { ColumnDetailViewProps } from './ColumnDetailView';
 import PublicColumnView from './PublicColumnView';
 import type { Metadata } from 'next';
@@ -214,26 +215,21 @@ export default async function ColumnDetailPage(props: { params: Promise<{ locale
   const attorneyHeading = urlLocale === 'vi'
     ? t.attorneyHeading
     : folioArticle?.consultingAttorney ?? t.attorneyHeading;
+  // Category decides first (formation, case study); otherwise the topic picks the landing page the article sits under.
+  const topicLanding = landingKindForTopic(post.topic);
+  const seaBusinessLink = guidanceLocale ? seaBusinessLinkFor(guidanceLocale, post) : null;
   const guideLinks =
     guidanceLocale
       ? [
+          ...(seaBusinessLink ? [seaBusinessLink] : []),
           { href: guidancePublicPath(guidanceLocale, 'services'), label: guidanceContent[guidanceLocale].nav.services },
           { href: guidancePublicPath(guidanceLocale, 'lawyers'), label: guidanceContent[guidanceLocale].nav.lawyers },
         ]
-      : post.category === 'formation'
-        ? [
-            { href: `/${locale}/taiwan-company-setup-lawyer`, label: locale === 'ko' ? '대만 회사설립' : locale === 'zh-hant' ? '台灣公司設立' : locale === 'ja' ? '台湾会社設立' : 'Taiwan Company Setup' },
-            { href: `/${locale}/taiwan-lawyer`, label: locale === 'ko' ? '대만 변호사' : locale === 'zh-hant' ? '台灣律師' : locale === 'ja' ? '台湾弁護士' : 'Taiwan Lawyer' },
-          ]
-        : post.category === 'case'
-          ? [
-              { href: `/${locale}/taiwan-litigation-lawyer`, label: locale === 'ko' ? '대만 소송' : locale === 'zh-hant' ? '台灣訴訟' : locale === 'ja' ? '台湾訴訟' : 'Taiwan Litigation' },
-              { href: `/${locale}/taiwan-lawyer`, label: locale === 'ko' ? '대만 변호사' : locale === 'zh-hant' ? '台灣律師' : locale === 'ja' ? '台湾弁護士' : 'Taiwan Lawyer' },
-            ]
-          : [
-              { href: `/${locale}/taiwan-lawyer`, label: locale === 'ko' ? '대만 변호사' : locale === 'zh-hant' ? '台灣律師' : locale === 'ja' ? '台湾弁護士' : 'Taiwan Lawyer' },
-              { href: `/${locale}/taiwan-company-setup-lawyer`, label: locale === 'ko' ? '대만 회사설립' : locale === 'zh-hant' ? '台灣公司設立' : locale === 'ja' ? '台湾会社設立' : 'Taiwan Company Setup' },
-            ];
+      : post.category === 'formation' || (post.category !== 'case' && topicLanding === 'company')
+        ? [siteLandingLink(locale, 'company'), siteLandingLink(locale, 'lawyer')]
+        : post.category === 'case' || topicLanding === 'litigation'
+          ? [siteLandingLink(locale, 'litigation'), siteLandingLink(locale, 'lawyer')]
+          : [siteLandingLink(locale, 'lawyer'), siteLandingLink(locale, 'company')];
 
   // "Recommended for you" at the end: static order = same topic (newest
   // first), then this locale's recommended columns, then the rest. The client

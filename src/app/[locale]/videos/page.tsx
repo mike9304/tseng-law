@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { withSeoPageCopy } from '@/lib/seo-page-copy';
 import { redirect } from 'next/navigation';
 import JaPageShell from '@/components/ja-design/JaPageShell';
 import jaVideosStyles from '@/components/ja-design/JaVideos.module.css';
@@ -39,7 +40,7 @@ function buildPublishedPath(locale: Locale): string {
   return `/${locale}/${VIDEOS_SLUG}`;
 }
 
-export async function generateMetadata(props: { params: Promise<{ locale: SiteLocale }> }): Promise<Metadata> {
+async function buildPageMetadata(props: { params: Promise<{ locale: SiteLocale }> }): Promise<Metadata> {
   const params = await props.params;
   const locale = normalizeSiteLocale(params.locale);
   if (locale === 'ja') {
@@ -169,4 +170,9 @@ export default async function VideosPage(props: { params: Promise<{ locale: Site
   }
 
   return renderStaticVideosPage(locale);
+}
+
+export async function generateMetadata(props: Parameters<typeof buildPageMetadata>[0]): Promise<Metadata> {
+  const { locale } = await props.params;
+  return withSeoPageCopy(await buildPageMetadata(props), `/${locale}/videos`);
 }

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { withSeoPageCopy } from '@/lib/seo-page-copy';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import PageHeader from '@/components/PageHeader';
@@ -23,7 +24,7 @@ function copyFor(locale: 'ko' | 'zh-hant' | 'en' | 'ja' | 'vi') {
   return locale === 'vi' ? guidanceContent.vi.pages.columns : pageCopy[locale].insights;
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+async function buildPageMetadata({ params }: Props): Promise<Metadata> {
   const { locale, topic } = await params;
   const archive = getColumnTopicArchive(locale, topic);
   if (!archive) notFound();
@@ -62,4 +63,9 @@ export default async function ColumnTopicArchivePage({ params }: Props) {
       items: archive.posts.slice(0, 20).map((post) => ({ name: post.title, path: `/${archive.locale}/columns/${post.slug}` })),
     })} />
   </>;
+}
+
+export async function generateMetadata(props: Parameters<typeof buildPageMetadata>[0]): Promise<Metadata> {
+  const { locale, topic } = await props.params;
+  return withSeoPageCopy(await buildPageMetadata(props), `/${locale}/columns/topics/${topic}`);
 }

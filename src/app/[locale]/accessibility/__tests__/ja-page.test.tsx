@@ -1,5 +1,6 @@
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
+import { resolveSeoPageText } from '@/lib/seo-page-copy';
 
 import { legalPageContent } from '@/data/legal-pages';
 import AccessibilityPage, { generateMetadata } from '../page';
@@ -11,13 +12,15 @@ describe('Japanese accessibility integration', () => {
     const content = legalPageContent.ja.accessibility;
     const metadata = await generateMetadata({ params: Promise.resolve({ locale: 'ja' }) });
 
-    expect(metadata.title).toBe(content.title);
-    expect(metadata.description).toBe(content.description);
+    const expected = resolveSeoPageText('/ja/accessibility', content);
+
+    expect(metadata.title).toEqual(expected.title);
+    expect(metadata.description).toBe(expected.description);
     expect(metadata.alternates?.canonical).toBe(`${SITE_URL}/ja/accessibility`);
     expect(metadata.other?.['content-language']).toBe('ja');
     expect(metadata.openGraph).toMatchObject({
-      title: content.title,
-      description: content.description,
+      title: expected.socialTitle,
+      description: expected.description,
       url: `${SITE_URL}/ja/accessibility`,
       locale: 'ja_JP',
     });
@@ -128,10 +131,12 @@ describe('Japanese accessibility integration', () => {
         await AccessibilityPage({ params: Promise.resolve({ locale }) }),
       );
 
-      expect(metadata.title).toBe(title);
-      expect(metadata.description).toBe(
-        legalPageContent[locale].accessibility.description,
-      );
+      const expected = resolveSeoPageText(`/${locale}/accessibility`, {
+        title,
+        description: legalPageContent[locale].accessibility.description,
+      });
+      expect(metadata.title).toEqual(expected.title);
+      expect(metadata.description).toBe(expected.description);
       expect(metadata.keywords).toEqual(keywords);
       expect(metadata.alternates?.canonical).toBe(
         `${SITE_URL}/${locale}/accessibility`,

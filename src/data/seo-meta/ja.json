@@ -1,0 +1,1473 @@
+{
+  "/ja/about": {
+    "description": "2016年に共同設立された昊鼎国際法律事務所の沿革と名称の由来、曾雋崴弁護士とチーム・スタッフの体制を案内します。高雄オフィスのコーポレートガバナンスや民事・刑事・行政紛争、台中オフィスの建設・知的財産や韓国・日本に関わる案件も確認できます。",
+    "title": "台湾法律事務所の紹介・弁護士と拠点案内 | 昊鼎国際法律事務所"
+  },
+  "/ja/accessibility": {
+    "description": "キーボード操作や見出し構造、文字と背景のコントラスト、ページの読みやすさを継続して改善する方針を載せています。モバイル・デスクトップでのレイアウトや画像・ボタン・リンク表現を強化し、利用中の問題はメールやお問い合わせページから受け付けます。",
+    "title": "アクセシビリティ方針・閲覧性と改善要望 | 昊鼎国際法律事務所"
+  },
+  "/ja/columns": {
+    "description": "台湾での会社設立・投資、労働・雇用、訴訟・紛争、国際結婚・離婚、相続、在留、税務などを扱うコラムを分野別に掲載しています。日本の読者向けには、台湾子会社が従業員を解雇する際の手続や、台湾の取引先から代金を回収する方法を取り上げた記事があります。",
+    "title": "台湾法務コラム一覧：会社設立・労務・訴訟 | 昊鼎国際法律事務所"
+  },
+  "/ja/columns/baby-taiwan-nationality-birth-registration": {
+    "description": "日台の子どもが日本国外で生まれ、出生時に日本国籍と外国国籍を同時に取得した場合、日本国籍の留保は出生の日から3か月以内に出生届とともに行います。台湾で生まれた子の出生登録と、日本で生まれた子が台湾で定居を経て初めて戸籍を設ける手続には違いがあります。"
+  },
+  "/ja/columns/child-abduction-taiwan-non-hague-japan": {
+    "description": "台湾はハーグ条約の締約国ではなく、日本の返還援助の申請も条文上は使えません。子が台湾へ連れて行かれたとき、家事法庭への申立てでできること、仮の措置の限界、日本の裁判の結果がそのまま通用しない理由を、公的資料と判決で確認します。",
+    "title": "ハーグ条約が使えない台湾：子の連れ去りと家事法庭でできること"
+  },
+  "/ja/columns/e-cigarette-heated-tobacco": {
+    "description": "電子たばこなどの類菸品は台湾で使用自体が禁じられ、ニコチンの有無を問わず2,000〜1万台湾元の過料の対象です。加熱式たばこも未承認の指定たばこは使用禁止で、販売・供給・輸入には別の罰則があり、承認済み製品にも年齢や場所の制限が残ります。",
+    "title": "台湾で電子たばこを使うとどうなる？類菸品の過料と加熱式たばこ規制"
+  },
+  "/ja/columns/enforce-foreign-judgment-in-taiwan": {
+    "description": "外国で勝訴しても、その判決だけで台湾の財産を直ちに差し押さえることはできません。承認されない四つの場合、台湾の裁判所による執行許可判決、確定と送達の資料を整理し、手続中に財産がなくなりそうな場合の対応も、あわせて取り上げます。",
+    "title": "外国の確定判決で台湾の財産を差し押さえるには：承認と執行許可の要件"
+  },
+  "/ja/columns/foreign-heir-taiwan-succession-law-land": {
+    "description": "台湾に不動産を残して家族が亡くなったとき、外国人の相続人が最初に確認すべき相続の準拠法、外国人の土地取得制限と相互主義、相続税の完納証明と相続登記の書類を整理しました。日本で書類を準備するときに気をつけたい点も取り上げます。",
+    "title": "外国人が台湾の不動産を相続するとき：準拠法・土地の制限・相続登記"
+  },
+  "/ja/columns/foreigner-buy-sell-taiwan-real-estate-tax": {
+    "description": "外国人個人が台湾のマンションを買うには、土地法の相互主義の確認が必要です。購入時は建物に契税がかかり、売却時の房地合一所得税は居住者かどうかで税率が異なります。土地増値税も別にかかります。地方政府の許可と登記の手続も確認します。",
+    "title": "台湾でマンションを買う外国人：購入条件と、所有中・売却時の税金"
+  },
+  "/ja/columns/global-minimum-tax-pillar-two-taiwan-subsidiary": {
+    "description": "台湾にグローバル・ミニマム課税の法律がなくても、連結総収入金額7億5,000万ユーロ以上などの要件を満たすグループの日本の親会社は、2024年4月1日以後に開始する対象会計年度から台湾の国別実効税率を計算し、15％に届かない分を日本で納めます。",
+    "title": "グローバル・ミニマム課税で日本の親会社が計算する台湾の国別実効税率"
+  },
+  "/ja/columns/hire-taiwan-lawyer-from-abroad": {
+    "description": "海外から台湾の弁護士に依頼するときは、弁護士証書と、地方の弁護士会・全国弁護士連合会の両方への加入を確認します。報酬はどう計算するのか、民事事件では誰に何を委任し、台湾で誰が裁判書類を受け取るのか、海外で署名する文書にはどのような証明が必要かも確認します。",
+    "title": "海外から台湾の弁護士へ依頼する前に確認すること：資格・報酬・委任"
+  },
+  "/ja/columns/issues": {
+    "description": "最近のニュースを手がかりに、日本の読者に関わる台湾法のポイントを簡潔に解説するコラム集です。刑事訴訟、会社設立・投資、税務、ビザ・在留、訴訟・紛争、労働・雇用、その他の法律情報を扱い、各記事は公開日時点の情報に基づきます。",
+    "title": "台湾法の時事解説コラム・ニュースと改正案 | 昊鼎国際法律事務所"
+  },
+  "/ja/columns/issues/agc-yunlin-mol-sit-in-hunger-strike": {
+    "description": "AGC Display Glass Taiwanの労組が賃金争議のストを前に労働部前で陳情し、労働部はスト権が適法に取得されたと説明しています。日本の親会社が押さえたいのは、争議参加を理由とする不利益取扱いの禁止と、台湾側で誰が何を決めるかです。",
+    "title": "AGC雲林の賃金争議：スト権の取得と台湾の不当労働行為の禁止"
+  },
+  "/ja/columns/issues/hukou-factory-neighbor-damage": {
+    "description": "台湾の工場火災で近隣の窓やドアが壊れた場合、修理費を求めるには、壊れた箇所と金額に加え、損傷が事故で生じたことを示す資料が要ります。会社に適用される責任の根拠も確認します。事故の原因は未確定で、賠償額や責任が決まったわけではありません。"
+  },
+  "/ja/columns/issues/japan-equal-pay-guideline-taiwan-subsidiary-part-time-dispatch": {
+    "title": "待遇差の説明を求める権利、日本の明示ルールは台湾子会社にも及ぶか"
+  },
+  "/ja/columns/issues/japan-taiwan-trade-pact-report-foreign-investment-rules": {
+    "description": "日台の包括的な経済協定の報道は匿名の関係者2人の話に基づき、協定文も関税も投資章も発効条件も確定していません。行政院経貿談判弁公室は報道内容に回答していません。現行の外國人投資條例7～9条の審査と、公司法6・19・371条は、そのままです。"
+  },
+  "/ja/columns/issues/japan-taiwan-us-301-proposal-supply-price": {
+    "description": "日本向けと台湾向けの公示は、最恵国税率と既存の301条関税を差し引いた最大15％の案であり、今日から一律に課税する決定ではありません。発表だけでは、合意した代金は書き換わりません。商品の原産地、価格条項、準拠法は別に確認します。",
+    "title": "米国の301条関税提案だけで、台湾拠点の供給価格は変わるのか"
+  },
+  "/ja/columns/issues/japanese-company-taiwan-entry-risk": {
+    "description": "帝国データバンクの調査は、中国から台湾への移転を示していません。台湾進出は別の経営判断で、誰が投資するかで許可のルートが変わります。現地法人か支店かの選択、雇用と税務も別に確認します。中国本土との資本関係によっても手続が変わります。"
+  },
+  "/ja/columns/issues/malaysia-scam-mule-japanese": {
+    "description": "中央社が2026年11月2日に伝えた台北のマレーシア友誼貿易センター代表の発言によると、台湾で収容中のマレーシア人は2023年の33人から811人に増えました。代表はこのうち600人超が詐欺の受け子に関わると述べていますが、これは有罪判決の件数を示す数字ではありません。"
+  },
+  "/ja/columns/issues/ruifang-taxi-japanese-passenger-compensation-japanese": {
+    "description": "台湾のタクシーが別の車と衝突して乗客が負傷した場合、両車の強制保険と、運転者や運送人への請求は別に確認します。帰国の前後に残す資料、保険給付の控除、請求の時効も扱います。報道の時点では、事故の原因は調査中で、過失割合も決まっていませんでした。"
+  },
+  "/ja/columns/issues/taiwan-alcohol-importer-annual-permit-fee-2027": {
+    "description": "台湾で許可を受けた酒類輸入業者の年費は6,000台湾元で、初年度は営業月数に応じて計算します。2年目以降は前年末までに納めるため、2027年分の期限は2026年12月31日です。期限を過ぎると滞納金が加わり、通知で指定された期限にも納付しなければ設立許可が取り消されます。"
+  },
+  "/ja/columns/issues/taiwan-alfresa-private-placement-shareholder-authorization": {
+    "description": "台湾の公開発行会社が株式を私募するには、発行済株式総数の過半数を代表する株主の出席と、出席株主の議決権の3分の2以上の賛成が要り、出席と賛成は別の基準です。永昕の私募報道を例に、決議の範囲、招集時の説明事項、分割発行の期間を見ます。",
+    "title": "アルフレッサの永昕出資と台湾の私募：株主総会の決議要件と分割発行の条件"
+  },
+  "/ja/columns/issues/taiwan-bail-electronic-monitoring-exit-ban": {
+    "description": "台湾の保釈には、住居の指定やパスポートの提出、電子監視などの条件が付くことがあります。逃亡すれば、家族や会社が納めた保証金も利息とともに没収されます。出境制限が続く期間も確認します。日本にいる家族や会社が対応できる場面もあります。",
+    "title": "台湾で保釈されたら：電子監視と出境制限、逃亡時の保証金の没収"
+  },
+  "/ja/columns/issues/taiwan-bcas-circumvention-device-copyright": {
+    "description": "改造B-CASカードを販売した疑いで、業者ら4人が台中地検に送致されたと報じられました。台湾の著作権法は、アクセス制御の解除と、解除用機器の輸入や公衆への提供を別々に規制しています。第96条の1の刑罰を購入者や視聴者全員にそのまま当てはめることはできません。",
+    "title": "台湾の改造B-CASカード事件と著作権法：解除と機器供給の規制"
+  },
+  "/ja/columns/issues/taiwan-biotech-mou-binding-terms-japanese": {
+    "description": "台湾企業との覚書（MOU）に「正式契約は別途」と書いても、署名時から独占交渉の義務を負う場合があります。台湾法が適用される取引で、今約束する事項と正式契約まで留保する事項をどう書き分けるかを見ます。独占交渉を引き受ける前に、他の商談への影響も確認します。",
+    "title": "台湾企業とのMOU：正式契約の前に約束する事項と留保する事項"
+  },
+  "/ja/columns/issues/taiwan-business-software-license-scope": {
+    "description": "日本本社が購入した設計ソフトを台湾子会社が使えるかは、ライセンス契約が定める許諾の範囲で判断します。台湾の著作権法第37条は許諾の内容を当事者の合意に委ね、合意が不明な部分は許諾がないと推定します。企業グループ内でも同じです。"
+  },
+  "/ja/columns/issues/taiwan-carbon-fee-rate-review-no-consensus-2026": {
+    "description": "台湾環境部の炭素費料率審議会は、11月2日の会合で3案を検討しましたが合意に至らず、料率はまだ変わっていません。現行は一般料率が1トンCO2換算で300台湾元、優遇料率Aが50元、Bが100元です。対象工場や5月の申告納付も現行の規定に基づきます。"
+  },
+  "/ja/columns/issues/taiwan-ceatec-sale-by-sample-quality-japanese": {
+    "title": "CEATECの台湾製品：展示機を見本とする発注と契約上の品質保証"
+  },
+  "/ja/columns/issues/taiwan-character-cake-mold-copyright-permission": {
+    "title": "台湾でキャラクター菓子を販売するときの金型購入と著作権の許諾"
+  },
+  "/ja/columns/issues/taiwan-charter-taxi-entrusted-baggage-liability": {
+    "description": "台湾民法は、運送人に託した荷物と、自分で管理する荷物を区別します。託した荷物は別に運賃を取らなくても運送の規定が適用され、荷物の追加料金を払ったかだけでは、責任の有無は決まりません。手元に置いた荷物でも、過失の責任が問題になります。",
+    "title": "ウーバーの台湾チャーター開始、旅行の預け荷物と手元の荷物の責任"
+  },
+  "/ja/columns/issues/taiwan-chiikawa-cargo-customs-declarations": {
+    "description": "台湾で輸入申告の品名と実際の貨物が食い違う問題と、知的財産権を侵害する商品の輸入禁止は、別に検討します。関税法第17条第1項は、インボイスや梱包明細書などの書類を輸入申告書に添えるよう求めています。日系の輸入・小売企業にも関わります。",
+    "title": "ちいかわ商品の台湾輸入摘発：貨物の虚偽申告と権利侵害品の扱い"
+  },
+  "/ja/columns/issues/taiwan-dividend-nhi-supplementary-premium-japanese": {
+    "description": "台湾の全民健康保険では、加入者が1回2万台湾ドル以上の配当を受け取ると、支払者が原則として2.11%の補充保険料を差し引きます。加入資格のない人が免除を受けるには、受け取る前に支払者へ伝える手続が要ります。2026年11月3日現在、法令上の計算は1回の支払ごとです。",
+    "title": "台湾株・ETFの配当から引かれる2.11%の補充保険料と日本人"
+  },
+  "/ja/columns/issues/taiwan-drug-driving-company-car-confiscation-employer": {
+    "description": "台湾政府は、10月31日から違法薬物運転や薬物検査の拒否があれば、運転者が所有者でなくても車両を没収すると説明しています。ただ立法院の審査では、所有者に故意や重大な過失がなければ没収しない場合もあるとの答弁がありました。"
+  },
+  "/ja/columns/issues/taiwan-election-japanese-company-donation-sponsorship": {
+    "description": "台湾では11月28日の統一地方選挙を前に、食事会や旅行への招待をめぐり、買収の疑いで捜査が続いています。取引先の候補者に協力を頼まれた会社では、投票の見返りとなる利益の提供や、支持しない社員を政治的立場を理由に不利に扱うことが問題になり得ます。"
+  },
+  "/ja/columns/issues/taiwan-employee-stock-trust-japan-resident-employees-dividend-withholding": {
+    "description": "台湾の上場・店頭企業とその関係企業の外国籍社員が従業員持株信託に参加するための新制度は、12月21日に始まる予定です。日本在住の社員の配当からは原則21％の税が引かれます。日台の取決めによる上限10％の適用には、居住者証明などを源泉徴収義務者に提出する必要があります。"
+  },
+  "/ja/columns/issues/taiwan-escape-game-performer-workplace-safety": {
+    "description": "台北の脱出ゲーム店で従業員が死亡し、運営会社と責任者が起訴されたと報じられました。検察は、足元のマットを固定せずに従業員を一人で作業させたことや、監視カメラも緊急ボタンもなかったことを指摘しています。有罪はまだ確定していません。",
+    "title": "台北の脱出ゲーム店の死亡事故で起訴、演出の床や道具も安全措置の対象"
+  },
+  "/ja/columns/issues/taiwan-estate-tax-financial-assets-penalty-reduction": {
+    "description": "台湾財政部は11月23日から、遺産税の無申告・申告漏れについて、過料の決定前に税額を全額納付した場合に計算倍率を20％軽減する基準を実施しています。減るのは倍率であり、税額ではありません。金融資産に低い倍率を使う照会の時期と同意は、納付とは別に判断します。"
+  },
+  "/ja/columns/issues/taiwan-fab-site-fatal-accident-supervisor-criminal-process": {
+    "description": "TSMC高雄F22工場の新設工事で作業員4人が亡くなった事故で原因調査が続くなか、台湾の法律上、死亡災害の8時間以内の通報と、検察官による相験（検視）が求められます。刑事責任は捜査と裁判で決まり、それまでは無罪と推定されます。"
+  },
+  "/ja/columns/issues/taiwan-factory-fatal-accident-employer-duties-compensation": {
+    "title": "台湾の工場の死亡災害：8時間以内の通報、現場保全、遺族への職災補償"
+  },
+  "/ja/columns/issues/taiwan-factory-fire-air-pollution-emergency-report": {
+    "title": "台湾の固定汚染源の突発事故による大気汚染物質の大量排出と通報期限"
+  },
+  "/ja/columns/issues/taiwan-familymart-logistics-director-conflict-voting": {
+    "description": "台湾の股份有限公司の取締役は、議案に自身の利害関係があれば、その重要な内容を取締役会で説明する義務があります。配偶者や二親等内の血族などの利害関係も本人の利害関係とみなされ、議論や採決から外れる条件は別に定められています。",
+    "title": "全家の物流子会社買収と台湾の取締役：利害関係の説明義務と議決への参加"
+  },
+  "/ja/columns/issues/taiwan-flight-fuel-surcharge-filing-ticket-conditions": {
+    "description": "エバー航空の案内では、台湾発の旅程にかかる燃油サーチャージの対象を発券日で区切り、路線別に金額を示しています。国際定期路線の運賃や付加料金を変更する際、航空会社は民航局を通じて交通部に届け出ます。航空券の変更や払戻しの条件は購入前に示されます。",
+    "title": "台湾発の燃油サーチャージは、発券日と搭乗日のどちらで決まるか"
+  },
+  "/ja/columns/issues/taiwan-flu-covid-vaccine-foreign-residents-nhi": {
+    "description": "台湾では11月2日から、高リスクの慢性疾患がない50〜64歳も公費のインフルエンザ・COVID-19ワクチンの対象です。基本資格は国民または居留証を持つ外国人などで、短期観光で居留証がない人は含まれません。年齢だけでは決まりません。"
+  },
+  "/ja/columns/issues/taiwan-food-tasting-samples-import-inspection": {
+    "description": "日本から台湾の試食会へ食品を送る場合、無料で配るだけでは輸入検査の免除は決まりません。非販売目的であることに加え、金額・数量が公告に適合するか個別承認を受ける必要があり、先行搬出後も使用制限が残る場合があります。「サンプル」と表示するだけでは条件を満たしません。",
+    "title": "台湾の試食会に日本から送る食品サンプルと、輸入検査免除の条件"
+  },
+  "/ja/columns/issues/taiwan-forklift-road-permit-japanese-factories": {
+    "title": "台湾のフォークリフトの公道走行、近い工場間の移動でも条件がある"
+  },
+  "/ja/columns/issues/taiwan-futures-income-tax-suspension-overseas-futures": {
+    "description": "台湾の期貨交易所で取引する先物・オプションの利益は、所得税の課税が停止され、損失も差し引けません。海外の取引所の先物は別の扱いで、在台居住者の場合は海外所得として基本所得額の計算に入り得ます。海外先物の損失は、翌年以後への繰越しが認められていません。",
+    "title": "台湾の先物の利益に所得税がかからない理由と、海外先物との違い"
+  },
+  "/ja/columns/issues/taiwan-glp1-drug-injury-relief-conditions": {
+    "description": "台湾でGLP-1薬の副作用が疑われる事例が報告されました。報告だけでは薬が原因と確定せず、救済金の支払いも決まりません。薬害救済を受けるには、合法な薬を適正に使ったことや、被害が法定の程度に達していることが必要です。除外条件や請求期限もあります。"
+  },
+  "/ja/columns/issues/taiwan-gps-tracker-secret-recording-personal-data-staged-collision": {
+    "description": "台湾の最高法院は、他人の車両にひそかに取り付けたGPS追跡器で位置情報を集める行為を、刑法第315条の1の竊錄に当たると判断しており、この罪は親告罪です。コメディアン襲撃の疑いで5人が起訴されましたが、被告人は無罪と推定されます。",
+    "title": "台湾でGPS発信機を付けられたら：刑法第315条の1と告訴期限"
+  },
+  "/ja/columns/issues/taiwan-heritage-building-reuse-plan-approval": {
+    "title": "台中州庁の修復完了、台湾の古跡を店舗などに再利用するときの承認"
+  },
+  "/ja/columns/issues/taiwan-hotel-age65-fixed-term-contracts-japanese-employers": {
+    "description": "台湾のホテルで65歳以上のスタッフを定期契約で採用できるかは、短時間勤務かどうかだけでは決まりません。労働基準法第9条は継続的な仕事に無期契約を求め、65歳以上には例外があります。既存の無期契約が自動的に変わるわけではありません。",
+    "title": "台湾ホテルの高齢者採用：65歳以上の定期労働契約と例外の条件"
+  },
+  "/ja/columns/issues/taiwan-income-tax-refund-unfiled-return-assessment": {
+    "description": "台湾の所得税法上の居住者は、所得が少なく確定申告を省ける場合でも、源泉税の還付を求めるなら申告が必要で、還付は自動ではありません。申告期限を過ぎた後も、税務当局が税額を認定する前に申告する必要があります。日本人も居住者に当たれば同じルールに従います。",
+    "title": "台湾で源泉税の還付を受けるには、税額の認定前に申告が必要ですか"
+  },
+  "/ja/columns/issues/taiwan-influencer-live-commerce-endorser-liability-japanese-exporters": {
+    "description": "台湾のインフルエンサーが日本の商品をライブ配信で予約販売するときは、売主が誰か、配信中の発言に誰が責任を負うかが問題になります。公平交易法では、広告が誤解を招くおそれを知りながら、または知ることができたのに商品を推薦した人は、広告主と連帯して賠償責任を負います。"
+  },
+  "/ja/columns/issues/taiwan-invention-patent-examination-deferral-request-deadline": {
+    "description": "台湾の発明特許は、原則として出願から3年以内に審査を請求しなければ、出願を取り下げたものとみなされます。請求後に審査の延期を希望する場合、再開の希望日は出願から5年以内に設定できます。分割・変更出願には、審査請求の期限に例外があります。"
+  },
+  "/ja/columns/issues/taiwan-itf-japanese-exhibitors-travel-agency-license": {
+    "description": "旅行博のブースで旅行の申込みまで受け、台湾で旅行業務を営む場合には、出展の手続とは別に、旅行業の許可と免許が必要です。共同ブースでは、誰が旅行を引き受けるのかが問題になります。台湾で会社を登記しただけでは、旅行業の営業条件を満たしません。"
+  },
+  "/ja/columns/issues/taiwan-japanese-hiker-national-park-entry-permit": {
+    "title": "日本人冒険家の百岳縦走計画、台湾の生態保護区で必要な入園許可"
+  },
+  "/ja/columns/issues/taiwan-japanese-performer-work-permit-applicant": {
+    "title": "米津玄師の台北公演と就労許可：雇用主による申請と芸術家本人の申請"
+  },
+  "/ja/columns/issues/taiwan-japanese-retail-qr-code-product-labels": {
+    "description": "台湾で雑貨の中国語表示をQRコードだけで済ませられるかは、商品の種類と公告された表示方法によります。商品標示法第10条では、商品が小さすぎるなどの理由で通常の場所への表示に適さない場合、消費者が認識できる別の目立つ方法で表示できます。",
+    "title": "台湾で雑貨を売る日本企業、商品表示をQRコードだけに置き換えられるか"
+  },
+  "/ja/columns/issues/taiwan-kanazawa-craft-exhibition-seizure-immunity": {
+    "description": "日本から台湾へ貸し出す作品が、運送・保管・展示の期間に差押えなどを免れるには、文化部の認可が前提です。保護されるのは認可を受けた物で、貸主の責任を免除する規定ではありません。申請期限は開幕日ではなく輸入日を基準に確認します。",
+    "title": "台湾へ貸し出す美術品の差押え免除：輸入前に必要な文化部の認可"
+  },
+  "/ja/columns/issues/taiwan-local-election-political-donations-japanese-residents": {
+    "description": "台湾の政治献金法は、中華民国籍を持たない日本人の寄付を、台湾での居住期間にかかわらず禁じています。中華民国籍も持つ人には、選挙権の有無など別の要件が適用されます。選挙事務所に会場を無償で貸すことも政治献金に含まれ、現地法人には役員構成や持分などの基準があります。"
+  },
+  "/ja/columns/issues/taiwan-manga-original-exhibition-image-license": {
+    "description": "台湾の著作権法第57条は、美術作品や写真の原本または適法な複製物の所有者と、その同意を得た人に、それらを公に展示することを認めています。日本から借りた漫画原画の画像を図録に載せたり、SNSで告知に使ったりする場合は、展示とは別に利用目的と許諾の範囲を確認します。",
+    "title": "台湾に貸し出す漫画原画の著作権、展示と図録・SNSへの画像利用の違い"
+  },
+  "/ja/columns/issues/taiwan-market-entry-support-company-registration-agent-recruitment-permit": {
+    "description": "台湾で会社登記の申請を代理できるのは會計師と弁護士（律師）に限られ、職業紹介や従業員募集の受託は、許可を受けた就業服務機構の業務とされます。進出支援を頼む作業の中には、資格や許可が要るものがあります。会社をつくる手続を、そのまま支援会社に任せられるとは限りません。"
+  },
+  "/ja/columns/issues/taiwan-mask-acquires-kumamoto-tck-outbound-investment": {
+    "description": "台湾光罩が熊本のTCKを7億5000万円で買収する方針を決議したと報じられました。台湾側の投資手続は金額で事前承認と実行後の報告に分かれ、日本の売主が用意する資料や決済条件にも関わります。報道が伝えるのは決議で、台湾当局の承認取得ではありません。"
+  },
+  "/ja/columns/issues/taiwan-maternity-leave-14-weeks-subsidiary-wage-subsidy": {
+    "description": "台湾の産休を計14週に延長する改正案が可決され、施行日は公布後に行政院が定め、労働部は2027年1月を見込んでいます。追加6週も会社が法定賃金を支払い、雇主は補助を申請できます。年末の出産は、施行時に旧制度の休暇請求権が残るかで扱いが分かれます。",
+    "title": "台湾の産休を14週に延ばす改正案が可決、追加6週の賃金補助はどうなるか"
+  },
+  "/ja/columns/issues/taiwan-medical-advertising-social-media-fertility-event": {
+    "description": "高雄市衛生局は、生殖医療に関する交流会をSNS動画で宣伝した投稿者に、違法な医療広告として20万台湾ドルの過料を科しました。台湾の医療法は、広告の目的と内容に加え、広告を出せる者の資格や医師の登録先も定めています。投稿者は医師ではなく、医療機関にも当たりません。"
+  },
+  "/ja/columns/issues/taiwan-minimum-wage-cumulative-fines-2027": {
+    "description": "台湾では2027年1月1日から、最低賃金違反の過料を決める際、3年以内に同じ規定に違反した回数を通算します。上場会社など一定の事業者が最低賃金や労働時間などの重要規定に違反した場合、過料の起算額は5万台湾元以上です。各県市は違反回数に応じた金額を公表する義務があります。"
+  },
+  "/ja/columns/issues/taiwan-n700st-new-train-operation-approval": {
+    "title": "台湾高鉄N700STの試験走行：調達前の承認と営業運転前の認可"
+  },
+  "/ja/columns/issues/taiwan-online-banking-unauthorized-transfer-bank-liability": {
+    "title": "台湾の口座から身に覚えのない送金、損失は銀行と預金者のどちらが負うか"
+  },
+  "/ja/columns/issues/taiwan-overseas-fraud-job-recruitment-victim-options": {
+    "description": "日本のニセ警察詐欺をめぐり、台湾国籍の男が日本で再逮捕されたと報じられました。国外の詐欺にも台湾法が及ぶ場合があり、犯罪をさせるための勧誘や指示が台湾で行われていれば、関係者も捜査の対象になり得ます。被害者は告訴や損害賠償請求を検討できますが、被害金を回収できる保証はありません。",
+    "title": "日本のニセ警察詐欺と台湾法：台湾での訴追と被害者・家族の対応"
+  },
+  "/ja/columns/issues/taiwan-pedal-assist-bicycle-approval-modification-penalties": {
+    "description": "台湾では、電動アシスト自転車の合格マークをめぐる過料と、改造に対する過料とでは、対象者が異なります。旅行者が借りた車両でも、改造に関する規定の対象は所有者です。未認証車を販売・提供する業者への罰則については、交通部が追加を検討しています。",
+    "title": "台湾の電動アシスト自転車：認証マークと改造、運転者と所有者にかかる過料"
+  },
+  "/ja/columns/issues/taiwan-pork-rice-ball-quarantine-declaration-japanese": {
+    "title": "台湾入境時の検疫申告：食べ残しの肉入りおにぎりと過料20万台湾元"
+  },
+  "/ja/columns/issues/taiwan-public-procurement-software-origin-declarations-japanese": {
+    "title": "台湾の公共調達ソフトを巡る捜査：原産地の説明と入札書類の責任"
+  },
+  "/ja/columns/issues/taiwan-rail-inspection-false-business-electronic-records": {
+    "title": "台湾高鉄の点検記録問題：虚偽記載と電子記録に刑法第215条は及ぶか"
+  },
+  "/ja/columns/issues/taiwan-rental-deposit-trust-segregation-refund": {
+    "description": "台湾金聯は、子会社の力興が手がける住宅のサブリース・管理事業で、借主が保証金を第一銀行の信託口座に直接振り込む仕組みを発表しました。振込先は借主と力興との賃貸契約で定めます。会社側の説明では、保証金は住宅の引渡しと精算を終えてから返還されます。",
+    "title": "台湾金聯の賃貸保証金の全額信託、退去時の精算と返還はどうなるか"
+  },
+  "/ja/columns/issues/taiwan-shifen-hornet-tour-operator-assistance-costs": {
+    "title": "十分瀑布のスズメバチ被害のあと、旅行業者に求められる援助義務"
+  },
+  "/ja/columns/issues/taiwan-station-piano-performance-video-copyright": {
+    "description": "台湾の著作権法第55条は、非営利の活動で、聴衆から直接にも間接にも料金を取らず、演奏者にも報酬を払わない場合に、公表済みの曲の公開演奏を認めています。この例外が撮影やSNSへの投稿にも及ぶとは限らず、動画には複製や公衆送信の権利も関わります。"
+  },
+  "/ja/columns/issues/taiwan-stock-lending-fee-tax-japanese-residents": {
+    "description": "台北国税局の解釈では、台湾の証券会社を通じて株を貸して受け取る借券費用は、居住者個人なら台湾源泉所得として総合所得税の対象になり、払う側が源泉徴収します。貸している間の配当の代わりの権益補償は、現金部分と株式の額面部分が配当所得です。"
+  },
+  "/ja/columns/issues/taiwan-theft-suspect-settlement-deferred-prosecution": {
+    "description": "台湾では、刑法第324条が定める親族間の特例に当たらない窃盗は、被害者の告訴がなくても起訴できます。被害者との示談や品物の返還だけで捜査が終わるわけではありません。示談は、検察官が緩起訴や不起訴を判断するときや、裁判所が刑を決めるときに考慮されます。",
+    "title": "台湾で窃盗を疑われた旅行者が被害者と示談すれば、捜査は終わるのか"
+  },
+  "/ja/columns/issues/taiwan-triangular-trade-unreported-income-tax-penalty-japanese-subsidiary": {
+    "description": "台湾に総機構がある会社は、商品が台湾を通らない三国間貿易の外販収入も営利事業所得税の申告に含める必要があります。調査や告発の前に自ら補正申告して納めれば、所得税法第110条第1項の罰鍰は免除されます。罰鍰の上限は漏れた税額の2倍です。"
+  },
+  "/ja/columns/issues/taiwan-virtual-asset-service-act-offshore-exchange-binance": {
+    "description": "バイナンスの大規模流出を受け、台湾の金管会は顧客の権利保護を最優先にする方針を示しました。7月に公布された虛擬資產服務法は施行日が未定で、分別管理や出金拒否の禁止は許可制のもとで監督される事業者向けの規定です。海外取引所の口座の扱いも確認します。"
+  },
+  "/ja/columns/issues/taiwan-workplace-bullying-complaints-japanese-subsidiaries": {
+    "title": "台湾の職場いじめ：相手が最高責任者のとき、社員はどこへ申し立てるか"
+  },
+  "/ja/columns/japan-arbitral-award-recognition-enforcement-taiwan": {
+    "description": "日本で出た仲裁判断を台湾で執行するには、台湾の裁判所の承認裁定が必要です。仲裁判断書の正本と仲裁合意の原本は、それぞれ認証を受けた謄本でも代用できます。相手方は通知を受けてから20日以内に、裁判所に承認申立ての却下を求めることができます。"
+  },
+  "/ja/columns/japan-kyogi-rikon-recognition-taiwan": {
+    "description": "日本で協議離婚した日台夫婦は、市区町村が届出を受理しただけでは台湾側の登記まで済みません。準拠法と離婚の方式、日本の戸籍謄本・受理証明書の認証、一方からの登記申請、婚姻関係を裁判で争う場合を区別し、元配偶者と一緒に台湾へ行く必要があるかも確認します。",
+    "title": "日本の協議離婚を台湾の戸籍に反映する手続：書類・認証・裁判の要否"
+  },
+  "/ja/columns/japan-taiwan-couple-marital-property-governing-law": {
+    "description": "日台夫婦の財産について、台湾の裁判所は、夫婦が書面で選んだ一方の本国法または住所地法に従います。選択がなければ共通の本国法、次に共同の住所地法が基準です。共通の本国も共同の住所地もない場合は、婚姻と最も密接な関係がある地の法律で判断します。",
+    "title": "日台夫婦の財産はどちらの法律で決まるか、法定財産制と剰余財産分配"
+  },
+  "/ja/columns/japan-taiwan-distributor-competing-products-judgment": {
+    "description": "台湾の販売会社が競合商品を扱い、製造会社が契約違反を主張した事件で、知的財産及び商業法院は、契約にない競業禁止義務を抽象的な忠実義務から付け加えることを認めませんでした。業務分担、手数料、専売の約束の有無が契約書から読まれています。"
+  },
+  "/ja/columns/japanese-arrested-questioned-in-taiwan-interpreter-lawyer-detention": {
+    "description": "台湾で逮捕されると、逮捕から24時間以内に検察官が羈押（勾留）を請求するか釈放するかが決まります。取調べの前に黙秘権と弁護人選任権が告げられ、中国語が分からない人には通訳が付きます。出国の制限は限制出境の処分によります。",
+    "title": "台湾で日本人が逮捕されたら、勾留請求の期限と取調べ前に告げられる権利"
+  },
+  "/ja/columns/japanese-engineer-hired-by-taiwan-subsidiary-work-permit": {
+    "description": "台湾の子会社や支店が日本人技術者を雇う場合、労働部に就労許可を申請するのは雇用主である子会社や支店です。就業服務法第46条第1項第1号の専門性・技術性の仕事では、技術者の資格や報酬の下限、雇用主の要件が問われ、許可期間は最長3年です。"
+  },
+  "/ja/columns/japanese-equipment-maker-engineers-taiwan-work-permit": {
+    "description": "台湾に支店も代表者事務所もない日本の装置メーカーが、契約の履行のため客先工場へ技術者を派遣する場合、就労期間が30日以下、31〜90日、91日以上のどれに当たるかで手続と資格が変わります。申請人は台湾側の契約相手である事業機構か授権代理人です（2026年10月時点）。"
+  },
+  "/ja/columns/japanese-expat-allowances-bonuses-taiwan-judgment": {
+    "description": "台北地方法院の判決は、海外勤務手当を平均賃金に含め、業績賞与と年末賞与は含めませんでした。同じ会社の支払いでも結論が分かれた背景に、給与規程や支給実績があります。名称だけでは賃金かどうかは決まらず、会社の反証が認められた支払いもありました。",
+    "title": "台湾の解雇手当を計算するとき、駐在手当と賞与は平均賃金に含まれるか"
+  },
+  "/ja/columns/japanese-genuine-goods-taiwan-trademark-exhaustion": {
+    "description": "日本で購入した真正品の台湾での販売をめぐり、台湾の商標権者側が販売者に損害賠償を求めました。最高法院が権利者同士のつながりを検討する際、関係各社の公式サイトに掲載された会社沿革が資料になりました。国ごとの登録名義の違いだけでは権利行使は認められず、上告は棄却されました。"
+  },
+  "/ja/columns/japanese-subsidiary-taiwan-invoice-fraud-recovery": {
+    "description": "台湾子会社が偽の振込先変更メールで送金した場合、被害を銀行窓口で伝え、165にも連絡します。受取銀行は通報額を上限に、受取口座の資金を引き出せないようにします。警察が保留開始から48時間以内に受取銀行へ警示を通知しなければ、保留は解かれます。",
+    "title": "偽の振込先変更メールで送金した台湾子会社：銀行の資金保留と告訴"
+  },
+  "/ja/columns/japanese-victim-fraud-complaint-taiwan-account": {
+    "description": "日本から台湾の口座へ送金して詐欺に遭った場合、台湾で告訴できる道筋と限界は何か。届出と告訴の違い、日本で署名する委任状、本人の出頭を求められる余地、附帯民事訴訟との関係を、条文と判決で確認します。お金が戻るかどうかは別の問題です。",
+    "title": "日本から台湾の口座へ送金した詐欺被害：台湾で告訴できるか、限界は"
+  },
+  "/ja/columns/japanese-will-effect-on-taiwan-real-estate-and-deposits": {
+    "description": "日本の方式で作った日本人の遺言は、涉外民事法律適用法第61条により台湾でも方式上有効です。台湾民法には日本の検認のように提出を一律に求める手続はなく、遺言の保管者が執行人に交付します。不動産の相続登記は相続開始から6か月以内です。"
+  },
+  "/ja/columns/korean-national-dies-in-taiwan-inheritance-estate-tax": {
+    "description": "台湾で暮らしていた韓国籍の人が台湾で亡くなると、相続人と相続分は原則として韓国法で決まり、台湾の遺産税は台湾にある財産だけにかかります。台湾籍の配偶者や子がいれば、台湾民法でも相続分を計算しておく必要があります。申告先は台北国税局です。"
+  },
+  "/ja/columns/marrying-taiwanese-national-registration-checklist": {
+    "description": "日本人と台湾人が結婚するときは、日本と台湾のどちらで先に婚姻が成立するかで、窓口と必要な証明書が変わります。異性間の婚姻を中心に、婚姻要件具備証明書、外国文書の翻訳・認証、台湾の戸籍登録、日本への婚姻届の提出先と期限を確認します。"
+  },
+  "/ja/columns/selling-shares-taiwan-company-securities-transaction-tax-agreements": {
+    "description": "2026年10月時点で、銀行の認証を受けた株券を発行している台湾子会社の株式を売ると、売り手が売買価格の0.3％の証券取引税を負担し、譲渡益には原則として所得税がかかりません。台湾の不動産が株式価値の半分以上を占める場合は、譲渡益が課税対象になることがあります。"
+  },
+  "/ja/columns/taiwan-accident-police-records": {
+    "description": "事故後は、救護と安全の確保が先です。負傷者・死亡者がいる事故では、運転者に救護措置、警察への通報、現場証拠の保全が求められます。台湾の交通事故の警察資料は資料ごとに申請時期が異なり、オンライン申請の条件や委任の範囲は、帰国前の段取りにも関わります。"
+  },
+  "/ja/columns/taiwan-account-provider-scam-victim-civil-damages": {
+    "description": "台湾でキャッシュカードやネットバンキングの情報を他人に渡し、口座が詐欺に使われた場合、不起訴になった名義人も被害者から賠償を請求されることがあります。2024年から2025年の判決4件では、名義人自身に故意や過失があったかによって民事責任の判断が分かれました。"
+  },
+  "/ja/columns/taiwan-ai-poc-additional-testing-commercial-order-japanese": {
+    "description": "台湾の工場で検査の実証実験を終えた後、別の品種でも試してほしいと頼まれたら、追加料金を請求できるでしょうか。見積書で品種を限定していても、試験計画やメールで対象を広げていれば、費用負担は見積書だけでは決まりません。量産採用が決まるとも限りません。"
+  },
+  "/ja/columns/taiwan-amusement-park-water-park-injury-liability-insurance": {
+    "description": "台湾で観光遊楽業の許可を受けた遊園地では、入場券や案内板にある免責条項が交通部の公告に反すれば無効です。事業者が安全性を備えていたと主張する場合、その事実を証明するのは事業者です。身体傷害については、1人あたり300万台湾ドル以上の責任保険への加入義務があります。",
+    "title": "台湾の遊園地でけがをしたときの賠償：入場券の免責文言と責任保険"
+  },
+  "/ja/columns/taiwan-apartment-guard-desk-parcel-loss-security-company-liability": {
+    "description": "台湾のマンションで警備員の過失により盗難が起きた場合、警備員本人と雇い主に賠償を請求できます。雇い主は選任と監督に相当の注意を尽くしたことを証明すれば、民法第188条の責任を免れます。管理室での荷物の預かりが寄託に当たる場合、寄託に基づく賠償請求権は寄託終了から1年で消滅します。",
+    "title": "台湾マンションの管理室で荷物が紛失：管理委員会と警備会社の責任"
+  },
+  "/ja/columns/taiwan-apartment-management-committee-fees-rules": {
+    "description": "台湾の公寓大廈管理條例は、共用部分の費用を区分所有者が持分割合で分担すると定め、管理費の滞納が2期を超えると、管理委員会は書面の催告を経て訴えることができます。上下階の間の床スラブや配管の修繕費は、上下の所有者が共同で負担します。"
+  },
+  "/ja/columns/taiwan-apartment-neighbor-secondhand-smoke-rules-remedies": {
+    "description": "隣人が自宅の室内やベランダで吸うたばこは、台湾の菸害防制法の禁煙場所外のため、管理委員会の制止や民法第793条の煙侵入差止めを検討します。エレベーター内は2,000〜10,000台湾ドルの過料対象で、電子たばこは場所を問わず使用が禁止です。",
+    "title": "台湾マンションの受動喫煙対策：隣家のベランダの煙と民法第793条"
+  },
+  "/ja/columns/taiwan-apartment-parking-space-common-area-exclusive-use-dispute": {
+    "description": "台湾のマンションでは、地下駐車場の区画が共用部分でも、規約や合意で特定の区分所有者に使用を認めていることがあります。建築許可申請時の図面と規約草案で成立した約定専用部分を区分所有者会議で変更するには、原則としてその区画を使う区分所有者の同意が必要です。",
+    "title": "台湾のマンション地下駐車場で区画を抽選し直せる？登記と規約の見方"
+  },
+  "/ja/columns/taiwan-arc-first-application": {
+    "description": "居留査証で台湾に入国した人は、入国の翌日から30日以内に移民署へARCを申請しなければなりません。提出書類と申請先は居留目的によって異なり、専門人材・学生・移住労働者にはそれぞれのオンライン手続があります。勤務開始日や入学式の日から数える期限ではありません。",
+    "title": "台湾で初めてARCを申請するとき、入国に使った査証で変わる書類と期限"
+  },
+  "/ja/columns/taiwan-arc-renewal-changes-reentry": {
+    "description": "引っ越しや転職、退職などがあれば、ARCの満了日前でも手続が必要になります。通常の更新は満了前3か月以内に申請し、住所・勤務場所の変更と居留理由の変更とでは、期限の起算点も違います。退職や卒業などで居留の根拠がなくなれば、許可の廃止が問題になります。",
+    "title": "ARCの満了日前でも必要な手続：更新・住所変更・転職・再入国"
+  },
+  "/ja/columns/taiwan-assault-damages-attached-civil-action-japanese": {
+    "description": "台湾の傷害事件では、刑事の告訴や起訴だけで治療費や休業損害が支払われるわけではありません。刑事附帯民事を起こせる時期、損害の資料、無罪などの場合の移送と費用、民事の時効を整理します。請求できる範囲は民法によります。日台両方で治療した場合は、通院日と費用を分けます。",
+    "title": "台湾で傷害を受けた後の治療費と休業損害、刑事附帯民事の使い方"
+  },
+  "/ja/columns/taiwan-assault-injury-threat-complaint-japanese": {
+    "description": "台湾でけんかや暴力によりけがをしたら、診療を受け、診断書や傷の写真、現場の映像を残します。普通傷害の告訴期限は原則として、告訴できる人が犯人を知った時から6か月です。相手からも告訴された場合は、けがの記録と、誰がどのような行為をしたかを分けて説明します。"
+  },
+  "/ja/columns/taiwan-bank-structured-note-loss-suitability-explanation-claim": {
+    "description": "中国語のKYC表やリスク告知書に署名していても、台湾の銀行の適合度確認と顧客が理解できる方法での説明義務は直ちに消えません。ただし元本割れだけで賠償が決まるわけでもなく、商品区分、KYCの内容、説明や録音の記録、違反と損害の因果関係を照合します。"
+  },
+  "/ja/columns/taiwan-branch-tax-head-office-expense-allocation": {
+    "title": "台湾支店の税務：日本の本店の管理費を経費にする条件と利益の送金"
+  },
+  "/ja/columns/taiwan-bringing-dog-cat-import-quarantine-rabies": {
+    "description": "日本は台湾が公告する狂犬病非発生地域のため、マイクロチップ・ワクチン・輸入同意文書と輸出検疫証明書がそろえば犬猫の隔離はありません。ただし日本での継続飼育180日未満や発生地域経由は扱いが変わり、疫區発は抗体価検査と原則7日隔離が必要です。",
+    "title": "台湾への犬猫持ち込み検疫：日本からの無隔離条件と7日隔離の基準"
+  },
+  "/ja/columns/taiwan-broken-engagement-gifts-betrothal-money-return": {
+    "description": "台湾民法では、婚約を理由に相手に贈った結納金や品物は、婚約が無効・解除・取消しとなれば、どちらが婚約を破棄したかにかかわらず返還を請求できます。結婚準備費用や慰謝料を請求できるかは解除事由や過失などで変わります。請求できる時から2年間行使しないと権利は消滅します。",
+    "title": "台湾で婚約破棄されたときの聘金・贈り物返還と賠償請求・2年の期限"
+  },
+  "/ja/columns/taiwan-broker-us-stocks-corporate-action-notice-missed": {
+    "title": "台湾の証券会社から米国株の企業行動通知が届かないときの賠償条件"
+  },
+  "/ja/columns/taiwan-business-entity-sole-proprietorship-limited-company-japanese-founders": {
+    "description": "商号は会社ではなく、独資は出資者が債務を負い、合夥は不足額を各合夥人が連帯して負担します。有限公司の株主は、原則として出資額を上限に責任を負います。2025年1月1日発効の令は、小規模営業人の営業税起徴点を物販等は月10万、労務等は月5万台湾ドルとしています。",
+    "title": "台湾で小さく事業を始めるとき、商号と有限公司をどう選ぶべきか"
+  },
+  "/ja/columns/taiwan-business-partnership-contract-profit-exit-joint-liability": {
+    "description": "台湾で会社を作らず、2人以上が出資して店を共同経営すると、書面がなくても民法上の合夥は成立します。別段の合意がなければ、業務は共同で行い、損益は出資割合で分けます。店の財産で債務を払いきれないときは、各パートナーが不足額について債権者に連帯して責任を負います。",
+    "title": "台湾で会社を作らず共同経営：民法合夥の損益分配・連帯責任と脱退"
+  },
+  "/ja/columns/taiwan-business-tax-vat-e-invoice-foreign-subsidiary": {
+    "title": "台湾子会社の営業税と統一発票：税率5％、申告は奇数月15日まで"
+  },
+  "/ja/columns/taiwan-cartel-investigation-fines-leniency-japanese-subsidiaries": {
+    "description": "台湾の公平交易法は、同じ取引段階にいる競争事業者が価格や数量などを共同で決め、市場の機能に影響を与える行為を原則として禁じています。調査開始前に最初に申請し、公平交易委員会の同意を得て条件を守った事業者は、罰鍰の全額免除を受けられます。",
+    "title": "業界団体の会合で値上げの話が出たら：台湾のカルテル規制と寛恕政策"
+  },
+  "/ja/columns/taiwan-certified-letter-cunzheng-xinhan-vs-japanese-naiyo-shomei": {
+    "description": "存證信函は、台湾の郵件處理規則第34条が定める書留の一種で、内容が完全に同じ副本を郵便局が3年間保管します。日本の内容証明と同様にいつ何を出したかを残す手段で、支払いや解除の効力は民法第95条の到達と第229条の催告から生じます。"
+  },
+  "/ja/columns/taiwan-china-partner-technology-licensing-trade-secret-permit": {
+    "description": "台湾の会社が中国の会社にノウハウを許諾するには、技術合作として経済部の許可が必要です。日本本社から預かった図面を中国の外注先に渡す際、本社の許諾範囲を超え、かつ不法な利益を図るか本社に損害を与える意図があれば、営業秘密法第13条の2による加重処罰の対象になりえます。",
+    "title": "台湾子会社が中国の取引先と技術を共有するとき：技術合作の許可と営業秘密"
+  },
+  "/ja/columns/taiwan-chip-bill-export-control-china": {
+    "title": "台湾の半導体輸出規制案は中国向けの輸出や第三国経由の取引にどう関わる？"
+  },
+  "/ja/columns/taiwan-civil-court-deposit-service-japanese": {
+    "description": "台湾の民事裁判書類が適法に寄存送達されると、原則として寄存の日から10日を経過して効力が生じ、10日以内に受け取れば受取日が効力発生日です。2か月の保管期間と、裁判への対応期限は別に考えます。通知に記載された寄存日が、期限を調べる手掛かりになります。",
+    "title": "台湾の民事裁判書類が寄存送達されたとき、効力が生じる日と受取日"
+  },
+  "/ja/columns/taiwan-civil-evidence-preservation-before-lawsuit": {
+    "description": "台湾の民事訴訟では、提訴前にも証拠保全を申し立てられます。証拠が失われるおそれ、相手方の同意、現状確定の法律上の利益と必要性のどれに基づくかを区別し、申立先、証拠と立証事項の特定、相手方への通知を確認します。許可は裁判所が判断します。"
+  },
+  "/ja/columns/taiwan-columbarium-nonperiodic-use-right-duration": {
+    "description": "旧称の永久使用権から名称が変わった台湾の納骨施設の非定期使用権は、施設が自然に老朽化して修復できなくなるまでが期間です。最低使用年数は契約で合意し、契約例の20年は一律の法定年数ではありません。区画の使用権と土地・建物の所有権は分けて読みます。"
+  },
+  "/ja/columns/taiwan-commercial-lease-notarization-five-year-rule-japanese-shops": {
+    "description": "公証のない不動産賃貸借は、期間が5年を超えるときや期間の定めがないとき、民法第425条第2項により新オーナーに対抗できません。5年ちょうどを含む5年以下の書面契約は、引渡し後の占有が続けば未公証でも保護されます。満了後に不定期へ移ると、同じ問題が生じます。"
+  },
+  "/ja/columns/taiwan-commuting-accident-occupational-injury-insurance": {
+    "description": "台湾では、出勤や退勤のために、適当な時間に日常の住居と職場の間を通常の経路で移動しているとき、事故で負ったけがは職業傷害とみなされます。ただし、無免許運転や信号無視など、職業傷病審査準則第17条の九つの事由のいずれかに当たる場合は認められません。",
+    "title": "台湾の通勤災害と職業災害保険：認定要件・9つの除外事由と傷病給付"
+  },
+  "/ja/columns/taiwan-company-dissolution-liquidation": {
+    "description": "台湾子会社の解散登記を終えても、会社の預金をそのまま日本の親会社へ戻すことはできません。有限会社・株式会社は解散登記後も債権者への通知、裁判所への報告、税務申告が続き、外国会社の台湾支店には別の廃止・清算規定があります。"
+  },
+  "/ja/columns/taiwan-company-establishment-advanced-1": {
+    "description": "外国人が台湾で会社を設立する場合、登記住所が決まる前でも、投資計画に台北市などの地域を記載して経済部投資審議司に投資審査を申請できます。一方、会社の準備口座を開く際には、賃貸借契約書の提示や所在地の実地確認を求める銀行が多くあります。",
+    "title": "台湾会社設立の投資審査と登記住所：申請の時期と準備口座の開設"
+  },
+  "/ja/columns/taiwan-company-establishment-advanced-2": {
+    "description": "資本金は、投資審査の核定書に書かれた期限内に、核准された出資の全部を入れなければなりません。期限内に払い込まなかった分の核定は期限満了時に取り消されますが、正当な理由があれば、期限が切れる前に延長を申請できます。出資の実行後は、主管機関に投資額の審定を申請します。",
+    "title": "台湾会社の資本金の送金：準備口座・核定期限・正式口座への切替え"
+  },
+  "/ja/columns/taiwan-company-establishment-basics": {
+    "description": "台湾での事業の始め方は、子会社・支店・代表者事務所で変わります。登記、外国投資の審査、銀行口座、税務、営業場所、就業許可、居留は、互いにつながっていても別個の手続で、登記を終えても株主や経営責任者が翌日から台湾で働けるわけではありません。"
+  },
+  "/ja/columns/taiwan-company-liquidation-creditor-claim-notice": {
+    "description": "台湾の股份有限公司の普通清算では、清算人は就任後ただちに3回以上公告し、債権者に3か月以内の届出を求めます。期限内に届け出なかった債権は原則として清算から外れます。ただし、清算人が明らかに知っている債権者には個別に通知する義務があり、その債権はこの扱いを受けません。",
+    "title": "台湾の取引先の清算公告：3か月以内に申報しなかった売掛金の扱い"
+  },
+  "/ja/columns/taiwan-company-missed-cpa-audit-moea-filing-director-fines": {
+    "description": "台湾の公司法第20条で会計師の監査が必要な会社が、監査を受けないまま財務諸表を承認すると、違反に責任のある董事など会社の責任者に、それぞれ1万～5万台湾ドルの過料が科され得ます。2015年の判決は、営業していない会社でもこの義務は消えないと判断しました。",
+    "title": "休眠中の台湾子会社にも会計師監査は必要か：責任者ごとの過料と義務"
+  },
+  "/ja/columns/taiwan-company-preincorporation-contracts-liability": {
+    "title": "台湾法人の設立登記前に結ぶ契約、契約書の名義と行為者の民事・刑事責任"
+  },
+  "/ja/columns/taiwan-company-registered-address-virtual-office-home-registration": {
+    "description": "自宅やシェアオフィスも、使う根拠と土地・建物の用途が合えば本店の候補になります。会社法第3条は、専用オフィスの賃貸を条件にしていません。住所だけを借りて別の店で売るなら、その店にも開業前の税籍登記が必要です。公文書は、見る前に送達の効力が生じる場合があります。",
+    "title": "台湾で会社を設立するとき、自宅やシェアオフィスを本店にできるか"
+  },
+  "/ja/columns/taiwan-company-responsible-person-liability": {
+    "description": "会社法第23条第1項は、負責人が忠実義務と善良な管理者の注意義務に違反して会社に損害を与えたときは会社に賠償すると定めます。第2項は、業務執行が法令に違反して他人に損害を与えたときは会社と連帯して賠償すると定めます。第2項の請求の時効には民法第197条第1項が適用されます。",
+    "title": "台湾の会社法第23条：負責人の会社への責任と第三者への連帯責任"
+  },
+  "/ja/columns/taiwan-company-setup-costs-japanese": {
+    "description": "台湾で会社を設立する際、名称予査の手数料は1件300元で、電子申請なら150元減額されます。登記費は資本額4,000元につき1元で、最低1,000元です。このほか、会計士に資本金の確認を依頼する費用や、投資審査に必要な書類の作成費用もかかります。"
+  },
+  "/ja/columns/taiwan-company-setup-pitch-location": {
+    "description": "台北市では、賃貸借契約を結ぶ前に、予定の住所と営業項目が都市計画と建築管理の法令に合うかを市へ照会できます。商業処が窓口になり、都市発展局と建築管理工程処が審査します。合わないと出た場合の対応や、営業項目を10個登録するときの扱いも取り上げます。"
+  },
+  "/ja/columns/taiwan-company-subsidiary-vs-branch": {
+    "description": "台湾子会社は日本の親会社とは別に契約し債務を負う別の会社で、台湾支店は日本の会社の一部です。支店の契約と債務は日本の本店に帰属します。この違いは、出資者の受け入れ方、利益を日本に戻すときの税金、撤退の手続に効いてきます。",
+    "title": "台湾子会社と台湾支店の違いを比べる：責任、税金、利益の送金、撤退"
+  },
+  "/ja/columns/taiwan-complaint-only-offense-settlement-withdrawal-deadline": {
+    "description": "台湾では、親告罪にあたる傷害・過失傷害の告訴期間は、告訴権者が犯人を知った時から6か月です。告訴人は第一審の弁論終結前まで取り下げられます。捜査中か第一審の弁論終結前に調解が成立し、調解書に取下げへの同意を記載して裁判所の認可を受けた場合も、取下げとみなされます。",
+    "title": "台湾で傷害の示談をした後、告訴を取り下げられる期限と調解の扱い"
+  },
+  "/ja/columns/taiwan-consignment-shop-secondhand-luxury-unpaid-proceeds-loss": {
+    "description": "台湾で中古ブランド品を委託販売店に預ける契約は、多くの場合、民法の行紀と見ることができます。その場合、店は受け取った売上金を預けた人に引き渡さなければなりません。行紀か買取りか単なる保管かは、委託契約書と預り証で見分けます。",
+    "title": "台湾の委託販売店に預けた中古ブランド品の代金未払い・紛失トラブル"
+  },
+  "/ja/columns/taiwan-construction-subcontractor-fall-principal-contractor-liability": {
+    "description": "台湾では、自らの事業を請け負わせた事業単位は、下請作業員の労災補償について請負人と連帯して責任を負います。職業安全衛生法などの規定に違反して災害が起きれば損害賠償も連帯となり、死亡災害には刑事罰と過料の規定があります。2026年7月施行の改正も扱います。",
+    "title": "台湾の工事現場で下請作業員が転落したとき、元請・発注者の責任"
+  },
+  "/ja/columns/taiwan-contract-penalty-clause-reduction-civil-code-252-2026-judgments": {
+    "description": "台湾の洋上風力発電所の工事で、日本のメーカーは違約金として工事代金から差し引かれた額の支払いを求めました。2026年5月、台北地方法院は第一審で請求を棄却しました。契約の準拠法は台湾法で、違約金が過大だという事実は、減額を求める側が主張・立証すべきだと判断しています。",
+    "title": "台湾法準拠の契約で違約金を差し引かれたとき：2026年の判決と減額"
+  },
+  "/ja/columns/taiwan-copyright-employee-freelancer-work-ownership": {
+    "title": "台湾の従業員とフリーランスが作ったソフトやデザインの著作権の帰属"
+  },
+  "/ja/columns/taiwan-cosmetic-clinic-procedure-side-effects-prepaid-package-refund": {
+    "description": "台湾の美容クリニックで施術後に副作用が出た場合、医療法上の賠償責任は故意・過失などがある場合に限られ、民事訴訟の前に調停の申立てが必要です。前払いコースに委任の規定が適用されればいつでも解約でき、未施術分の返金は民法と契約条項に照らして求めます。",
+    "title": "台湾の美容クリニックで副作用が出たときの賠償とコース解約・返金"
+  },
+  "/ja/columns/taiwan-cosmetics-market-entry-company-setup-pif-registration-legal-sales-guide": {
+    "description": "外国の化粧品ブランドは、台湾に子会社や支店を設けず、現地の輸入業者に輸入と販売を任せることもできます。誰が輸入を担うか、いつ製品登録を終えるか、製品情報ファイル（PIF）を誰がどこで管理するか、表示や広告をどの基準で確認するかを決める必要があります。",
+    "title": "台湾の化粧品市場への進出：輸入主体・製品登録・PIF・広告規制"
+  },
+  "/ja/columns/taiwan-cpa-audit-tax-certification-bookkeeping": {
+    "description": "台湾では、期末の払込資本金が3,000万台湾元以上の会社は、財務諸表について会計師の監査を受けてから、株主の同意または株主総会の承認を求めます。法人税申告の会計師査核簽証には別の基準があり、営業収入純額と営業外収入の合計が1億台湾元に達するかを見ます。"
+  },
+  "/ja/columns/taiwan-cram-school-language-course-withdrawal-refund": {
+    "description": "台湾で登録された短期補習班を開講日前にやめる場合、教室が差し引けるのはその期の約定費用の10％までで、上限は1,000台湾ドルです。開講日から全期間または総授業時間の3分の1に達する前に申請すれば半額が戻ります。台北市には受講生により有利な基準があります。",
+    "title": "台湾の補習班・語学教室を途中解約するときの返金基準と台北市の規則"
+  },
+  "/ja/columns/taiwan-criminal-exit-ban-foreign-defendant-temporary-travel": {
+    "description": "出国制限（限制出境）を受けた被告人と弁護人は、検察官または裁判所に制限の取消しや変更を申し立てられます（刑事訴訟法第93条の5）。公開された決定では、事件の進み具合、台湾とのつながり、告訴人との調停・賠償、罪の重さが見られ、保証金を条件とする決定もあります。",
+    "title": "台湾の刑事事件で出国制限中の外国人被告人は一時帰国できるのか"
+  },
+  "/ja/columns/taiwan-criminal-judgment-appeal-japanese": {
+    "description": "台湾の刑事判決に不服があるときは、原則として送達後20日以内に元の裁判所へ上訴書を提出します。通常の第一審と簡易判決の審理先の違い、上訴理由の書き方、被害者が検察官に上訴を求める手続を整理します。期間は送達後から数え、日本語訳ができた日からではありません。"
+  },
+  "/ja/columns/taiwan-criminal-settlement-withdraw-complaint": {
+    "description": "告訴が訴追の条件となる罪では、第一審の弁論終結前まで告訴を取り消せます。一度取り消した人は再び告訴できないため、示談金の支払いより先に取消しの意思を示す条項には注意が必要です。示談書の「撤回告訴」は取消しを指します。支払日や告訴を取り消す時期は示談書で確かめます。",
+    "title": "台湾の刑事事件で示談するとき、告訴を取り消せる時期と取消し後の注意点"
+  },
+  "/ja/columns/taiwan-criminal-witness-summons-refuse-testimony": {
+    "description": "適法な証人の召喚に正当な理由なく応じないと、3万台湾ドル以下の過料や強制的な出頭の対象になります。自分や法律で定められた親族などの刑事責任につながる供述には、証言を拒める場合があります。召喚状には立証事項と出頭日時・場所が記載されます。",
+    "title": "台湾の刑事事件で証人として呼ばれたら、出頭義務と証言を拒める場合"
+  },
+  "/ja/columns/taiwan-cross-border-counterfeit-purchase-customs-seizure": {
+    "description": "台湾の関税法では、海外通販で買った商標権侵害品は自分用でも輸入できません。2026年11月3日時点の商標法第97条では、販売目的での輸入や、偽造品と知って売る行為が処罰の対象です。販売者に返金を求める場合は、まず契約にどの国の法律が適用されるかを確かめます。",
+    "title": "台湾税関で偽ブランド品が止まったとき：自分用・転売と返金の根拠"
+  },
+  "/ja/columns/taiwan-crypto-exchange-account-fraud-control-warning-foreign-residents": {
+    "description": "台湾の暗号資産取引所が他の金融機関からの通報を受けて特定の額を留保する「圈存」は、48時間以内に警示の通知がなければ解除されます。取引所自身の管理措置は、警察から20日以内に通知がなくても続くことがあります。警察が指定する警示には弁法上の回答期限がありません。"
+  },
+  "/ja/columns/taiwan-crypto-trading-mandate-accounting": {
+    "description": "知人に任せた暗号資産の売買が台湾民法上の委任にあたる場合、受任者には取引の経過と終了時の顛末を報告する義務があります。委任事務で受け取った金銭や物品は引き渡し、委任者のために自分の名義で取得した権利は委任者に移転しなければなりません。",
+    "title": "暗号資産の売買を知人に任せたとき、台湾民法の委任で求める報告と引渡し"
+  },
+  "/ja/columns/taiwan-customer-data-japan-crm-transfer-japanese": {
+    "description": "台湾で集めた担当者名、連絡先、商談履歴を日本本社のCRMに統合する場合、サーバーの場所だけでは法的な扱いが決まりません。集めた会社と使う会社、利用目的、顧客への説明、委託先の権限を照らし合わせます。台湾の個人資料保護法が対象とするのは、個人を直接または間接に識別できる情報です。"
+  },
+  "/ja/columns/taiwan-customer-reorganization-bankruptcy-japanese-supplier-claims": {
+    "description": "台湾の重整は公開発行会社だけが使える手続で（公司法第282条）、売掛金は裁定から10〜30日の期間内に重整監督人へ申報しないと、重整計画による弁済を受けられません。破産でも申報期限を過ぎると破産財団から弁済を受けられず、発送済みで未着・未払いの商品は取り戻せます。"
+  },
+  "/ja/columns/taiwan-deferred-prosecution-suspended-sentence-fine-japanese": {
+    "description": "台湾の緩起訴、緩刑、易科罰金は、判断する機関も条件の履行方法も異なります。処分の確定から数える期間、支払いや義務労務、取消しの条件、日本から手続を続ける場合の確認点を整理します。緩起訴は検察官の処分書、緩刑は裁判所の判決によります。"
+  },
+  "/ja/columns/taiwan-departure-income-tax-agent-article-72": {
+    "description": "日本への帰国前に台湾で申告代理を申請しても、受付の控えだけでは税務機関が承認したかどうかは分かりません。所得税法第72条第2項には、この申請で帰国する本人の申告期限が自動的に延びるという規定はありません。回答が届いたら、その内容を申請書の控えと照合します。",
+    "title": "日本への帰国前、台湾の申告代理の承認通知が届いていないときの税務"
+  },
+  "/ja/columns/taiwan-detained-family-visits-lawyer-japanese": {
+    "description": "台湾で家族が勾留された場合、日本から面会や弁護士への依頼を進めるには、看守所の通常の面会、接見・通信の制限、電話などの例外、家族が弁護人を選任できる範囲を分けて確認します。通常の面会は平日で、原則として1日1回、1回30分以内です。"
+  },
+  "/ja/columns/taiwan-distributor-registered-japanese-brand-trademark": {
+    "description": "台湾の商標法は、取引を通じて先に使われていた商標を知り、それをまねて出願した場合、登録を認めていません。代理店が日本のブランド名を先に登録したときは、登録公告から3か月以内なら誰でも異議を申し立てられます。5年以内なら利害関係人が評定を申し立てられます。"
+  },
+  "/ja/columns/taiwan-dividend-japanese-parent-tax-records": {
+    "description": "台湾子会社から日本本社への配当では、銀行の入金明細だけで外国子会社配当益金不算入の保存書類がそろうとは限りません。持株の記録、子会社の財務書類、外国源泉税の課税・納付資料を、法人税法23条の2第5項に沿って結び付けます。"
+  },
+  "/ja/columns/taiwan-dividend-withholding-foreign-parent-tax-agreement-rates": {
+    "description": "台湾子会社が外国の親会社に配当を支払うと、子会社が支払時に21％を源泉徴収します（2018年1月1日以後の支払分）。日本の親会社が配当の受益者として日台民間租税取決めの適用を受ければ上限は10％で、居住者証明などの書類が必要です。"
+  },
+  "/ja/columns/taiwan-divorce-lawsuit-qna": {
+    "description": "台湾で離婚する際は、夫婦財産や損害賠償、離婚後の配偶者扶養に加え、未成年の子の養育や面会交流についても検討します。協議離婚の効力が生じるのは、民法第1050条が定める書面、証人、戸政機関への登記という三つの要件がすべてそろった時点です。",
+    "title": "台湾の離婚手続Q&A：協議・調停・訴訟、財産、子どもを分けて確認"
+  },
+  "/ja/columns/taiwan-divorce-property-damages-support": {
+    "description": "台湾の離婚では、夫婦の残余財産の差額分配、裁判離婚に伴う損害賠償、困窮した無過失の配偶者の扶養、未成年の子の養育費は、それぞれ要件や算定方法、期間が異なります。不動産では、誰が所有するかと、その価値を差額分配の計算に入れるかを区別します。"
+  },
+  "/ja/columns/taiwan-dog-bite-owner-liability-civil-code-190": {
+    "description": "台湾民法第190条は、よその犬にかまれたとき、事故時に犬を事実上管理していた占有者に賠償責任を負わせます。免責には相当の注意などの証明が必要で、損害賠償は損害と義務者を知った時から2年、過失傷害の告訴は犯人を知った時から6か月が期限です。",
+    "title": "台湾で犬にかまれたときの賠償責任：民法第190条の占有者と期限"
+  },
+  "/ja/columns/taiwan-domestic-air-ticket-refund-thirty-percent-deduction-scope": {
+    "description": "台湾国内線では、3日以上の法定連休に向けて公告された輸送期間の便で、期限を過ぎると払い戻しができない航空券に段階別の手数料上限が適用されます。払い戻しの時期によって上限は変わり、実際に差し引かれる額は購入価格や約定の料率によります。"
+  },
+  "/ja/columns/taiwan-drone-flying-rules-registration-privacy-fines": {
+    "description": "台湾では個人所有で最大離陸重量250グラム以上のドローンは民航局に登録し、登録番号を機体に表示しなければなりません。重さに関係なく、夜間や人が集まる場所の上空などの飛行禁止があり、違反の内容によって過料の額が分かれます。",
+    "title": "台湾で個人所有のドローンを飛ばすには登録や操作証が必要ですか"
+  },
+  "/ja/columns/taiwan-drunk-driving-thresholds-criminal-code-185-3-license-return-home": {
+    "description": "台湾では呼気1リットル当たりのアルコール濃度が0.15ミリグラム以上で運転が禁じられ、罰鍰と免許停止の対象になります。動力車両を運転した場合、0.25ミリグラム以上で刑事罰の対象です。検査を拒否した場合は18万台湾元の罰鍰と免許取消しの対象になります。"
+  },
+  "/ja/columns/taiwan-dry-cleaner-damaged-lost-clothing-compensation": {
+    "description": "クリーニング店の責任で服が紛失・滅失した際、台湾の基準では領収書等で価値を証明できない保管期間内の事故は代金の20倍（上限1万5,000台湾ドル）です。伝票の一切免責は無効ですが、受取後すぐ確認し伝えないと賠償を求められなくなることがあります。",
+    "title": "台湾のクリーニング事故で服が縮んだ・紛失したときの賠償倍率と上限"
+  },
+  "/ja/columns/taiwan-dui-reach-beyond-drivers-seat": {
+    "title": "台湾の飲酒運転、罰金を払っても帰国できるとは限らない理由と出国制限"
+  },
+  "/ja/columns/taiwan-employee-compensation-bonus-rsu-leaving-before-payout": {
+    "description": "前年度分の員工酬勞が6月に支給される台湾企業を5月末で辞めた場合の取り分は、分配規程の在籍条項と、その支給が労働の対価としての賃金にあたるかで分かれます。帰国後の競業避止の補償は、在職中に受け取った給付で代えることはできません。",
+    "title": "台湾企業の員工酬勞と賞与：支給日前に退職した日本人エンジニアの取り分"
+  },
+  "/ja/columns/taiwan-employee-criminal-questioning-company-paid-counsel": {
+    "description": "台湾で従業員が被疑者として調査を受けるときは、会社の業務と従業員個人の刑事弁護のどちらを弁護士に依頼するのかを確認します。会社が従業員の弁護士費用を払うには、依頼者への説明と同意が必要です。支払いが弁護士の独立した判断に影響してはならず、依頼者への秘密保持義務も残ります。"
+  },
+  "/ja/columns/taiwan-employee-resignation-notice-indefinite-contract": {
+    "description": "期間の定めのない契約で台湾の会社を辞めるときは、労働基準法第15条第2項により、継続勤務3か月以上1年未満は10日前、1年以上3年未満は20日前、3年以上は30日前に雇用主へ予告しなければなりません。就業規則の長い期間の効力は別に確認します。"
+  },
+  "/ja/columns/taiwan-employment-gold-card": {
+    "description": "就業ゴールドカードは、外国特定専門人材が内政部移民署へ直接申請するカードです。就労許可、居留査証、外僑居留証、再入国許可が1枚にまとまり、有効期間は1年から3年です。資格は、政府が公表する分野ごとの基準で審査されます。給与の所得税の減免は別の規定です。",
+    "title": "台湾の就業ゴールドカード：本人が内政部移民署へ直接申請する許可"
+  },
+  "/ja/columns/taiwan-employment-service-certificate-after-leaving-japanese": {
+    "description": "台湾の労働基準法が適用される雇用関係では、退職後に勤務証明書を請求されたら雇用主は発行を拒めません（第19条）。職務・仕事の性質・勤続期間・賃金と、人事評価や退職理由の記載は分けて考え、後者は労働者の意思を尊重し、会社が一方的に記載してはいけません。",
+    "title": "台湾の退職後の勤務証明書、労働基準法が適用される場合の請求と記載"
+  },
+  "/ja/columns/taiwan-engineer-employee-invention-ownership-chip-companies": {
+    "description": "台湾の專利法では、契約に別の定めがなければ、職務発明の出願権と特許権は使用者に帰属し、使用者は従業員に適当な報酬を支払います。職務外の発明は従業員に帰属します。従業員は書面で通知し、使用者には異議を申し立てるための6か月の期間があります。",
+    "title": "台湾の職務発明の帰属と報酬、日本からの出向者に関わる雇用契約の準拠法"
+  },
+  "/ja/columns/taiwan-entry-japan-heated-tobacco-vapes-duty-free": {
+    "description": "日本で買った加熱式たばこは台湾へ持ち込めません。免税200本の枠は承認済み製品が対象で、20歳以上の旅客の自用などが条件です。電子たばことその構成部品は輸入禁止です。誤って持ってきた場合の申告と処分も、税関の案内に沿って説明します。",
+    "title": "日本で買った加熱式たばこは台湾へ持ち込めるか：免税200本の対象外"
+  },
+  "/ja/columns/taiwan-equipment-acceptance-unpaid-balance-japanese": {
+    "description": "台湾の工場が装置を使い始めても、残金の支払条件を満たしたとは限りません。FAT・SATの合意、試験に必要な顧客の協力、稼働記録を照らし合わせて、検収書の署名が止まっている理由を確かめます。稼働の事実だけでは、合意した試験の通過までは示せません。"
+  },
+  "/ja/columns/taiwan-equipment-installation-project-tax-permanent-establishment": {
+    "description": "日本の本社が台湾の顧客へ直接売った装置は一般の国際貿易として扱われますが、台湾の現場で行う据付け・試運転・研修の対価は台湾源泉の所得です。日台民間租税取決めでは、据付工事が6か月、役務提供が183日を超えるとPEになります（2026年10月時点）。"
+  },
+  "/ja/columns/taiwan-estate-division-heirs-in-taiwan-and-japan": {
+    "description": "台湾籍の親が亡くなった場合、相続人が台湾と日本に分かれていても、分割前の遺産は相続人全員の公同共有です。遺言による分割の制限は最長10年で、協議がまとまらなければ裁判所が分け方を決めます。台湾の不動産の相続登記は相続開始から6か月以内に申請します。",
+    "title": "台湾と日本に分かれた相続人の遺産分割、公同共有と相続登記の6か月"
+  },
+  "/ja/columns/taiwan-estate-tax-2026-amendment-gifts-before-death": {
+    "description": "2026年に亡くなった台湾籍の方の遺産税は、免税額が1,333万台湾元、税率は10〜20％です。同年9月11日公布の改正で、死亡前2年以内に配偶者や相続人へ贈与された財産の遺産税は、受贈者が納めることになり、分納と預金による納付の要件も変わりました。",
+    "title": "台湾の遺産税2026年：免税額1,333万台湾元と死亡前2年の贈与"
+  },
+  "/ja/columns/taiwan-estate-tax-foreign-decedent": {
+    "description": "海外に住んでいた親族が台湾の不動産、預金、株式を残した場合、中華民国国民でなければ台湾の遺産税は台湾所在の財産だけに課されます。申告は死亡の翌日から6か月以内に台北国税局へ出します。登記機関や会社が納税の証明を求める理由も扱います。",
+    "title": "海外に住んでいた人が台湾に残した財産の遺産税：課税範囲と申告"
+  },
+  "/ja/columns/taiwan-estate-tax-listed-shares-closing-price-valuation": {
+    "description": "台湾に住んでいた日本人が亡くなった場合、株式が台湾の遺産税の対象かどうかは、発行会社の主たる事務所の所在地で決まります。台湾の上場株式は原則として死亡日の終値で評価しますが、その日に売買価格がない場合は別の定めがあります。",
+    "title": "台湾在住の日本人が残した日本株と台湾株、台湾の遺産税での扱いは"
+  },
+  "/ja/columns/taiwan-fake-trading-platform-withdrawal-fee-payouts-account-trace": {
+    "description": "投資サイトに送ったUSDTが台湾の仮想資産サービス事業者のアカウントに残っていれば、その分は台湾で保全できる可能性があります。海外の取引所や個人ウォレットに移った分は、原則として法務部が外交部を通じて行う国際刑事司法互助の要請に頼ることになります。",
+    "title": "投資サイトに出金審査料を求められたとき：台湾の取引所から送ったUSDT"
+  },
+  "/ja/columns/taiwan-false-financial-report-investor-civil-damages": {
+    "description": "台湾の証券取引法第20条の1では、届出・公告された財務報告の主要な内容に虚偽や隠匿があり、それによって損害を受けた善意の保有者は、発行人やその責任者、報告書に署名または押印した職員、要件を満たす会計士に賠償を請求できます。株価の下落だけでは要件も賠償額も証明できません。"
+  },
+  "/ja/columns/taiwan-foreign-company-cyber-incident-personal-data-scope": {
+    "description": "重要インフラ提供者の指定は書面で通知され、指定を受けた台湾拠点では、事故を知った時刻と所管当局への連絡経路が通報実務を左右します。本社の担当表には台湾の通報先が要ります。担当分担に加え、現行の個人資料保護法による本人通知と責任の判断も残ります。",
+    "title": "台湾拠点の資安事故：日本本社と分担する通報実務と本人通知の責任"
+  },
+  "/ja/columns/taiwan-foreign-debt-lawsuit-without-foreign-judgment-governing-law": {
+    "description": "台湾の法人に日本で貸した資金は、日本の判決を取らずに台湾で返還を請求できます。契約書が東京地方裁判所を専属管轄と定めていれば、その条項の読み方が争点です。日本法を準拠法とした場合、約定利率のうち年16%を超える部分を無効とする台湾民法の規定がそのまま適用されるとは限りません。",
+    "title": "台湾の代理店に貸した運転資金、日本の判決を取らずに台湾で請求できるか"
+  },
+  "/ja/columns/taiwan-foreign-employer-labor-dispute-strike": {
+    "description": "台湾子会社で賃上げを求めてストライキを宣告するには、原則として調解が不成立となり、直接・無記名投票で組合員全体の過半数が賛成する必要があります。未払賃金など既存の権利をめぐる紛争では、原則としてストライキは認められません。",
+    "title": "台湾子会社の賃金交渉とストライキ投票：調解不成立と過半数の要件"
+  },
+  "/ja/columns/taiwan-foreign-freelancer-contractor-worker-status-work-permit": {
+    "description": "働き方や勤務時間を自分で決められるか、業務のリスクを自分で負うか。司法院釈字第740号のこの物差しは、台湾で業務委託として働く日本人にも当てはまります。労働者と認められた場合の資遣費は、新旧どちらの制度かで1年あたり0.5か月分か1か月分に分かれます。",
+    "title": "台湾で業務委託として働く日本人は労働者か：従属性の判断と就労許可"
+  },
+  "/ja/columns/taiwan-foreign-manager-overtime-exemption-150000-supervisor-rule": {
+    "description": "勞動部の2019年5月23日の公告は、月給15万台湾ドル以上に加えて、施行細則第50条の1第1号の監督・管理人員に当たることを求め、勞動部は二つの要件のどちらも欠けてはならないと説明しています。採否を日本本社が決める会社では、後者が問題になります。",
+    "title": "台湾子会社の部長は責任制の管理職か：月給15万台湾ドルと決定権"
+  },
+  "/ja/columns/taiwan-foreign-spouse-residence": {
+    "description": "婚姻登記をしただけで居留の資格が自動的に得られるわけではありません。外国人配偶者が居留査証と外僑居留証（ARC）を得て、期間を延長し、配偶者の死亡や離婚の後も滞在できるかを、入出国及び移民法の条文と移民署の案内に沿って整理します。",
+    "title": "台湾人と結婚した外国人配偶者の居留証：取得から離婚・死別後まで"
+  },
+  "/ja/columns/taiwan-foreign-spouse-residence-expired-in-prison-release-detention-reapply": {
+    "description": "台湾では、外国人に1年以上の有期徒刑が確定すると、過失犯と執行猶予の場合を除き、移民署が居留許可を取り消すか廃止します。出所時の収容は要件を満たした場合の裁量処分です。台湾に戸籍のある配偶者の保証など、収容に代わる措置もあります。",
+    "title": "台湾人の配偶者を持つ日本人が台湾で服役したら、居留許可はどうなるか"
+  },
+  "/ja/columns/taiwan-foreign-student-part-time-work-permit-hours": {
+    "description": "台湾の公立または認可を受けた私立の大学・専科に在学する外国籍の留学生は、就労許可が必要な場合、本人が申請します。許可期間は最長1年で、冬休みと夏休みを除く就労の上限は週20時間です。台湾に戸籍のある国民と結婚し、居留を許可された外国人には許可の申請は不要です。"
+  },
+  "/ja/columns/taiwan-foreign-worker-change-employer-without-consent-separation-document": {
+    "description": "台湾で雇用主が取得した就労許可の有効期間中に転職する場合、原則として転職先が離職証明文書を添えて許可を申請します。前の雇用主の同意は要件に含まれません。工場・介護・漁業の外国人労働者には別の枠組みが適用されます。就業ゴールドカードの保有者は転職先による許可申請が不要です。",
+    "title": "台湾国内で転職する外国人社員：新雇用主の許可申請と服務証明書"
+  },
+  "/ja/columns/taiwan-foreign-yacht-repair-berthing-permit-extension": {
+    "title": "外国籍ヨットが台湾の国際商港以外に停泊する場合の延長と修理時の審査"
+  },
+  "/ja/columns/taiwan-former-director-name-still-registered-liability": {
+    "description": "退任の登記を申請するのは会社です。会社が申請しないとき、元取締役は委任がないことを確認する確定判決に基づき、名簿から自分の名前を消すよう申請できます。名前が残るだけで会社の脱税の刑事責任を負うわけではありません。代表者の登記が残ると、出国制限の対象になり得ます。",
+    "title": "台湾では取締役を辞めても、登記に名前が残るとき自分で消せるか"
+  },
+  "/ja/columns/taiwan-franchise-disclosure-japanese-restaurant-retail-chains": {
+    "description": "台湾にフランチャイズ専用の法律はなく、公平交易委員会の処理原則が基準です。加盟業主は原則として契約の10日前までに費用や仕入れ制限など7項目を示し、5日以上の審閲期間を置き、署名から30日以内に契約書を渡します。取引秩序に影響する違反は公平交易法第25条違反になります。"
+  },
+  "/ja/columns/taiwan-free-trade-zone-bonded-factory-science-park-tax": {
+    "title": "台湾の自由貿易港区を経由する再輸出貨物の税金と販売所得の免税条件"
+  },
+  "/ja/columns/taiwan-futures-forced-liquidation-negative-balance-claim": {
+    "description": "証拠金を超える損失を台湾の先物会社から請求されても、支払いが最初から決まるわけではありません。受託契約の通知欄や決済条件、立替の根拠、会社側の違反と損害のつながりを記録で確かめます。夜盤で強制決済や通常の追加通知を行わない商品もあります。"
+  },
+  "/ja/columns/taiwan-futures-securities-broker-system-error-order-loss-claim": {
+    "description": "台湾の証券会社や先物会社のシステム障害で注文が通らなかったとき、請求の根拠は受託契約、民法、金融消費者保護法です。故意・重過失の責任は事前に免除できません。まず会社に申し立て、その結果を受け取った日などから60日以内に評議を申請する順番です。",
+    "title": "台湾の証券アプリで売り注文が通らないとき：システム障害の賠償請求"
+  },
+  "/ja/columns/taiwan-fx-remittance-declaration": {
+    "description": "台湾では、新台湾ドルと外貨の両替額が新台湾ドル50万元相当以上なら、資金の所有者または需要者は銀行を通じて中央銀行に申告する義務があります。新台湾ドルを介さない外貨同士の取引は、この申告の対象外です。取引額や申告者によっては書類確認や事前承認も必要です。"
+  },
+  "/ja/columns/taiwan-gift-voucher-store-closure-performance-guarantee-refund": {
+    "description": "台湾で購入した商品券には使用期限を記載できません。販売日から少なくとも1年間、額面をどのように保障するかを券面に示す必要があります。閉店時は保障方法と期間を確かめます。保障期間が過ぎても発行人の責任は残り、破産時は裁判所の公告期間内に債権を届け出ます。",
+    "title": "台湾で買った商品券の請求先は？発行店が閉店した場合と使用期限の扱い"
+  },
+  "/ja/columns/taiwan-government-procurement-japanese-companies-gpa-bid": {
+    "description": "台湾は2009年にWTO政府調達協定に加入し、日本は1996年からの締約国です。協定が適用される調達かどうかは招標公告に記載され、適用されない調達では、機関が外国企業の参加を認めるかを招標文件で決めます。得標後に契約を拒むと押標金は返りません。",
+    "title": "台湾の政府調達に日本企業が入札するとき：協定の適用は招標公告で確認"
+  },
+  "/ja/columns/taiwan-gym-injury-lawsuit": {
+    "description": "台湾のジムでトレーナーの指導中にけがをしたとき、外国人の利用者も台湾の消費者保護法に基づき運営会社に賠償を求められます。台中地方法院の一審判決は、デッドリフトで腰を痛めた留学生の会員について、運営会社の賠償責任を認めました。",
+    "title": "台湾のジム事故の損害賠償：台中地方法院の一審判決と請求の期限"
+  },
+  "/ja/columns/taiwan-hair-salon-perm-dye-damage-prepaid-card-refund": {
+    "description": "台湾の美容院で施術により頭皮をやけどした場合、民法に基づいて治療費や慰謝料を請求できます。同意書に署名していても、故意・重過失による責任は事前に免除できません。金額を記載したプリペイドカードの返金手数料は返還額の3％までで、消費者に責任のない事情による返金なら無料です。",
+    "title": "台湾の美容院で頭皮やけど・髪の損傷：賠償とプリペイドカード返金"
+  },
+  "/ja/columns/taiwan-high-skilled-naturalization-citizenship": {
+    "description": "2026年8月26日の審査で台湾の高度専門人材帰化は2016年12月以降の累計400人に達しました。国籍法5条1項3号の主管機関推薦と共同審査のほか、2024年緩和の2年居留経路、梅花卡の永住許可者向け書面審査、就業金卡との違いも確認できます。"
+  },
+  "/ja/columns/taiwan-home-renovation-contract-delay-defects-extra-cost": {
+    "description": "台湾で自宅の内装工事を頼んだ場合、民法上の請負にあたり、欠陥があればまず期限を定めて業者に修補を求めます。欠陥に関する権利は発見から1年以内に行使しなければ消滅します。工事が遅れた場合、受取り時に留保しないと業者は遅延の結果について責任を負いません。",
+    "title": "台湾の内装工事トラブル：追加請求・欠陥・工期遅延と民法の請負規定"
+  },
+  "/ja/columns/taiwan-hospital-death-autopsy-request-complaint-medical-mediation": {
+    "description": "台湾の病院で家族が亡くなり、相験の後に配偶者や直系血族が解剖を求めた場合、法医師は検察官に書面で解剖を提案する義務があります。解剖を命じるかどうかは検察官が判断します。火葬後は解剖できないため、遺族は火葬や日本への搬送の前に、解剖を求めるかを決めます。",
+    "title": "台湾の病院で家族が亡くなったとき：解剖の請求・相験・告訴と調解"
+  },
+  "/ja/columns/taiwan-hotel-booking-extra-payment-phishing": {
+    "title": "台湾の宿の追加決済リンク：予約番号が合っていても本物とは限らない"
+  },
+  "/ja/columns/taiwan-hotel-luggage-loss-custody-japanese": {
+    "description": "台湾のホテルに宿泊中、預けた荷物の紛失に気付いた客は、直ちにホテルへ知らせる必要があります。通知を怠ると損害賠償請求権を失います。請求には紛失を知った時から6か月の期限があり、ホテルを離れた時からも6か月が上限です。貴重品は申告や保管の状況も問われます。",
+    "title": "台湾のホテルで荷物を紛失：直ちに通知、賠償請求は6か月の制限"
+  },
+  "/ja/columns/taiwan-hotel-minsu-theft-guest-injury-innkeeper-liability": {
+    "description": "宿泊先に持ち込んだ物が紛失・毀損したとき、台湾民法第606条は不可抗力や客側の過失等を除き宿の責任を定めます。現金や貴重品は預けなければ原則責任を問えず、請求権は発見時か宿を離れた時から6か月で消滅し、館内のけがは民法や消費者保護法で請求します。",
+    "title": "台湾のホテルで盗難やけがに遭ったら？持ち物の損害に関する6か月の期限"
+  },
+  "/ja/columns/taiwan-hotel-typhoon-cancellation-refund-japanese": {
+    "description": "双方に責任のない事情で宿泊契約を履行できなくなった場合、台湾の宿泊業者は受領した予約金とその他の費用を直ちに無利息で全額返還します。通常の取消しでは、通知の到達日と、予約金か全額先払いかによって返金額が変わります。台風だけで全額返金になるとは限りません。",
+    "title": "台風で台湾の宿に行けない：全額返金になる場合と通常の取消しの返金"
+  },
+  "/ja/columns/taiwan-import-duty-business-tax-commodity-tax-foreign-supplier": {
+    "description": "台湾の税関は、輸入貨物に関税と一緒に営業税・貨物税・推廣貿易服務費を課します。2026年10月時点で営業税5％は課税価格に関税と貨物税を足した額に、服務費0.04％は課税価格にかかり、納めるのは荷受人などです。貨物税は特定の品目群が対象です。"
+  },
+  "/ja/columns/taiwan-income-tax-residency": {
+    "description": "日本の口座に給与が振り込まれていても、それだけでは台湾の所得税は判断できません。台湾への赴任や帰国が年の途中なら、滞在日数だけでなく、住所の有無、働いた場所、給与の支払者を確認します。国外雇用主からの給与に関する90日例外と出国前申告も整理します。"
+  },
+  "/ja/columns/taiwan-indigenous-traditional-pattern-commercial-use-permission": {
+    "description": "台湾の先住民族の伝統的な模様には、認定・登録を経て専用権が生じているものがあります。商品に使う際は、登録簿で対象の図案と権利者を確かめ、許諾の地域・期間・使用方法を契約と照合します。取引先が画像を持っていても、それだけで別ブランドが商品化できるわけではありません。",
+    "title": "台湾の先住民族の模様を商品に使うときの許諾、伝統智慧創作の専用権"
+  },
+  "/ja/columns/taiwan-industrial-innovation-act-rd-investment-tax-credits": {
+    "description": "台湾子会社は産業創新条例により、研究開発費の15％（または3年間で10％）を法人税から控除できます。スマート機械やAIなどへの投資は5％（または3年間で3％）で、どの控除もその年の税額の30％が上限で、2026年10月時点ではいずれも2029年末まで適用されます。"
+  },
+  "/ja/columns/taiwan-inheritance-custody-analysis": {
+    "description": "台湾で家族が亡くなったとき、法定相続人と相続分、生存配偶者の夫婦残余財産差額分配請求権、未成年の子の親権と後見は、それぞれ別の問題として判断します。相続債務と相続放棄、渉外家族の準拠法と手続、資料収集と手続の順序も扱います。",
+    "title": "台湾の相続と親権：相続人の順位から未成年後見・財産の保護まで"
+  },
+  "/ja/columns/taiwan-inheritance-registration-deadline-unregistered-land": {
+    "description": "台湾の相続登記の期間は、相続開始の日から6か月です。土地や建物を親の名義のままにしていると、6か月後から過料、1年後に公告と列冊管理、さらに15年後には公開入札による売却へ進むことがあります。登記をしなくても、相続人の権利がすぐに消えることはありません。",
+    "title": "台湾の土地や建物の相続登記は6か月以内、公開入札の対象になるのはいつか"
+  },
+  "/ja/columns/taiwan-insurance-beneficiary-suspected-in-insured-death-family-claims": {
+    "description": "日本国籍の子が台湾で亡くなった場合、台湾の裁判所は原則として日本法で相続を判断します。台湾人配偶者が台湾にある遺産を相続し得る場合は、台湾民法の相続欠格の規定も問題になります。台湾の死亡保険では、被保険者を故意に死亡させた受取人は保険金を受け取る権利を失います。",
+    "title": "日本人の娘が台湾で亡くなり、配偶者が捜査を受けた場合の相続と死亡保険金"
+  },
+  "/ja/columns/taiwan-intestate-succession-order-shares-representation": {
+    "title": "台湾の法定相続：遺言がないときの順位・配偶者の取り分・代襲相続"
+  },
+  "/ja/columns/taiwan-investment-scam-introducer-commission-liability-friends": {
+    "description": "紹介料を受け取っただけで民事上の賠償責任や刑法上の詐欺罪が決まるわけではありません。問われるのは紹介時の認識と説明です。元本と著しく釣り合わない配当を約束するか支払い、多数または不特定の人から資金を集める仕組みは、台湾の銀行法上、預金の受け入れとみなされます。",
+    "title": "台湾で投資詐欺を知人に紹介、紹介料を受け取った人の民事と刑事責任"
+  },
+  "/ja/columns/taiwan-ip-commercial-court-semiconductor-patent-judgments": {
+    "description": "台湾の知財商業法院は、半導体関連の特許訴訟で請求項の解釈と侵害・有効性を先に判断することがあります。2026年3月の中間判決は賠償を命じておらず、賠償額は後の審理に残りました。装置の証拠保全と販売停止の仮処分は、要件がそれぞれ異なります。",
+    "title": "台湾の半導体特許訴訟で侵害を先に判断し、損害賠償を後の審理に残した例"
+  },
+  "/ja/columns/taiwan-issued-card-unauthorized-charge-dispute-japanese": {
+    "description": "台湾発行のクレジットカードに不審な請求があれば、発行銀行にすぐ連絡し、利用停止と請求への異議を伝えます。調査中の支払い、銀行への申訴、その後の評議は別の手続で、それぞれの期限と必要な記録を確認します。通知のリンクは使わず、公式の連絡先から連絡します。",
+    "title": "台湾発行のカードに身に覚えのない請求：発行銀行への連絡と申訴"
+  },
+  "/ja/columns/taiwan-japanese-students-work-permit-graduation": {
+    "description": "文部科学省の2023年統計で台湾の高等教育機関に在籍した日本人は9,888人（短期含む、前年比35.0%増）です。在学中の就労には別の許可と夏期・冬期休暇を除き週20時間の上限があり、卒業後は新卒の延長居留中の就労許可免除と評点制が分かれます。",
+    "title": "台湾の日本人留学生は週何時間働ける？夏休み・冬休みの例外と卒業後の就労"
+  },
+  "/ja/columns/taiwan-job-transfer-order-kaohsiung-refusal-resignation-severance": {
+    "description": "転勤を断っただけで自己都合退職にはなりません。台湾の労働基準法第10条の1は、転勤命令が労働契約に反しないことに加え、五つの原則を守るよう求めています。命令が違法なら、社員が第14条に基づき30日の期限内に契約を終え、資遣費を請求できる場合があります。",
+    "title": "台湾で台北から高雄への転勤を断ると自己都合退職か、資遣費と期限"
+  },
+  "/ja/columns/taiwan-joint-venture-shareholders-agreement-deadlock-japanese": {
+    "description": "台湾の通常の股份有限公司では、法律に別段の定めがある場合を除き、定款で株式の譲渡を制限できません。定款に譲渡制限や拒否権を設けたい場合には、閉鎖性股份有限公司や特別株が選択肢になります。有限公司では、出資額にかかわらず原則として1人1票です。"
+  },
+  "/ja/columns/taiwan-labor-dispute-mediation-bureau-vs-court": {
+    "description": "台湾で解雇や賃金未払いを争うとき、訴訟の前に原則として経なければならないのは裁判所の労働調解で、労働局の調解は訴訟の前提ではありません。裁判所の労働調解が成立すれば、確定判決と同じ効力を持ちます。労働局の調解は、成立すれば当事者間の契約とみなされます。"
+  },
+  "/ja/columns/taiwan-labor-lawsuit-court-lawyer-interpreter-costs-legal-aid": {
+    "description": "台湾の現地採用の日本人が未払賃金を請求するとき、裁判所の労働調停の申立手数料は、財産権の事件で対象額が10万台湾ドル未満なら無料です。裁判手数料の一部は徴収が猶予されても、私選弁護士の報酬や翻訳の費用は別に残ります。判決までの間に担保が必要になる場合もあります。"
+  },
+  "/ja/columns/taiwan-labor-severance-law": {
+    "description": "台湾の勞動基準法の資遣費は、契約が終わるときに雇用主が一括で払うもので、退職すれば必ず支払われるわけではありません。会社都合の解雇、懲戒解雇、自分から辞める場合のうち、誰がどの理由で契約を終えたかで受け取れるかが決まります。"
+  },
+  "/ja/columns/taiwan-landlord-enters-rental-changes-lock-tenant-rights": {
+    "description": "家賃の滞納を理由に家主が鍵を替えても、借主は台湾民法第962条で侵奪から1年以内なら占有の返還を請求できます。正当な理由のない立入りの住居侵入罪（刑法第306条）は犯人を知ってから6か月以内の告訴が要り、留置権は荷物を捨てる根拠になりません。",
+    "title": "台湾の賃貸で家主が無断立入り・鍵交換：借主の占有返還と告訴期限"
+  },
+  "/ja/columns/taiwan-limited-company-japanese-partner-exit-capital-transfer": {
+    "description": "出資の全部または一部を他人に譲渡するには、台湾の有限公司では他の株主の表決権の過半数、譲渡人が董事なら3分の2以上の同意が必要です。不同意の株主には優先受讓の権利があり、表決権は原則1人1票です。変更登記をしなければ第三者に対抗できません。",
+    "title": "台湾の有限公司から株主が抜けるときの出資譲渡、同意割合と優先受讓"
+  },
+  "/ja/columns/taiwan-line-facebook-group-insult-defamation-complaint": {
+    "description": "台湾の公然侮辱罪と誹謗罪では、公訴の提起に告訴が必要です。告訴の期限は、告訴できる人が犯人を知った時から6か月です。故意または過失で他人の名誉を違法に侵害した場合、被害者は民事上の損害賠償を請求できます。その期間は告訴期間とは別に数えます。",
+    "title": "台湾のLINE・Facebookの悪口や噂、刑事告訴と民事賠償"
+  },
+  "/ja/columns/taiwan-logistics-business-setup": {
+    "description": "物流会社という名称だけでは、台湾で汽車貨運業の許可が要るかは決まりません。新設、既存事業者の買収、許可を持つ事業者への委託の場面ごとに、料金の受領や貨物事故の責任、配車、運転者と車両の管理主体など実際の運営を確認します。",
+    "title": "台湾の物流事業と汽車貨運業の許可：新設・買収・委託の違いと確認点"
+  },
+  "/ja/columns/taiwan-mandatory-employment-period": {
+    "description": "署名した最低勤務期間条項の効力も、研修費などの返還額も、署名の有無だけでは決まりません。法定要件と、実際の支給・研修・契約終了の経緯を順に確かめます。期間満了前に辞めたときの研修費・入社一時金・勤続奨励金の返還や違約金も扱います。",
+    "title": "台湾の最低勤務期間条項は有効か：効力と研修費・違約金の判断基準"
+  },
+  "/ja/columns/taiwan-marketplace-seller-when-local-entity-business-tax-registration": {
+    "description": "台湾の物流倉庫から出荷した注文は営業税法上の国内販売になり、営業人は営業開始前に税籍登記をしなければなりません。外国会社の名義のまま台湾で業務を営むには支店登記が要り、日本からの直送なら輸入の営業税は原則として買い手が税関に納めます。",
+    "title": "台湾の通販サイトで売る日本企業の営業税と登記は出荷地でどう変わるか"
+  },
+  "/ja/columns/taiwan-massage-history-law": {
+    "description": "台湾の昔ながらの理髪店では、散髪のほかに頭皮や肩、首のマッサージも受けられました。視覚障害者によるマッサージや足のマッサージなど、今これほど多くのマッサージ店がある背景には、ある憲法解釈の申立てが関係しているのかもしれません。",
+    "title": "台湾マッサージの歴史と法律：昔の理髪店から今のマッサージ店まで"
+  },
+  "/ja/columns/taiwan-matchmaking-agency-contract-cancellation-refund": {
+    "description": "台湾で対面の引き合わせを有料で行う結婚相談所の定型化契約は、契約期間中いつでも解約できます。契約の効力発生から7日以内で未利用なら全額返金です。利用後や7日を過ぎた場合の手数料は残額の1割が上限で、業者に責任がある解約なら手数料はかからず、違約金も請求できます。",
+    "title": "台湾の結婚相談所（婚友社）の途中解約：返金計算と手数料10%上限"
+  },
+  "/ja/columns/taiwan-maternity-paternity-parental-leave-2026": {
+    "description": "台湾の出産休暇8週間、妊婦健診休暇7日、無給の育児休業は、条文上、国籍を要件としていません。育児休業中の手当は就業保険の被保険者だけが受けられます。2026年1月からは、育児休業を1日単位で合計30日まで取れます。育児休業は子が3歳になるまで最長2年です。",
+    "title": "台湾の産休・育児休業と外国人従業員、2026年の1日単位取得と手当"
+  },
+  "/ja/columns/taiwan-medical-dispute-records-mediation-damages": {
+    "description": "台湾で医療紛争が起き、患者本人や代理人、相続人などがカルテの写しを申請した場合、医療機関は申請の翌日から7営業日以内に、カルテの写しと、カルテとともに保管している同意書の写しを交付する義務があります。民事訴訟を起こす前に必要な自治体の調解は無料です。"
+  },
+  "/ja/columns/taiwan-micro-electric-two-wheeler-rental-insurance-contract": {
+    "description": "台湾で微型電動二輪車を借りる際、予約案内の「保険あり」だけでは、誰がどの補償を受けられるか分からないことがあります。2026年8月27日の改正で、貸主には強制保険への加入を契約に表示することと、貸出前に操作方法を教えることが求められます。",
+    "title": "台湾の微型電動二輪車レンタル：強制保険の表示と貸出前の操作指導"
+  },
+  "/ja/columns/taiwan-missing-tourist-tour-insurance": {
+    "description": "台湾旅行中に家族の行方が分からなくなったら、24時間待たずに近くの派出所へ届け出られます。台湾に戸籍のない短期旅行者には、戸籍のある人と同じ公開手続が適用されるとは限りません。旅行会社の責任は契約内容、捜索費や家族の滞在費の補償は保険の条件によります。"
+  },
+  "/ja/columns/taiwan-mistaken-bank-transfer-unjust-enrichment": {
+    "description": "台湾民法第179条は、法律上の原因なく利益を受けて他人に損害を与えた人に、その利益の返還を求めます。誤振込もこの要件で判断し、第182条による返還の範囲は、受領人が原因のないことをいつ知ったか、利益が残っているかで変わります。",
+    "title": "台湾で振込先を間違えたとき、不当利得として返還を求められる範囲"
+  },
+  "/ja/columns/taiwan-mixed-family-baby-surname-chinese-name-passport-home-registration": {
+    "description": "台湾で生まれた日台夫婦の子について、日本人の親は出生から3か月以内に出生届と国籍留保の届出をしないと、子は生まれた時にさかのぼって日本国籍を失います。台湾側では出生後60日以内に出生登記をし、その前に父の姓か母の姓かを父母が書面で約定します。",
+    "title": "台湾で生まれた日台夫婦の子、日本への出生届と国籍留保はいつまでか"
+  },
+  "/ja/columns/taiwan-mixed-technology-contract-source-contribution-evidence": {
+    "description": "台湾子会社が日本本社への技術料から源泉徴収した税額は、原則として徴収日から10日以内に納付します。その間に国定休日が3日以上続くと、期限は5日延びます。台湾に帰属する利益の算定には、日本側の作業時間だけでなく、現地の人員や設備の貢献を示す資料が関わります。"
+  },
+  "/ja/columns/taiwan-mobile-contract-early-termination-subsidy-fee-identity-misuse": {
+    "description": "台湾で携帯電話を契約期間中に解約する場合、通常は端末の補助金と料金割引分を残りの契約日数の割合に応じて返します。計算の根拠は各社の定型化契約とプランの同意書です。自分の名義で勝手に開通された回線の料金を請求されたら、通信会社に書面で異議を申し立て、申込記録を確認します。",
+    "title": "台湾の携帯電話を途中解約するときの補助金返還と名義冒用への対応"
+  },
+  "/ja/columns/taiwan-mortgage-grace-period-end-debt-negotiation-auction-co-borrower": {
+    "description": "台湾の銀行は自宅用の住宅ローンで連帯保証人を求められず、保証人がいても先に借主へ請求するのが原則です。署名した人が保証人か連帯債務者かで責任の順番が変わり、競売で代金が足りなくても、残りの借金は消えません。自宅を残す手段は更生計画の特別条項です。",
+    "title": "台湾の住宅ローン、据置期間のあとで返せなくなったときの保証人と競売"
+  },
+  "/ja/columns/taiwan-mountain-rescue-costs-permit-fines-hikers": {
+    "description": "台中市の特殊管制山域で市が登山者を救助した場合、費用請求の上限は原則としてルートにより30万または50万台湾ドルです。無許可や無保険の場合、この上限はありません。災害応変センター設置後の警戒区域などの規制に違反して遭難し、救助された場合は、政府が書面で費用を請求できます。",
+    "title": "台湾の山で遭難したら救助費用は誰が払う？台中市条例と無許可の罰則"
+  },
+  "/ja/columns/taiwan-moving-company-damaged-belongings-extra-charges-contract": {
+    "description": "台湾の引越業者が定型化契約を使う場合、事前の取り決めがなければ、エレベーターの停止を理由に別料金を請求できません。家財の破損は作業完了後3日以内、気づきにくい損傷は10日以内に業者に知らせます。賠償請求権は運送終了から1年間行使しないと消滅します。",
+    "title": "台湾の引越し当日に追加料金を請求されたら？家財が壊れたときの通知期限"
+  },
+  "/ja/columns/taiwan-national-park-filming-fine-administrative-appeal": {
+    "description": "台湾の国家公園法に撮影を直接定めた条文はありませんが、内政部が公園ごとに禁止事項を公告しており、太魯閣国家公園ではドローン撮影に事前申請が要ります。処分を受けるのが制作会社か出演者かは行政罰法で決まり、帰国後に処分書が届いたときの訴願の期間と在途期間の扱いもあります。"
+  },
+  "/ja/columns/taiwan-national-security-act-core-technology-japanese-employers": {
+    "description": "2026年4月、台湾の知的財産及商業法院は、TSMCの資料を得た技術者の転職先である東京威力科創（TEL台湾法人）に、罰金1億5,000万元、執行猶予3年を言い渡しました。国家安全法は、国家核心関鍵技術の営業秘密を日本などの外国で使う意図で取得・使用する行為を処罰します。"
+  },
+  "/ja/columns/taiwan-naturalization-keep-original-nationality": {
+    "description": "台湾の国籍法は、帰化の許可から1年以内に元の国籍を失ったことの証明の提出を求め、出せなければ許可は取り消されます。高級専門人材など三つの場合に限って提出が免除されます。日本国籍が残るかどうかは、日本の国籍法が別に定めています。",
+    "title": "台湾に帰化すると日本国籍は残るか、原国籍の喪失証明と高級専門人材の例外"
+  },
+  "/ja/columns/taiwan-neighbor-cctv-camera-facing-home-privacy": {
+    "description": "台湾で隣家の防犯カメラが問題になったとき、民法第18条に基づき、人格権の侵害があれば除去を、侵害のおそれがあれば防止を裁判所に請求できます。正当な理由なく他人の非公開の活動をひそかに録画する行為は刑法第315条の1の対象で、告訴期限は犯人を知った時から6か月です。",
+    "title": "台湾で隣家の防犯カメラが自宅を映すとき：撤去・角度調整と告訴期間"
+  },
+  "/ja/columns/taiwan-neighbor-construction-damage-cracks-assessment-compensation": {
+    "description": "隣地工事で自宅にひびや漏水が生じた場合、台北市では工事側が通知を受けてから3日以内に安全性を判断し、20日以内に工事による損害かどうかの初期認定書を作ります。新北市で工事側が初期調査報告書を提出する期限は7日以内です。民事の損害賠償請求は別の手続です。",
+    "title": "台湾で隣地工事によりひび割れ・漏水：台北・新北の損鄰手続と賠償"
+  },
+  "/ja/columns/taiwan-neighbor-noise-apartment-police-civil-claim": {
+    "description": "台湾の集合住宅で深夜の大声が公衆の安寧を妨げ、警察の制止にも従わないと、社会秩序維護法第72条により1万台湾元以下の過料の対象になります。工事や営業場所など、噪音管制法が定める音源は環境部局が測定し、集合住宅内の騒ぎには管理委員会も対応します。",
+    "title": "台湾の集合住宅の近隣騒音：警察・環境部局・管理委員会と民事請求"
+  },
+  "/ja/columns/taiwan-neighbor-tree-branches-drainage-boundary-wall-civil-code": {
+    "description": "台湾で隣の木の枝や根が境界を越え、土地の利用に支障がある場合、まず木の所有者に相当の期間を定めて切除を求めます。期限までに切られなければ、越境部分を自分で切り、費用を請求できます。屋根や設備から隣地へ雨水を直接流すことも禁じられています。",
+    "title": "台湾の一戸建て隣家トラブル：越境した枝・根、雨水、境界の塀と調停"
+  },
+  "/ja/columns/taiwan-nhi-dependents-foreign-employee-family-six-months": {
+    "description": "台湾の全民健康保険では、働いていない外国人の帯同家族は原則として6か月の居留が必要です。専門業務で雇用された外国専門人材の配偶者や未成年の子などは、居留証明文書があればすぐに加入できます。在学中の成年の子や親には、この待機期間の例外は適用されません。",
+    "title": "台湾の健康保険と外国人扶養家族：居留6か月の原則と待たない例外"
+  },
+  "/ja/columns/taiwan-nominee-company-director-laundering-resignation-registration": {
+    "description": "台湾の公司法に名前だけの董事という区分はなく、就任した以上は負責人です。会社の口座が詐欺などの資金の通り道になれば資金洗浄や幇助が問われ得ますが、有罪確定までは無罪と推定されます。辞任しても、変更登記が済むまでは第三者に対抗できません。",
+    "title": "台湾で名前だけの董事を引き受けたとき、登記に名前がある間の責任"
+  },
+  "/ja/columns/taiwan-non-prosecution-reconsideration-deadline": {
+    "description": "台湾で不起訴処分の再議を求める告訴人は、処分書を受け取ってから10日以内に、理由を書いた書面を原検察官を通じて提出します。刑事訴訟法第253条または第253条の1に基づく処分に同意していた場合は、告訴人でも再議を申し立てられません。"
+  },
+  "/ja/columns/taiwan-nonresident-landlord-rental-income-tax-japan-owner": {
+    "title": "台湾の税務上の非居住者が台北の部屋を貸すと家賃の20％は誰が納めるか"
+  },
+  "/ja/columns/taiwan-notarized-fixed-term-lease-direct-enforcement": {
+    "description": "台湾では、当事者の請求で公証人が作成した公証書に直接強制執行を受ける旨の記載があれば、公証法第13条第1項各号の範囲で判決を得ずに執行できます。期間を定めた建物賃貸借では、満了時に返すと約束した建物の返還や、金額の決まった金銭の支払いが対象です。"
+  },
+  "/ja/columns/taiwan-offshore-crypto-exchange-withdrawal-suspension-arbitration-insolvency": {
+    "description": "海外の暗号資産取引所で出金が止まったとき、日本語画面の名称だけでは契約相手を決められません。台湾では仲裁合意があれば訴訟が停止されることがあり、外国の破産宣告は台湾内の財産に効力を及ぼしません。契約を解除しても、仲裁条項の効力は当然には失われません。"
+  },
+  "/ja/columns/taiwan-online-consumer-dispute-foreigners": {
+    "description": "台湾の通販で商品が届かないときは、まず注文確認と領収書で契約上の売主を特定し、注文と決済の記録を残して、事業者や地方政府の消費者サービスセンターへ申訴できます。申訴に台湾国籍の要件はなく、通信取引の解除権と実店舗の返品は区別が必要です。"
+  },
+  "/ja/columns/taiwan-online-game-account-suspension-virtual-item-fraud": {
+    "description": "台湾のオンラインゲームで運営会社が消費者と結ぶ定型化契約では、初回の規則違反にはまず改善を求める通知が必要です。直ちに解約できる重大な事由は5つです。不正に移転されたアイテムの受取人が運営会社の通知を受けてから7日以内に説明しなければ、記録は原則として元の利用者に戻ります。",
+    "title": "台湾のオンラインゲームでアカウント停止・アイテム取引詐欺に遭ったとき"
+  },
+  "/ja/columns/taiwan-online-game-coins-refund-judgment": {
+    "title": "台湾のゲームを解約したとき、アカウントに残ったコインは返金されるか"
+  },
+  "/ja/columns/taiwan-online-shopping-imports-customs-duty-free-threshold-personal-use": {
+    "description": "送料などを含めて2,000台湾元以下の荷物は、原則として関税・営業税・貨物税が免除されます。国際宅配便で同じ半期に6回この免税を受けると、7回目からは2,000元以下でも課税対象です。国際郵便も受取人ごとに半期6回までです。酒・たばこと関税割当の農産物は対象外です。",
+    "title": "台湾で受け取る海外通販は、2,000元以下でも課税される回数"
+  },
+  "/ja/columns/taiwan-order-invoice-different-company-payment-japanese": {
+    "description": "納品後、注文した会社とは別のグループ会社宛てに請求書を出し直すよう台湾の取引先から求められたら、誰への請求が残るのでしょうか。注文時の名義と権限をたどり、別会社からの入金、債務の引受け、保証を区別し、宛先を変えるだけか支払う会社まで変えるのかを分けて返事を考えます。",
+    "title": "請求書は別会社へと台湾の取引先に言われたとき、確認しておく点"
+  },
+  "/ja/columns/taiwan-origin-declaration-us-bound-exports-japanese-trading-companies": {
+    "description": "2025年5月7日以降、台湾産品を一般輸出申告で米国へ輸出する際は「輸美國貨品原產地聲明書」の提出が必要です。台湾産と申告できるのは、加工で関税分類の上6桁が変わるか、付加価値率が35％を超える場合などです。検品や詰替えだけでは足りません。"
+  },
+  "/ja/columns/taiwan-overseas-company-data-breach-notice-resident-damages-claim": {
+    "description": "台湾の個人資料保護法第51条第2項が国外での取扱いに適用されるのは、中華民国人民の個人資料を扱う場合に限られます。在台日本人が同法に基づいて賠償を請求できるかは、情報の収集地によります。請求権は、損害と賠償義務者を知った時から2年間行使しなければ消滅します。",
+    "title": "海外企業の漏えい通知と台湾の個人資料保護法：在台日本人の請求"
+  },
+  "/ja/columns/taiwan-overseas-surrogacy-child-parentage-spouse-adoption-registration": {
+    "description": "海外の代理出産で生まれた子を初めて台湾の戸籍に載せるときは、誰が法律上の親なのか、子の国籍や定居許可の条件を満たしているかが問題になります。出生証明書のほか、海外での親子関係に関する裁判や婚姻の資料、すでに行った認知や養子縁組も確認します。",
+    "title": "海外の代理出産で生まれた子の台湾での戸籍と配偶者による養子縁組"
+  },
+  "/ja/columns/taiwan-overtaking-accident-liability": {
+    "description": "台湾の道路交通安全規則第101条では、急勾配や交差点を示す標識がある区間のほか、踏切や道路工事区間でも追い越しを禁じています。同一車道で前車を追い越すにはどのような合図が必要か、事故の責任を判断する際に何を確かめるかを、匿名の事例とともに取り上げます。"
+  },
+  "/ja/columns/taiwan-overtime-pay-responsibility-system-japanese-managers": {
+    "description": "台湾の労働基準法には、日本の管理監督者のような一般的な適用除外がありません。第84条の1の責任制は、勞動部が公告した職種であること、書面の約定、地方主管機関への核備の三つがそろって初めて労働時間の規定を外せますが、残業代の第24条は除外されません。"
+  },
+  "/ja/columns/taiwan-parent-company-pollution-liability-us-investor": {
+    "title": "台湾の工場汚染訴訟で問われた、親会社が汚染を知った後の行動と責任"
+  },
+  "/ja/columns/taiwan-parent-debt-renunciation-heir-in-japan": {
+    "description": "台湾に住む台湾籍の親が借金を残して亡くなった場合、日本に住む子が相続放棄をするには、台湾の裁判所に書面を出す必要があります。3か月は相続できることを知った時から数え、代表処の認証に時間がかかっても延びないとした裁定があります。"
+  },
+  "/ja/columns/taiwan-parent-gift-tax-child-living-in-japan": {
+    "description": "原則として申告するのは贈る側の親です。台湾に常時居住する中華民国国民の親が日本に住む子へ贈与すると、日本にある財産も台湾の贈与税の対象です。同じ年の合計が2026年の年間免税額244万台湾元を超えたら、その贈与の日から30日以内に申告します。",
+    "title": "台湾の親から日本在住の子への贈与、年間免税額を超えた場合の申告期限"
+  },
+  "/ja/columns/taiwan-parent-instructions-director-dissent-supervisor-stop-notice": {
+    "description": "日本法人が台湾企業に出資しただけで、実質的な指揮者になるわけではありません。新竹地方法院の公開判決は、代表者を交代させられる権限だけでは足りないと判断しました。董事の異議記録や監察人の中止通知など、現地の役職ごとに残る責任を考えます。"
+  },
+  "/ja/columns/taiwan-payroll-foreign-employees-withholding-social-insurance": {
+    "description": "台湾での勤務の対価は、日本の本社が払っても原則として台湾の所得です。国内法上の例外は、その年の滞在が90日以下の非居住者が国外の雇用主から受ける報酬です。2026年の非居住者の給与にかかる源泉徴収税率は18％で、月44,250台湾元以下なら6％です。"
+  },
+  "/ja/columns/taiwan-pedestrian-public-facility-injury-state-compensation-abroad": {
+    "description": "台湾で歩道の欠陥により負傷した日本人は、相互保証の要件を満たす場合に国家賠償を請求できます。帰国後の協議には代理人を立てられますが、請求の時効は帰国日を待たずに進みます。修理で現場が変わる前に、場所の手掛かりが分かる写真を残しておくと役立ちます。"
+  },
+  "/ja/columns/taiwan-permanent-residence-aprc": {
+    "description": "台湾の永住許可（APRC）を申請できる時期は、居留資格によって異なります。同じ5年でも、申請に必要な居留期間に算入できない期間があります。一般の外国人、台湾人の配偶者、専門人材の申請要件のほか、素行の基準や取得後に許可が取り消される事由も確認できます。"
+  },
+  "/ja/columns/taiwan-pet-grooming-boarding-injury-loss-liability": {
+    "description": "台湾で犬や猫を預かるペットホテルには営業許可が必要です。有料で預かった店は善良な管理者の注意をもって動物を保管する義務を負い、寄託契約上の損害賠償請求権は寄託関係の終了から1年で消滅します。犬や猫のトリミングには、農業部が公告した契約の記載事項が適用されます。",
+    "title": "台湾のペットホテル・トリミングで犬がけが・行方不明になったとき"
+  },
+  "/ja/columns/taiwan-pet-shop-puppy-kitten-sick-after-purchase-refund": {
+    "description": "台湾で買った犬や猫が引渡し時に病気だった場合、買主は契約解除や代金減額を主張できます。許可業者は販売時に、直近3か月以内に獣医師が出した診断書か検査証明書など4種の書類を渡す義務があります。解除権と減額請求権は、通知後6か月行使しないか、引渡しから5年が過ぎると消滅します。",
+    "title": "台湾のペット売買で子犬・子猫が病気・死亡したときの瑕疵担保と返金"
+  },
+  "/ja/columns/taiwan-phone-laptop-repair-data-loss-damage-overcharge": {
+    "description": "台湾ではスマホやノートPCの修理は民法上の請負に当たります。修理した部分の不具合は引渡しから1年以内に発見し、発見から1年以内に権利を行使する必要があります。修理の受付票に免責条項があっても、店が故意や重大な過失による責任をあらかじめ免れることはできません。",
+    "title": "台湾でスマホ・PC修理時のデータ消失や破損、見積り超過への対応"
+  },
+  "/ja/columns/taiwan-phone-number-identity-theft-aiding-fraud-suspect": {
+    "description": "契約した覚えのない自分名義の台湾の携帯番号が詐欺に使われ、被疑者として呼ばれたときは、番号を自分で申し込んだか、他人に渡したかが問われます。幇助犯には他人の犯罪を助ける行為と故意が必要で、申込記録や居留証のコピーの行き先が主な材料です。",
+    "title": "台湾で身に覚えのない自分名義の携帯番号をめぐり詐欺幇助を疑われたら"
+  },
+  "/ja/columns/taiwan-photo-posted-without-consent-portrait-right-privacy": {
+    "description": "SNSや店の広告に顔写真を無断で使われたとき、台湾民法第18条で人格権侵害の除去を、第184条・第195条など特別規定がある場合に慰謝料を請求できます。個人資料保護法には第51条の適用除外があり、写真の著作権は原則として撮影者に帰属します。",
+    "title": "台湾で顔写真を無断掲載されたとき、削除や慰謝料を求める根拠は？"
+  },
+  "/ja/columns/taiwan-police-japanese-interpretation-record-corrections": {
+    "description": "台湾の警察で日本語通訳を介して事情を聴かれ、調書の金額や日時が自分の答えと違うと感じたら、署名前に該当箇所を示して確認を求められます。刑事訴訟法41条は、本人や立ち会った弁護人が追加・削除・変更を求めたとき、その陳述を調書に付記するよう定めています。"
+  },
+  "/ja/columns/taiwan-police-prosecutor-interpreter-oath-challenge-foreign-suspect": {
+    "description": "台湾で事情を聴かれる日本人社員に、会社が通訳人を付けることがあります。検察官や裁判官の前では通訳人の宣誓と拒否の申立てがありますが、警察の聴取にはそれらを準用する条文がありません。警察段階では、調書への付記と録音を使えます。",
+    "title": "会社手配の通訳人が事件にかかわる同僚だったとき：台湾の取調べと記録"
+  },
+  "/ja/columns/taiwan-post-employment-non-compete-compensation-japanese": {
+    "description": "退職後2年間は同業他社で働けないと言われたとき、台湾の競業避止義務には4つの要件があります。期間・地域・転職先の制限、平均賃金を基準とする補償、入社前にそろえたい資料を、台湾で直接雇用される日本人従業員向けに確認します。"
+  },
+  "/ja/columns/taiwan-postal-parcel-courier-lost-damaged-compensation-limits": {
+    "description": "中華郵政の国内小包・速達が紛失・盗難・破損した場合、補償には重量や外箱サイズに応じた上限があり、実際の価値が低ければ実価までです。請求権は差し出した日から6か月で消滅します。民間の宅配には民法の運送の規定が適用されます。",
+    "title": "台湾の郵便小包が届かない・壊れていたときの補償上限と請求期限"
+  },
+  "/ja/columns/taiwan-postpartum-care-center-cancellation-refund-infection": {
+    "description": "台湾の産後ケアセンターの定金は契約総額の1割までです。入所前に自己都合で解約したとき、業者が定金から差し引ける割合は入所予定日までの日数で変わります。産婦や赤ちゃんの体調悪化など、消費者に責任のない事情で入所できない場合、定金は全額無利息で戻ります。",
+    "title": "台湾の産後ケアセンター解約時の定金返還と入所中の感染事故の責任"
+  },
+  "/ja/columns/taiwan-pre-need-funeral-contract-trust-refund-dispute": {
+    "description": "署名日から14日以内に書面で解除すれば、台湾の定型化生前葬儀契約は支払済みの全額が戻ります。それ以後も一括払いは総額80%以上が返金されます（開始済み分は控除）。業者は前払い金の75%を信託しなければならず、書面契約にない費用は請求できません。",
+    "title": "台湾の生前葬儀契約、署名から14日以内に書面で解除するといくら戻る？"
+  },
+  "/ja/columns/taiwan-preschool-daycare-child-injury-liability-records": {
+    "description": "台湾の托嬰中心で子どもがけがをした場合、保護者は事故が起きた日か事故を知った日から14日以内に映像の閲覧を申請できます。施設の保存義務は少なくとも30日です。幼児園には同じ閲覧規定がなく、幼児団体保険の保険金請求権は請求できる日から2年で消滅します。",
+    "title": "台湾の托嬰中心・幼児園で子どもがけがをしたときの映像閲覧と賠償"
+  },
+  "/ja/columns/taiwan-prize-draw-winner-not-paid-tax-withholding": {
+    "description": "台湾の事業者が抽選で渡す賞金や景品の源泉徴収率は、居住者が10%、非居住者が20%です。居住者は1回の源泉徴収税額が2,000台湾ドル以下なら徴収されませんが、その賞金や景品も所得には含まれます。現物の景品は政府が定める価格で、定めがなければ時価で換算します。",
+    "title": "台湾の抽選に当選したのに景品が届かない・税金を求められたとき"
+  },
+  "/ja/columns/taiwan-probation-period-dismissal-notice-severance": {
+    "description": "台湾では試用期間中でも、会社が従業員を解雇するには法定の事由が必要です。業務に堪えられないことを理由に資遣する場合、勤続3か月未満なら法定の予告日数はありませんが、勞工退休金條例が適用される人には勤続期間に応じた資遣費が生じ、会社には離職の10日前までの資遣通報が必要です。",
+    "title": "台湾の試用期間中の解雇：必要な法定事由・予告期間・資遣費と通報"
+  },
+  "/ja/columns/taiwan-product-accident-recall-costs-japanese": {
+    "description": "台湾で販売した家庭用電気ケトルの事故では、日本メーカーと台湾の輸入者が費用を協議する間も、対象製品の流通状況や使用を続ける危険を確認します。台湾の標準検験局（BSMI）への事故通報は、原因の確定を待つ手続ではありません。回収費用が保険で補償されるかは証券で確かめます。"
+  },
+  "/ja/columns/taiwan-promissory-note-security-court-ruling-enforcement-japanese": {
+    "description": "台湾の本票の所持人は、裁判所の裁定を得れば、訴訟を経ずに振出人の財産に対する強制執行を申し立てられます。振出人が偽造を主張し、20日以内に確認訴訟を起こしたことを証明すれば、執行は原則として止まります。時効は満期日から、一覧払いなら振出日から3年です。"
+  },
+  "/ja/columns/taiwan-property-damage-crash-move-car-photos-repair-claim": {
+    "description": "台湾の物損事故では、当事者がその場で和解すれば警察への通知は不要です。車が自走できる場合は、車の位置や事故の痕跡を記録してから、交通の妨げにならない場所へ移します。記録には写真や動画を使えます。修理代を請求すると、新品に交換した部品については減価分が差し引かれます。",
+    "title": "台湾の物損事故で警察を待たずに車を動かしてよいかと修理代の減価"
+  },
+  "/ja/columns/taiwan-property-transfer-claim-provisional-registration": {
+    "description": "台湾で土地の移転を約束された人は、登記名義人の同意書を添えて預告登記を申請できます。抹消前に名義人がした処分のうち、登記された請求権を妨げるものは無効です。収用・判決・強制執行による登記は排除できず、所有権が移るのは移転登記を終えたときです。"
+  },
+  "/ja/columns/taiwan-protection-order-japanese-spouse": {
+    "description": "台湾で配偶者から暴力を受け、身の危険が迫っているときは、書類をそろえるより先に警察へ助けを求めてください。離婚を決める前でも保護令を申し立てられます。通常・暫時・緊急の各保護令では、申立人と発令までの手続が異なります。日本語で相談できる公的な窓口もあります。",
+    "title": "台湾でDVを受けた日本人配偶者の保護令：種類・申立先・日本語の相談先"
+  },
+  "/ja/columns/taiwan-public-contract-mediation-arbitration-same-claim": {
+    "title": "台湾の公共工事の調停で工期延長を勧告された後、仲裁で金銭を請求できるか"
+  },
+  "/ja/columns/taiwan-real-estate-agent-deposit-offer-commission-cap-liability": {
+    "description": "不動産の購入申込みは台湾で斡旋金を払わず内政部の要約書でもでき、業者は受領前にこの選択肢を書面で知らせる必要があります。仲介報酬は双方合計で売買6%・賃貸家賃1.5か月分が上限で、業務上の故意・過失による損害は業者と仲介員が連帯賠償します。",
+    "title": "台湾の不動産売買で仲介業者に払う報酬の上限は？斡旋金と要約書の違い"
+  },
+  "/ja/columns/taiwan-recreational-diving-foreign-certification-scope": {
+    "description": "台湾の水域遊憩活動管理辦法第17条は、スキューバやフリーダイビングについて、行う活動に対応した海外の潜水機関の能力証明も認めています。第18条は、潜る海域を熟知し、必要な能力証明を持つ人の同伴を求めています。小琉球では区域と当日の公告も確認します。"
+  },
+  "/ja/columns/taiwan-related-party-loan-interest-thin-capitalization": {
+    "description": "台湾の過少資本税制では、関係人からの借入れと自己資本を月平均の残高で比べます。対象となる台湾子会社では、比率が3対1を超えると、超過割合に応じた利息を費用に算入できません。日本の親会社に支払う利息の源泉税率は原則20％で、日台民間租税取決めの要件を満たせば上限は10％です。"
+  },
+  "/ja/columns/taiwan-religious-group-land-nominee-registration-special-application": {
+    "description": "個人名義のまま残る台湾の宗教団体の不動産を団体財産として審認する特例は、申請期限が2028年6月9日まで延長されました。期限後は受理されず、対象は2022年の条例施行前の取得物件に限られ、団体の資格や名義変更・制限登記の条件も確認が要ります。",
+    "title": "台湾の宗教団体の個人名義土地、2028年までの特例申請と対象条件"
+  },
+  "/ja/columns/taiwan-renewable-obligation-new-plants-energy-act-bill-japanese-makers": {
+    "description": "台湾では、公用售電業と結んだ電力契約の経常契約容量が5,000kW以上の需要家は、その容量の10％分の再エネ義務を5年以内に履行します。新設・増設時の自家発電設備か蓄電設備の設置義務については、対象となる契約容量と設置期限を定める下位法令が2026年10月5日時点で未制定です。",
+    "title": "台湾の新工場で再エネ義務と自家発電・蓄電の設置義務が生じる条件"
+  },
+  "/ja/columns/taiwan-rental-deposit-refund-two-months": {
+    "description": "台湾の住宅の押金（敷金）は家賃の2か月分が上限です。契約が終了し、部屋の返還と未払い家賃などの債務の精算が済むと、貸主は押金の全額か、債務に充てた後の残額を借主に返す義務があります。旅行や休暇のための賃貸や30日未満の契約には、住宅賃貸に関する条例は適用されません。"
+  },
+  "/ja/columns/taiwan-rental-holding-deposit-dingjin": {
+    "description": "台湾の民法第249条では、別段の定めがない限り、履行不能が定金を受け取った側の責めに帰すべき場合は倍額を返し、支払った側の責めに帰すべき場合は返還を請求できません。台北と基隆の裁判所は、賃貸借契約の締結前に支払われた定金にもこの規定を類推適用しました。"
+  },
+  "/ja/columns/taiwan-representative-office-tax-what-it-may-do": {
+    "title": "台湾の代表者事務所にできることと、売上がなくても必要な記帳・源泉徴収"
+  },
+  "/ja/columns/taiwan-resale-home-loan-shortfall-cash-difference-rescission": {
+    "description": "台湾で業者から中古住宅を買う消費者は、定型化契約に基づき撥款委託書に署名して銀行に渡すと、原則として銀行に融資実行の延期や停止を求められません。建物現況確認書の第5項から第7項の記載と食い違う重大な瑕疵がある場合は例外です。個人が売主の場合は、署名した契約の内容を確認します。",
+    "title": "台湾の中古住宅売買の後で銀行の融資額が予定より少なかったとき"
+  },
+  "/ja/columns/taiwan-resident-tax-overseas-parents-children-dependent-exemption-documents": {
+    "description": "台湾の税務上の居住者が日本の親を扶養している場合、親が台湾に住んでいなくても免税額の対象となり得ます。2026年分は2027年5月に申告し、年齢・扶養の実態・生存・親族関係を資料で示します。親が60歳未満なら、生計を営む能力がないことの証明も求められます。"
+  },
+  "/ja/columns/taiwan-restaurant-food-poisoning-compensation-health-bureau-report": {
+    "description": "飲食店やデリバリーの料理で食中毒になった場合、台湾では汚染の原因で根拠法が分かれます。食品安全衛生管理法56条は有毒物質や異物等に限定され病原性生物は列挙外のため、細菌性食中毒では無過失責任と懲罰的賠償がある消費者保護法と民法を検討します。",
+    "title": "台湾の飲食店や弁当で食中毒になったときの賠償根拠と衛生局への通報"
+  },
+  "/ja/columns/taiwan-ride-hailing-platform-dispatch-license-accident-liability": {
+    "description": "配車アプリで呼んだ車の事故では、運行時刻や車両番号、契約相手の表示が手掛かりになります。台湾の現行の配車許可、未施行の改正案、車隊の責任を認めた公開判決を分けて読みます。多元化計程車の事業者には、予約による乗車に限り運行資料を少なくとも2年保存する規定があります。"
+  },
+  "/ja/columns/taiwan-road-rage-52-seconds-subtracted-case": {
+    "title": "バイクの進路を塞いだ車の運転者：強制罪・公然侮辱罪は二審も無罪"
+  },
+  "/ja/columns/taiwan-road-rage-baseball-bat-fracture-damages": {
+    "description": "2024年11月、基隆市安楽区の交通トラブルから口論になり、知人の車の同乗者が野球バットで相手の右尺骨と右膝蓋骨を折りました。刑事では傷害罪の有期徒刑7か月が確定し、民事では基隆地方法院が2,079,598台湾元と年5%の利息の支払いを命じました。",
+    "title": "基隆の交通トラブルで同乗者がバットを振るい、有期徒刑7か月と賠償命令"
+  },
+  "/ja/columns/taiwan-road-rage-driver-stopped-route-66s-fast-lane": {
+    "title": "パッシングのあと追越車線で急停車：台66線の事件で懲役3か月の判決"
+  },
+  "/ja/columns/taiwan-road-rage-freeway-chase-own-dashcam-too": {
+    "description": "国道1号で追走と車線変更を繰り返し、衝突した2台。151キロは相手のドラレコの数字だと争った白い車の運転者も、有期徒刑5か月・易科罰金1日1,000台湾元とされ、最高法院は上訴を棄却しました。一審の臺灣新北地方法院は、白い車のドラレコ映像を調べて場面を認定しています。"
+  },
+  "/ja/columns/taiwan-road-rage-freeway-cut-in-sentence-reduced": {
+    "description": "林口インターから高速道路に入ったタクシーの車線に4回割り込み、その前で3回急ブレーキをかけた小型トラックの運転者は、一審で有期徒刑4か月でした。高等法院は、タクシー側も車線を争って譲らなかった事情が考慮されていなかったとして、拘役40日に改めました。",
+    "title": "林口インターのあおり運転：タクシーも譲らなかった事情で刑が変わった"
+  },
+  "/ja/columns/taiwan-road-rage-reversing-into-tailgater-no-self-defense": {
+    "description": "2023年1月の夜、新北市の快速道路でクラクションを鳴らされた運転者が急減速と急停止を繰り返し、3回バックして後ろの車にぶつけました。正当防衛の主張は退けられ、公衆往来安全妨害罪で有期徒刑5か月とされ、台湾高等法院も控訴を棄却しました。",
+    "title": "クラクションに急停止とバックで応じた運転者に正当防衛を認めなかった判決"
+  },
+  "/ja/columns/taiwan-road-rage-started-did-not-matter-driver-blocked": {
+    "description": "南港出口で進路をふさいだ車が、6分後には逆走して再び前へ。バットを手に車を降りた運転者に、士林地方法院は強制罪で有期徒刑3か月、易科罰金は1日1,000台湾元とし、バット1本の没収も言い渡しました。進路をふさがれた側のドライブレコーダーを法廷で調べた判決です。"
+  },
+  "/ja/columns/taiwan-road-rage-two-second-stop-taipei-not-enough": {
+    "description": "左のウインカーを出した後に約2秒止まった乗用車は、制裁金2万4,000台湾元とナンバープレート6か月停止などの処分が取り消されました。橋の上で止まったバイクは、1万6,000台湾元・安全講習・プレート6か月停止が一審で維持されました。",
+    "title": "台湾の急ブレーキ処分：約2秒の停止と橋の上の停止で分かれた判決"
+  },
+  "/ja/columns/taiwan-same-sex-marriage-foreign-partner-registration": {
+    "description": "日本法が同性婚を認めていなくても、台湾人と日本人の同性カップルは台湾の戸政事務所で婚姻登記ができます。2023年1月19日の内政部解釈が渉外民事法律適用法第8条を適用した経緯や必要書類、居留・相続への影響、日本の戸籍との違いをたどります。",
+    "title": "台湾の国際同性婚登記：2023年内政部解釈と必要書類・居留・相続"
+  },
+  "/ja/columns/taiwan-search-warrant-consent-home-office-japanese": {
+    "description": "台湾の自宅や会社で捜索を受けたら、捜索票に書かれた対象と範囲を確かめます。令状のない捜索が認められる場合、任意の同意を記録する手続、会社の端末や資料が対象になったときの連絡、押収品の目録を整理します。捜索票がない場合も、執行する機関と法律上の根拠を確認します。"
+  },
+  "/ja/columns/taiwan-securities-broker-employee-dispute-sfipc-mediation-foreign-investor": {
+    "description": "台湾の証券会社と争いになった外国人個人投資家は、投保中心に調処を申し立てられます。請求額100万台湾ドル以下の少額事件で証券会社が正当な理由なく欠席すると調処案が出されることがあり、送達から10日以内に書面で異議を出さなければ成立したものとみなされます。",
+    "title": "台湾の証券会社の営業担当者が口座を勝手に動かしたとき：投保中心の調処"
+  },
+  "/ja/columns/taiwan-securities-broker-insolvency-investor-protection-fund": {
+    "description": "1人・1社・1回100万台湾ドルが上限です。台湾の証券会社が財務困難で支払能力を失い違約して受渡し済みの売却代金が入らないとき、保護基金に補償を申請できる場合があります。全体上限を超えれば比率で減額され、残額は証券会社への債権として残ります。",
+    "title": "台湾の証券会社が支払不能で売却代金未払いのとき、保護基金の上限"
+  },
+  "/ja/columns/taiwan-seized-phone-property-return": {
+    "description": "留置の必要がなくなった押収物は、事件の終結を待たずに還付しなければなりません。押収された携帯電話も同じで、一時的な還付には別の判断が必要です。捜査中の検察官の処分への不服申立てには10日という期間があります。押収時の受領書で機種や識別番号を確認します。"
+  },
+  "/ja/columns/taiwan-semiconductor-chemicals-environment-permits-japanese": {
+    "description": "台湾の化学物質登録は商品名ではなく物質ごとに判断され、申請するのは台湾の製造者・輸入者です。新規化学物質は年100キログラム未満でも、少量登錄や事前の届出の対象になり得ます。フッ化水素酸のような指定物質は、濃度によって取扱いの承認が要ります。"
+  },
+  "/ja/columns/taiwan-semiconductor-equipment-order-cancellation-costs-japanese": {
+    "description": "台湾の顧客から半導体装置の製作中止を求められても、日本のメーカーには仕入先への支払いが残ることがあります。台湾法が適用される場合、専用部材の代金や製作途中の作業費を顧客に請求できるかは、注文が成立していたか、どのような契約だったかで変わります。"
+  },
+  "/ja/columns/taiwan-semiconductor-labor-union-collective-bargaining-japanese-subsidiary": {
+    "description": "台湾の企業工会から団体協約の交渉を文書で求められた場合、組合員が従業員の過半数に満たないことだけでは拒めません。交渉資格のある相手方から書面で申入れを受け、60日以内に対案を示して交渉しなかった場合は、正当な理由のない交渉拒否に当たります。"
+  },
+  "/ja/columns/taiwan-semiconductor-market-entry": {
+    "description": "台湾顧客との取引が始まると、見積と契約の処理、緊急交換用在庫、設置・保守の担当者を求められることがあります。台湾で誰が何を担当するかを先に整理し、子会社・支店・代表者事務所の違いを仮想事例で比べます。設立手続も、子会社だけが経済部投資審議の審査を経ます。",
+    "title": "半導体部品企業の台湾進出：子会社・支店・代理店のどれを検討するか"
+  },
+  "/ja/columns/taiwan-sexual-assault-medical-reporting-japanese": {
+    "description": "台湾で性被害に遭った場合は、警察に話すか決める前でも診療を受けられます。証拠採取への同意、医療者の通報義務、取調べへの付き添いと日本語通訳、告訴が必要かどうかを整理します。医療機関は正当な理由なく診療や診断書の発行を拒めません。"
+  },
+  "/ja/columns/taiwan-shared-flat-roommates-sublet-deposit-utilities": {
+    "description": "台湾で住宅の一部を又貸しする場合、租賃住宅条例の対象なら貸主の書面同意が必要です。賃貸期間が30日未満の場合などは条例の対象外で、民法により契約に転貸を禁じる定めがあるかを確かめます。共同賃借人の金銭債務は連帯の明示がなければ原則として均等に分担します。",
+    "title": "台湾のルームシェア・又貸し：貸主の書面同意と連帯責任、押金上限"
+  },
+  "/ja/columns/taiwan-shop-lease-end-restoration-improvement-costs-transfer": {
+    "description": "台湾民法第431条では、内装で店舗の価値が増し、貸主が事情を知りながら反対しなかった場合、借主は賃貸借の終了時に残る増加額を上限に有益費の償還を求められます。償還請求権と設備を取り外す権利は、賃貸借の終了から2年間行使しなければ消滅します。",
+    "title": "台湾の店舗退去と内装費：民法第431条の有益費償還・居抜きと時効"
+  },
+  "/ja/columns/taiwan-shoplifting-found-property-japanese": {
+    "description": "台湾で万引きを疑われたら、レシートや決済履歴などの支払い記録と、商品の扱いを確かめます。窃盗と落とし物の持ち帰りは条文が異なり、返却や弁償だけで事件が終わるとは限りません。旅行者が残す資料も整理します。セルフレジの操作時刻や読み取った商品の記録も手掛かりになります。"
+  },
+  "/ja/columns/taiwan-short-term-rental-daily-rent-apartment-illegal-hotel-fines": {
+    "description": "不特定の旅行者に料金を取って日貸しや週貸しをするには、持ち家でも借家でも登録が必要です。登録証の前に募集を載せると、予約がなくても処分の対象です。2026年11月24日現在、客室1から2室の無登録営業の過料は旅館業でも民宿でも10万台湾ドルです。"
+  },
+  "/ja/columns/taiwan-shtc-export-control-entity-list-japanese-subsidiaries": {
+    "description": "台湾から戦略性高科技貨品を輸出するには、原則として輸出許可が必要です。日本・米国向けで許可が免除されうるのは、相手が出口實體管理名單に載っていない場合です。そのうえで、金額が30万台湾ドル未満か、内部管理制度の認定があるかのいずれかが条件になります。"
+  },
+  "/ja/columns/taiwan-sick-leave-half-pay-ten-day-protection": {
+    "description": "台湾の労働基準法が適用される労働者の普通傷病假は、年30日以内の部分について賃金の半額が支給基準です。2026年1月1日からは、労工請假規則や他の法律に別段の定めがある場合を除き、年10日以内の普通傷病假を理由に不利益処分をすることは禁じられます。",
+    "title": "台湾の普通傷病假、半額賃金の上限日数と2026年からの不利益処分制限"
+  },
+  "/ja/columns/taiwan-small-claims-appeal-from-abroad-deadline-violation-of-law": {
+    "description": "台湾の少額訴訟では、判決書に理由がないこと自体は上訴の理由になりません。上訴は法令違反を理由とする場合に限られ、期限は判決の送達後20日です。日本在住で、裁判所の所在地に住み、期間内に上訴できる訴訟代理人がいなければ、在途期間37日が加わります。",
+    "title": "台湾の少額訴訟の判決書が帰国後に届いたとき：上訴の理由と期限"
+  },
+  "/ja/columns/taiwan-small-claims-simplified-civil-procedure": {
+    "description": "台湾の民事訴訟法は、10万台湾元以下の金銭などの支払請求に少額手続を適用します。2026年10月時点の第一審の裁判費は1,500元で、口頭弁論は原則1回です。提訴後は原則としてまず調停が行われ、控訴は法令違反を理由とする場合に限られます。",
+    "title": "台湾で10万元以下の未払い金を請求する少額手続、費用と控訴の制限"
+  },
+  "/ja/columns/taiwan-spouse-debt-family-living-expenses-joint-liability": {
+    "title": "台湾で夫の借金を妻も返すのはどんなときか、家庭生活費から生じた債務"
+  },
+  "/ja/columns/taiwan-spouse-life-insurance-insured-written-consent-beneficiary-revocation": {
+    "description": "台湾で第三者が死亡保険を掛けるときは、被保険者の書面による同意と保険金額の約定がそろわなければ契約は無効です。被保険者は保険会社と要保人に書面で通知すれば、いつでも同意を撤回でき、契約は要保人が終了させたものとみなされます。",
+    "title": "台湾で夫や義母が掛ける保険の被保険者にされたとき：同意と撤回"
+  },
+  "/ja/columns/taiwan-stalking-harassment-act-written-warning-protection-order": {
+    "description": "台湾の跟蹤騷擾防制法は、相手の意思に反する性や性別に関わる行為が反復または継続し、恐怖で日常生活や社会活動に影響を及ぼすに足りる場合に適用されます。調査後に犯罪の疑いがあれば警察は書面で警告し、送達から2年以内に再び同法に該当する行為があれば、被害者は保護令を申し立てられます。"
+  },
+  "/ja/columns/taiwan-stigmatized-property-death-in-house-disclosure-rescission": {
+    "description": "非自然死の事実だけでは台湾の住宅売買契約は自動的に消えません。建物現況確認書第7項は専有部分の非自然死を所有期間とそれ以前に分けて確認させ、事実と違えば民法の瑕疵担保（通知後6か月・引渡し後5年）や詐欺取消し（発見後1年）が問題になります。",
+    "title": "台湾の中古住宅で非自然死があった場合、売買契約の解除や減額は可能？"
+  },
+  "/ja/columns/taiwan-stock-options-rsu-foreign-parent-employee-tax": {
+    "description": "外国親会社のストックオプションは、付与日から最初に行使を請求できる日までに台湾で働いた場合、行使益のうちその間の台湾滞在日数に応じた額が行使年に台湾で課税されます。外国親会社が付与したRS・RSUを直接扱う財政部の解釈は、2026年10月7日時点で確認できていません。"
+  },
+  "/ja/columns/taiwan-stocks-direct-investment-tax": {
+    "title": "台湾株の税金とNISA：日台民間租税取決めと日本での申告の注意点"
+  },
+  "/ja/columns/taiwan-strike-employer-damages-retaliation-mediation-arbitration": {
+    "description": "台湾の労働争議では、手続の進行による行動制限と、組合活動を理由とする不利益取扱いの禁止が重なります。労資争議処理法第8条は、調停・仲裁・裁決の期間中、使用者が同じ争議を理由に不利益措置をすることを禁じ、労働者側も同じ争議を理由にストライキなどはできません。"
+  },
+  "/ja/columns/taiwan-subsidiary-annual-shareholders-meeting-director-term": {
+    "description": "台湾の股份有限公司では、政府または法人が唯一の株主なら董事会が株主会の権限を行使します。董事と監察人の任期は最長三年です。改選が間に合わなければ後任の就任まで職務が続きますが、主管機関が改選を命じた期限までに改選しなければ、その期限が終わると解任されます。",
+    "title": "台湾子会社の決算承認と董事の任期、株主が一人の場合の決まりと期限"
+  },
+  "/ja/columns/taiwan-subsidiary-board-video-proxy-written-vote": {
+    "description": "台湾の公司法第205条は、董事が董事会に自ら出席することを原則とし、ビデオ会議の董事会にビデオで参加した董事は自ら出席したものとみなされます。実際に集まらず書面で議決権を行使するには、定款の定めと董事全員の同意が必要で、株式を公開発行している会社には適用されません。"
+  },
+  "/ja/columns/taiwan-subsidiary-capital-increase-remittance-differs-approved-amount": {
+    "description": "投資額審定の送金書類は投資家名義でなければならず、共同投資家以外には送金を任せられないと、経済部側の質疑応答は説明しています。許可された出資は核定期限内に全部到着させる必要があり、実行しなかった部分は期限満了時に取り消されます。",
+    "title": "台湾子会社の増資送金が許可どおりにいかないとき：送金名義と審定"
+  },
+  "/ja/columns/taiwan-subsidiary-employee-dismissal": {
+    "description": "台湾子会社が従業員を解雇する際は、成績不良や非違行為、部門閉鎖などの事情が勞動基準法第11条または第12条の事由に当たるかを確認します。解雇予告、資遣費、資遣通報に加え、大量解僱の計画書と60日前という期限、合意で雇用を終える場合の書面も検討します。"
+  },
+  "/ja/columns/taiwan-subsidiary-shareholders-meeting-notice-missing-resolution-revocation": {
+    "title": "台湾の非公開発行会社で株主総会の招集通知を欠く場合の決議取消訴訟の期限"
+  },
+  "/ja/columns/taiwan-summons-defendant-witness-warrant-wanted-notice": {
+    "title": "台湾の検察署から呼出状が届いたら、被告と証人で違う不出頭の結果"
+  },
+  "/ja/columns/taiwan-supplement-health-food-advertising-rules-japanese-brands": {
+    "description": "台湾では食品の広告で病気の予防や改善をうたうと、食品安全衛生管理法第28条第2項違反として60万〜500万台湾ドルの罰鍰の対象です。「健康食品」と名乗れるのは許可を得た食品だけで、日本で届け出た機能性表示をそのまま訳して使えるとは限りません。"
+  },
+  "/ja/columns/taiwan-tainan-bail-company-asset-transaction-prior-report-order": {
+    "title": "台湾の保証金納付後も続く会社取引の事前報告、台南地院の個別命令"
+  },
+  "/ja/columns/taiwan-tax-audit-reexamination-appeal-deadlines": {
+    "title": "台湾の税務調査と追徴への不服申立て：復査30日・訴願30日・訴訟2か月"
+  },
+  "/ja/columns/taiwan-telemedicine-foreign-residents-prescription-nhi": {
+    "description": "台湾では、居留証（ARC）があっても遠隔診療のすべてが健保の給付対象になるわけではありません。特殊事情に当たるケアには十の類型があり、山地・離島や急迫時には別の規定があります。一部の類型では初診が認められず、処方の対象は病状が安定した再診患者に限られます。"
+  },
+  "/ja/columns/taiwan-temporary-antique-exhibition-reexport-application-timing": {
+    "description": "申請の日程は展示会の開幕日ではなく、文物を運び入れる日を基準にします。歴史・芸術・科学上の価値がある100年以上の文物を展示のため台湾へ運び入れ再び持ち出す場合、少なくとも1か月前に書類3部と計画書や清冊で事前申請し、返還にも同意書が要ります。",
+    "title": "台湾での展示後に持ち帰る文物、搬入の1か月前までに申請が必要な条件"
+  },
+  "/ja/columns/taiwan-tenant-early-lease-termination-notice-penalty": {
+    "description": "台湾の期間付き住宅賃貸は期間の満了で終わり、民法は期限前の終了を一般的な権利にしていません。応記載事項第14点で任意終了を「得」とした契約では少なくとも1か月前の通知が必要で、通知なしに終えた場合の違約金は家賃1か月分が上限です。"
+  },
+  "/ja/columns/taiwan-traffic-accident-compensation-items-japanese": {
+    "description": "台湾の交通事故で人がけがをしたり死亡したりした場合、相手の過失を問わず強制保険の給付を請求できます。ただし、被害者や請求権者が故意に、または犯罪行為中に事故を起こした場合は対象外です。受け取った給付は相手が支払う損害賠償額から差し引かれます。",
+    "title": "台湾の交通事故の賠償、強制保険の給付と民法で相手に請求する項目"
+  },
+  "/ja/columns/taiwan-traffic-accident-leaving-scene-hit-and-run": {
+    "description": "台湾では、動力付きの乗り物の運転者が事故で他人を負傷させて逃げると、法定刑は6か月以上5年以下の有期徒刑です。死亡・重傷の場合は1年以上7年以下です。事故に無過失なら刑は減軽または免除されます。自動車の運転者がこうした事故で逃げると、免許取消しの対象になります。",
+    "title": "台湾で車の運転者が人身事故の現場から逃げた場合の法定刑と免許取消し"
+  },
+  "/ja/columns/taiwan-traffic-accident-procedure": {
+    "description": "台湾で交通事故に遭ったら、まず安全を確保し、通報・届出と証拠の保全を行います。負傷または死亡が生じた事故の運転者は、直ちに救護措置を行い、警察に通報し、証拠を保全しなければなりません。請求期限、過失、示談の範囲も順に確かめます。",
+    "title": "台湾で交通事故に遭ったら：現場対応・過失・示談・損害賠償のQ&A"
+  },
+  "/ja/columns/taiwan-traffic-ticket-other-driver-notice": {
+    "description": "台湾で車を止めずに行う交通違反の取締りで所有者に通知書が届いた場合、違反の責任は別の運転者にあると考える所有者は、出頭期日より前に証拠とその人の証明書類を添えて処罰機関に届け出なければなりません。取締りの事実を争う意見陳述の期限は、通知書の受領から30日以内です。",
+    "title": "台湾の交通違反通知書が届いたら、実際の運転者を知らせる期限と書類"
+  },
+  "/ja/columns/taiwan-transfer-pricing-documentation-thresholds": {
+    "description": "関連者と取引する台湾子会社や支店は、原則として確定申告時に移転価格報告書を用意し、国税局から書面で求められたら1か月以内に提示します。一定の条件で他の文書も使えますが、日本の親会社と取引する子会社は、年間収入3億台湾元以上5億台湾元未満の会社向けの代替基準を使えません。"
+  },
+  "/ja/columns/taiwan-underwater-cultural-heritage-discovery-emergency-exception": {
+    "description": "海底の船の木材や陶片など水下文化資産の疑いがある物を台湾で見つけたら、正式認定を待たず影響を与える活動を直ちに停止し、現場の完全性を保ち文化部へ直ちに通報しなければなりません。残された位置や環境も対象で、先に見つけても通常の拾得物とは扱えません。",
+    "title": "台湾の海で水下文化資産の疑いがある船の部材を見つけたときの初動と通報先"
+  },
+  "/ja/columns/taiwan-union-agreement-collective-contract-individual-employment-effect": {
+    "description": "台湾子会社で労組との合意を給与に反映する際は、協約の適用対象と個別契約に残る有利な条件、組合側の承認を確認します。協約に別段の定めがなければ、締結後に組合に加入した人にも、協約関係人となった日から協約の労働条件が適用されます。"
+  },
+  "/ja/columns/taiwan-unpaid-invoice-debt-collection": {
+    "description": "台湾の取引先が請求書を払わないとき、日本側はまず契約の準拠法と管轄条項、次に消滅時効を確認します。存證信函、支払命令、仮差押え、台湾での訴訟、日本判決・仲裁判断の執行までの流れを、時効の起算点の把握とあわせて説明します。"
+  },
+  "/ja/columns/taiwan-unpaid-tax-exit-ban-responsible-person-liability": {
+    "description": "台湾子会社の滞納による代表者の出国制限には、金額のほかに保全措置に関する前提があります。税金と罰鍰の滞納額の基準は、確定後は200万台湾元以上、行政救済の終結前は300万台湾元以上です。確定滞納額が2,000万台湾元未満なら、頻繁な出国などの追加条件もあります。"
+  },
+  "/ja/columns/taiwan-unpaid-wages-insolvent-employer-payment-fund": {
+    "description": "台湾で使用者の廃業・清算・破産宣告があったとき、労働契約上の未払い賃金のうち六か月未満の部分は、第一順位の担保債権と同じ順位で債権額に応じて弁済されます。積欠工資墊償基金が立て替える賃金は、廃業などの前六か月の未払い分が対象で、使用者による基金の納付などの条件があります。"
+  },
+  "/ja/columns/taiwan-used-car-purchase-accident-flood-mileage-defect": {
+    "description": "台湾で買った中古車に瑕疵を見つけたら、原則として直ちに売主に通知します。解除権と代金減額請求権は、通知から6か月行使しないか、引渡しから5年を過ぎると消滅します。売主が瑕疵を故意に告げなかった場合は、通知義務も6か月の制限も適用されません。",
+    "title": "台湾の中古車で冠水・事故・走行距離改ざん：瑕疵担保と詐欺取消し"
+  },
+  "/ja/columns/taiwan-vat-foreign-digital-services-registration": {
+    "description": "台湾に固定の営業場所がない外国企業でも、台湾域内の個人に電子サービスを販売し、年間売上が60万台湾元（2025年4月7日以降。それまでは48万元）を超えると、税籍登記をして2か月ごとに5％の営業税を申告・納付しなければなりません。"
+  },
+  "/ja/columns/taiwan-visitor-commercial-activity-deportation-entry-ban": {
+    "description": "台湾での短期滞在中の仕事や宣伝活動が問題になると、帰国後の訪台にも影響します。不法就労と滞在期限超過の入国禁止は出国翌日から1年以上7年以下の枠で、その枠だけでは実際の年数は分かりません。退去前の意見陳述や訴願も取り上げます。"
+  },
+  "/ja/columns/taiwan-voluntary-resignation-severance": {
+    "description": "台湾では、労働者が雇用主の賃金不払いを理由に勞動基準法第14条に基づいて契約を終了した場合、資遣費を請求できます。同条が定める六つの事由のうち、第1号と第6号には契約終了を告げるための30日の期限があり、資遣費の支払期限とは別に数えます。"
+  },
+  "/ja/columns/taiwan-warning-account-frozen-japanese": {
+    "description": "台湾で裁判所・検察・司法警察が捜査のために口座を警示扱いにするよう通報すると、銀行はその口座の全取引を停止し、届いた送金を送金元へ戻します。解除には通報した機関からの通知か、2年の期限満了が必要です。本人が事情を説明する先は通報した機関です。",
+    "title": "台湾の銀行口座が警示帳戶になったとき、止める機関と解除の条件"
+  },
+  "/ja/columns/taiwan-wedding-photo-banquet-contract-cancellation-deposit": {
+    "description": "台湾の披露宴契約では、定金の上限は予定総額の20％です。消費者が解除すると、契約から宴会までの期間と通知の到達日で返還割合が変わります。天災など双方に責任のない事由で解除した場合は無利息で定金が戻ります。婚礼写真の契約には同じ返還割合表はありません。",
+    "title": "台湾で披露宴や婚礼写真をキャンセルすると、支払った定金はいくら戻る？"
+  },
+  "/ja/columns/taiwan-will-excludes-japanese-spouse-reserved-share": {
+    "description": "遺言で配偶者が外されても、台湾民法が適用される相続なら法定相続分の2分の1の特留分が残ります。遺贈による不足は第1225条で扣減でき、結婚・分居・営業の生前贈与を加え債務を除いた応継財産が基礎です。遺言が方式や証人要件を欠けば法定相続に戻ります。",
+    "title": "台湾民法が適用される相続で配偶者に残る特留分は法定相続分の半分"
+  },
+  "/ja/columns/taiwan-work-injury-treatment-period-dismissal-prohibited": {
+    "description": "業務上のけがの治療が台湾の労働基準法第59条の医療期間に当たる間、第13条で雇用主は原則として契約を終了できません。例外は天災・事変その他の不可抗力による事業継続不能と主管機関の承認に限られ、業務縮小や能力不足の通知だけでは該当しません。",
+    "title": "台湾で労災の通院中に解雇通知が届いたら、医療期間の解雇禁止と例外"
+  },
+  "/ja/columns/taiwan-work-permit-side-gig-other-employer": {
+    "description": "台湾の就労許可は申請した雇用主の仕事に結びついており、許可外の雇用主のために働くと許可は廃止され、法律に別段の定めがない限り、直ちに出国を命じられます。2023年の台北高等行政法院判決は、ライブ1回が申請日前3年の基準にかかるとして、新しい許可の取消しを維持しました。",
+    "title": "台湾の就労許可で別の雇用主の仕事を一度だけしたとき：取消しと出国命令"
+  },
+  "/ja/columns/taiwan-work-rules-labor-management-conference-30-employees-japanese-subsidiary": {
+    "description": "同一の使用者が雇う労働基準法の適用労働者が満30人に達すると、分支機構も含めて、工作規則を直ちに制定し、30日以内に核備を申請しなければなりません。核備の後は公告と各労働者への配布も必要です。労資会議は、人数にかかわらず開催しなければなりません。",
+    "title": "台湾の工作規則は満30人からで、労資会議は人数を問わずに必要"
+  },
+  "/ja/columns/taiwan-workplace-bullying-investigation-hearing-judgment": {
+    "title": "台湾の職場いじめ免職事件で問われた、処分発表の順序と本人の説明"
+  },
+  "/ja/columns/taiwan-workplace-sexual-harassment-employer-obligations": {
+    "description": "台湾の性別平等工作法と準則は、2024年3月8日から、セクハラの申告を受けた使用者に、地方の主管機関への通知と、申告の翌日から2か月以内の調査終結を義務づけています。相手が最高責任者の場合などは、社員が主管機関に直接申し立てられます。"
+  },
+  "/ja/columns/taiwanese-father-unmarried-child-acknowledgment-inheritance": {
+    "description": "結婚していない父母の子でも、生父の認領や養育があれば、台湾民法上、父の第1順位の相続人になります。父の死後も、生父と認めるに足りる事実があれば認領を求めて提訴できます。認領の効力は出生時にさかのぼりますが、第三者がすでに取得した権利には影響しません。",
+    "title": "婚姻関係にない父母から生まれた子は台湾人の父の遺産を相続できるか"
+  },
+  "/ja/columns/taiwanese-spouse-divorce-agreement-registration": {
+    "description": "台湾民法の協議離婚は、証人の署名と離婚登記まで済ませてはじめて効力が生じます。離婚に同意することと、個々の請求を放棄することは同じではありません。署名前に確認したい合意書の内容、証人、台湾の戸籍登録と日本側の手続きを整理します。",
+    "title": "台湾人配偶者との協議離婚：署名前に確認したい書面と登記の段取り"
+  },
+  "/ja/columns/taiwanese-spouse-divorce-cross-border-parenting": {
+    "description": "離婚に合意しても、子どもの海外転居まで決まったことにはなりません。子どもの居住地を誰が決められるか、既存の合意や裁判、日々の養育と台湾に残る親との交流、費用を整理します。日々の世話の計画を具体化しておくと、協議でも裁判所への説明でも役立ちます。",
+    "title": "台湾人配偶者と離婚後、子どもと日本で暮らす計画：住まい・面会・費用"
+  },
+  "/ja/columns/taiwanese-spouse-divorce-from-abroad": {
+    "description": "手続の進め方は、夫婦の間でどこまで合意できているかで変わります。日本在住者が台湾人配偶者との離婚を相談する際、合意の状況、相手の住所、既存の裁判、委任と本人の出席をどう整理するかを案内します。返事がなくても、送達の問題は残ります。",
+    "title": "日本在住で台湾人配偶者との離婚を考えるとき：最初の相談で整理すること"
+  },
+  "/ja/columns/taken-taiwan-police-station-first-24-hours-not-release": {
+    "description": "台湾では、検察官が裁判所に羈押（勾留に近い身柄拘束）を請求する期限は、拘提または逮捕から24時間です。通訳を待つ時間は最長6時間、弁護人の選任を申し出て待つ時間は最長4時間、計算から除かれます。釈放されるかどうかと、出国できるかどうかは別々に決まります。"
+  },
+  "/ja/columns/topics/company": {
+    "description": "台湾子会社の董事の解任、株主総会決議の取消し、増資のための送金など、会社設立・投資に関するコラムを掲載しています。台湾のECモールで販売する日本の事業者が台湾の倉庫に在庫を置く場合の登記や営業税、台湾子会社が中国の取引先と技術を共有する際の許可も扱います。",
+    "title": "台湾の会社設立・投資・子会社運営のコラム | 昊鼎国際法律事務所"
+  },
+  "/ja/columns/topics/criminal": {
+    "description": "知人に紹介した投資が詐欺だった場合、紹介料を受け取った人は責任を問われるのか。台湾の刑事訴訟のコラムには、身に覚えのない自分名義の携帯番号をめぐって詐欺幇助を疑われた場合や、取調べの通訳人が事件に関わる同僚だった場合を扱う記事もあります。",
+    "title": "台湾の刑事訴訟・捜査と責任のコラム一覧 | 昊鼎国際法律事務所"
+  },
+  "/ja/columns/topics/family": {
+    "description": "日台夫婦の法定財産制や離婚時の親権・養育費・面会交流、不動産名義と残余財産差額分配など、台湾の国際結婚・離婚に関するコラムをまとめています。同性婚の婚姻登記、出生届と国籍留保、認知請求、婚約破棄、国境を越える転居と家事法庭の論点も並んでいます。",
+    "title": "台湾の国際結婚・離婚コラム・親権と財産 | 昊鼎国際法律事務所"
+  },
+  "/ja/columns/topics/inheritance": {
+    "description": "台湾の遺言や特留分、相続の順位、外国人が台湾の不動産を相続する際の準拠法と登記を取り上げています。台湾の親が借金を残し、日本に住む子が相続を放棄する場合の３か月の期間と代表処の認証、日本で作った遺言が台湾のマンションや預金に及ぶかも扱います。",
+    "title": "台湾の相続コラム・遺言・特留分・遺産税 | 昊鼎国際法律事務所"
+  },
+  "/ja/columns/topics/labor": {
+    "description": "台湾で転勤を命じられた場合や、試用期間中に解雇を通知された場合を扱う労働・雇用のコラムです。通勤中のけがと職業災害保険、賃金請求の調停から執行までにかかる費用のほか、駐在手当や賞与を退職時の計算にどう組み入れるかも取り上げています。",
+    "title": "台湾の労働・雇用コラム・解雇・労災・賃金 | 昊鼎国際法律事務所"
+  },
+  "/ja/columns/topics/lawyer": {
+    "description": "海外から台湾の弁護士に仕事を頼む場合、依頼を決める前にどんな点を確認しておけばよいのか。台湾の法律実務を扱うコラムのうち、弁護士への依頼をテーマにした記事を掲載しています。ほかのテーマには、台湾での会社設立、訴訟、労務、家事などがあります。",
+    "title": "台湾の弁護士に依頼する・テーマ別コラム | 昊鼎国際法律事務所"
+  },
+  "/ja/columns/topics/litigation": {
+    "description": "台湾で仕組債が元本割れした場合や、証券会社が支払不能になった場合の請求を扱うコラムを掲載しています。賃貸物件の明渡し、リフォームの欠陥、隣人の騒音、顔写真の無断使用のほか、他人の犬にかまれたときに誰に損害賠償を求められるかも取り上げています。",
+    "title": "台湾の訴訟・紛争コラム・賃貸・金融・賠償 | 昊鼎国際法律事務所"
+  },
+  "/ja/columns/topics/other": {
+    "description": "台湾で電子たばこを使った場合はどんな処分を受けるのか、ドローンを飛ばすにはどんなときに登録が必要かを取り上げています。犬や猫を連れて台湾へ引っ越す際の輸入検疫、台湾国内線の航空券の払い戻し、山で遭難したときの救助費用も扱います。",
+    "title": "台湾のその他の法律情報・ドローンや検疫 | 昊鼎国際法律事務所"
+  },
+  "/ja/columns/topics/tax": {
+    "description": "日本に住みながら台北の部屋を貸す場合の所得税や、台湾にいる親が日本に住む子にお金や不動産を贈る場合の贈与税を扱います。台湾子会社の株式を売るときの証券取引税0.3％と、譲渡益に課税される二つの場合についてもコラムで取り上げています。",
+    "title": "台湾の税務コラム・所得税・配当・印花税 | 昊鼎国際法律事務所"
+  },
+  "/ja/columns/topics/visa": {
+    "description": "就職・留学・家族同居のビザ選びから、初めてのARC申請や更新・転職・再入国、就業ゴールドカード、帰化と日本国籍の扱いまで、台湾の在留手続に関するコラムが集まっています。技術者の就労許可や履約人員の区分、留学生アルバイト、入国制限も確認できます。",
+    "title": "台湾のビザ・在留コラム・ARCと就労許可 | 昊鼎国際法律事務所"
+  },
+  "/ja/columns/us-living-trust-will-taiwan-property": {
+    "description": "米国で作った遺言と撤回可能なリビング・トラストだけでは、台北のマンションの名義も台湾の預金も動きません。台湾の登記簿に受託者への移転登記と信託登記がなければ、マンションは亡くなった方の財産のままです。遺言の成立と効力は、作成した時の本国法で判断されます。"
+  },
+  "/ja/columns/withdraw-capital-taiwan-company": {
+    "description": "事業を終える台湾の会社でも、出資金は会社の口座に入った時点から会社財産になり、株主個人の財産ではありません。持分をすべて保有する株主や唯一の取締役でも、出資したという理由だけで預金や資産を自由に引き出すことはできません。",
+    "title": "台湾の会社が事業を終えるとき、資本金と会社財産をどう処理するか"
+  },
+  "/ja/contact": {
+    "description": "ビジネス・投資、メディア取材、採用など、用件に応じたメール窓口と、台北・台中・高雄・屏東の事務所所在地を案内しています。初回のお問い合わせには、機微情報を記載せず、案件の概要と連絡先のみをお送りください。弁護士が内容を確認し、進め方をご案内します。",
+    "title": "台湾法律相談のお問い合わせ・事務所所在地 | 昊鼎国際法律事務所"
+  },
+  "/ja/criminal-litigation": {
+    "description": "台湾での被害申告や証拠の保存から、取調べ、勾留、裁判、不服申立て、刑の執行までを扱います。偽ブランド品の税関差止め、出国制限中の外国人被告人の一時帰国、警察調書の訂正といった具体的な場面も、台湾の公的資料とともに取り上げます。",
+    "title": "台湾の刑事訴訟コラム・取調べと手続案内 | 昊鼎国際法律事務所"
+  },
+  "/ja/disclaimer": {
+    "description": "サイト上の記事・動画・解説は一般的な情報提供であり、個別案件の法律助言ではありません。閲覧やメール送信のみでは弁護士との委任関係は成立せず、案件確認と双方の確認を経て正式な法律サービスが始まります。外部リンクの扱いと結果の非保証も明記します。",
+    "title": "免責事項・一般情報と委任関係の成立条件 | 昊鼎国際法律事務所"
+  },
+  "/ja/faq": {
+    "description": "会社設立、労働、交通事故、離婚・親権、刑事手続など、台湾法務のよくある質問と回答です。外国投資による子会社設立の一般的な手順に加え、台湾法上の独立法人である子会社と外国会社の一部である支店で、債務を負う主体や資金の扱いがどう違うかも確認できます。",
+    "title": "台湾法務のよくある質問・会社設立や労働 | 昊鼎国際法律事務所"
+  },
+  "/ja/guides/taiwan-company-setup": {
+    "description": "社名予備審査から必要に応じた投資審議司の承認、準備口座・送金・資本金査定・登記までの5段階と、子会社・支店・代表者事務所の比較をまとめた台湾法人設立ガイドです。資本金や就業許可の要件、国・地域別の例外、費用・期間とよくある質問も参照できます。",
+    "title": "台湾法人設立・会社設立の手続きと費用案内 | 昊鼎国際法律事務所"
+  },
+  "/ja/korean-lawyer-in-taiwan": {
+    "title": "韓国語対応の台湾弁護士・会社設立と訴訟 | 昊鼎国際法律事務所"
+  },
+  "/ja/lawyers/wei-tseng": {
+    "description": "台湾弁護士の曾雋崴は、神戸大学と早稲田大学への交換留学を経験し、日本語能力試験（JLPT）N1を取得しています。パートナー弁護士として、日本企業の台湾進出に伴う会社設立や投資のほか、契約・労務、訴訟、商標・特許、ビザに関する案件を扱っています。",
+    "title": "曾雋崴台湾弁護士の経歴・対応言語・分野 | 昊鼎国際法律事務所"
+  },
+  "/ja/pricing": {
+    "description": "一般法律相談の目安は１時間につき3,000新台湾ドル、年間法律顧問の目安は年額50,000新台湾ドルです。台湾での会社設立費用は資本金や株主数、進出形態によって異なります。民事訴訟や刑事事件の費用は、相談後に案件の内容に応じて個別に見積もります。",
+    "title": "台湾法務の費用・料金表とご依頼までの流れ | 昊鼎国際法律事務所"
+  },
+  "/ja/privacy": {
+    "description": "お問い合わせや相談予約、サイト利用時に収集することのある情報と利用目的を定めています。メールやフォームで受け取る項目、保管期間と削除、委託先・国外での処理、Cookie、ご本人の権利、機微な案件資料や個人情報事故への対応も記載しています。",
+    "title": "プライバシーポリシー・個人情報の取扱い | 昊鼎国際法律事務所"
+  },
+  "/ja/semiconductor": {
+    "title": "台湾と取引する半導体企業向けの法務案内 | 昊鼎国際法律事務所"
+  },
+  "/ja/services": {
+    "description": "台湾での投資・会社設立、労働・雇用、民事訴訟、刑事・家事事件、知的財産・金融紛争まで、主要な台湾法務を日本語で案内します。必要に応じた投資申請や会社登記、解雇・資遣費の助言、契約紛争や損害賠償、解散・清算による資金回収にも対応しています。",
+    "title": "台湾法務の取扱業務・日本語対応分野一覧 | 昊鼎国際法律事務所"
+  },
+  "/ja/services/civil": {
+    "title": "台湾の民事訴訟・損害賠償と契約紛争対応 | 昊鼎国際法律事務所"
+  },
+  "/ja/services/criminal": {
+    "description": "台湾の警察・検察による捜査への対応、弁護人による接見、被疑者・被告人の弁護、被害者の代理や告訴手続を日本語で支援します。交通事故や外国人の就労などに伴う刑事・行政上のリスクについては、事実関係や証拠、適用法令、手続期限を確認します。",
+    "title": "台湾の刑事事件・刑事弁護と接見・告訴支援 | 昊鼎国際法律事務所"
+  },
+  "/ja/services/family": {
+    "description": "国際結婚に伴う離婚、未成年の子をめぐる取決め、夫婦財産、相続など台湾に関係する家事事件を、戸政手続や交渉、調停・訴訟まで日本語で支援します。適用法や国際裁判管轄、外国で成立した離婚の台湾での取扱い、必要書類を事案ごとに確認し、方針を検討します。",
+    "title": "台湾の家事事件・国際家族法務：離婚と相続 | 昊鼎国際法律事務所"
+  },
+  "/ja/services/investment": {
+    "title": "台湾投資・会社設立と子会社・支店登記支援 | 昊鼎国際法律事務所"
+  },
+  "/ja/services/ip": {
+    "description": "台湾の商標・特許・著作権の取得や管理、権利侵害への対応を日本語で支援します。台湾の商標権は登録によって発生し、原則として先願主義と属地主義が採用されています。金融商品や投資契約をめぐる民事紛争では、契約の内容や証拠を確認して対応方針を検討します。",
+    "title": "台湾の知的財産・金融紛争：商標・特許対応 | 昊鼎国際法律事務所"
+  },
+  "/ja/services/labor": {
+    "description": "台湾進出企業と労働者の双方を対象に、解雇、資遣費、賃金・労働時間、最低勤務期間をめぐる紛争について日本語で助言します。契約終了の理由に応じて予告の要否や資遣費の支給条件を確認し、社内対応や交渉、労使紛争の調停・訴訟を支援します。",
+    "title": "台湾の労働法・雇用紛争（解雇・資遣費） | 昊鼎国際法律事務所"
+  },
+  "/ja/taiwan-litigation-lawyer": {
+    "description": "台湾で契約代金の未払いや交通事故をめぐる紛争が起きたとき、日本企業や在台日本人が確認したい管轄、証拠、手続きを扱います。刑事事件や国際離婚、親権、相続の問題も取り上げ、外国人が関わる案件では翻訳にかかる時間も含めて送達や提出期限を確認します。"
+  },
+  "/ja/taiwan-semiconductor-supplier-legal": {
+    "description": "台湾の半導体工場や後工程を担う企業に材料・装置を納める日本企業が、取引先の条件に照らして現地法人の設立が必要かを検討する際の案内です。供給契約の品質保証、納期の遅れやリコール時の費用負担、装置を設置する技術者の滞在手続、代金回収を扱います。",
+    "title": "台湾の半導体材料・装置サプライヤー法務 | 昊鼎国際法律事務所"
+  },
+  "/ja/tax-accounting": {
+    "description": "台湾子会社・支店の法人税申告スケジュール、配当の源泉徴収、外国本社への支払い課税、移転価格文書、会計士監査の基準を台湾の法令と財政部公表資料に基づき整理しています。日本・韓国・米国・ベトナムの租税取決め・協定の扱いと資料確認日も記載します。",
+    "title": "台湾子会社・支店の税務と会計コラム一覧 | 昊鼎国際法律事務所"
+  },
+  "/ja/traffic-accidents": {
+    "description": "台湾の交通事故のあとに確認する警察の記録、治療費、保険、示談、損害賠償を扱います。追い越しの場面、事故が起きた国による手続の違い、日本・韓国・米国へ戻る予定がある場合の帰国日とその後の手続、タクシー乗車中のけがや物損事故も取り上げます。",
+    "title": "台湾の交通事故・事故直後の対応から損害賠償まで | 昊鼎国際法律事務所"
+  },
+  "/ja/videos": {
+    "description": "曾雋崴弁護士（台湾弁護士・パートナー弁護士）の公式プロフィール、個人サイト、YouTube、Naver Blogを一ページにまとめています。会社設立、投資の法務顧問、民事訴訟・損害賠償、商標・特許、ビザ・在留、家事・労働紛争の分野を案内します。",
+    "title": "曾雋崴弁護士メディア・公式プロフィール等 | 昊鼎国際法律事務所"
+  }
+}

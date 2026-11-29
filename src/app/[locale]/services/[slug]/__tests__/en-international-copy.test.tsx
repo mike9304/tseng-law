@@ -1,5 +1,6 @@
 import { renderToStaticMarkup } from 'react-dom/server';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { resolveSeoPageText } from '@/lib/seo-page-copy';
 
 import { getServiceArea } from '@/data/service-details';
 import { DEFAULT_BUILDER_SITE_ID } from '@/lib/builder/constants';
@@ -123,8 +124,12 @@ describe('English international service-detail copy', () => {
     });
     const html = renderToStaticMarkup(page);
 
-    expect(metadata.title).toBe(current!.title.en);
-    expect(metadata.description).toBe(summarize(current!.intro.en));
+    const expected = resolveSeoPageText('/en/services/investment', {
+      title: current!.title.en,
+      description: summarize(current!.intro.en),
+    });
+    expect(metadata.title).toEqual(expected.title);
+    expect(metadata.description).toBe(expected.description);
     expect(metadata.alternates?.canonical).toBe(`${SITE_URL}/en/services/investment`);
     expect(html).toContain(htmlText(current!.title.en));
     expect(html).toContain(current!.subtitle.en);
@@ -165,8 +170,12 @@ describe('English international service-detail copy', () => {
     });
     const html = renderToStaticMarkup(page);
 
-    expect(metadata.title).toBe(current!.title.en);
-    expect(metadata.description).toBe(summarize(custom.intro));
+    const expected = resolveSeoPageText('/en/services/investment', {
+      title: current!.title.en,
+      description: summarize(custom.intro),
+    });
+    expect(metadata.title).toEqual(expected.title);
+    expect(metadata.description).toBe(expected.description);
     expect(html).toContain(custom.subtitle);
     expect(html).toContain(custom.intro);
     for (const point of custom.keyPoints) {

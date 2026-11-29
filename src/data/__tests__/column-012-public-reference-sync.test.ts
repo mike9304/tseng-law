@@ -5,6 +5,7 @@ import { pathToFileURL } from 'node:url';
 
 import matter from 'gray-matter';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { resolveSeoPageText } from '@/lib/seo-page-copy';
 import { hreflangTagForPublicLocale } from '@/lib/public-guidance';
 
 import { insightsArchive } from '@/data/insights-archive';
@@ -403,7 +404,10 @@ describe('column 012 public reference synchronization', () => {
         params: Promise.resolve({ locale, slug }),
       });
 
-      expect(metadata.title, locale).toBe(expectedMetaTitles[locale]);
+      // A column may carry its own search-result title; otherwise the page title is used.
+      expect(metadata.title, locale).toEqual(
+        resolveSeoPageText(`/${locale}/columns/${slug}`, { title: expectedMetaTitles[locale], description: '' }).title,
+      );
       expect(metadata.alternates?.canonical, locale).toBe(
         `${siteUrl}/${locale}/columns/${slug}`,
       );

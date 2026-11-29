@@ -1,5 +1,6 @@
 import { renderToStaticMarkup } from 'react-dom/server';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { resolveSeoPageText } from '@/lib/seo-page-copy';
 
 import { attorneyProfiles } from '@/data/attorney-profiles';
 import LawyerProfilePage, { generateMetadata } from '../page';
@@ -83,8 +84,12 @@ describe('English lawyer profile screen copy', () => {
       .map((node) => node.mainEntity as Record<string, unknown> | undefined)
       .find((entity) => entity?.['@type'] === 'Person');
 
-    expect(metadata.title).toBe('Wei Tseng Taiwan Attorney Profile');
-    expect(metadata.description).toBe(profile.description);
+    const expected = resolveSeoPageText('/en/lawyers/wei-tseng', {
+      title: 'Wei Tseng Taiwan Attorney Profile',
+      description: profile.description,
+    });
+    expect(metadata.title).toEqual(expected.title);
+    expect(metadata.description).toBe(expected.description);
     expect(person).toMatchObject({
       name: 'Wei Tseng',
       description: profile.description,

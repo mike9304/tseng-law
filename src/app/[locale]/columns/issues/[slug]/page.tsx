@@ -23,6 +23,8 @@ import { guidanceContent } from '@/data/international-guidance-content';
 import { issueBoardCopy, issueBoardPath } from '@/data/issue-board';
 import type { SiteLocale } from '@/lib/locales';
 import { buildArticleJsonLd, buildBreadcrumbJsonLd, buildFaqJsonLd, buildSeoMetadata } from '@/lib/seo';
+import { landingKindForTopic, seaBusinessLinkFor, siteLandingLink, type GuideLink } from '@/lib/column-guide-links';
+import { withSeoPageCopy } from '@/lib/seo-page-copy';
 import styles from '../../[slug]/ColumnDetail.module.css';
 import zhStyles from '../../[slug]/ZhHantColumnDetail.module.css';
 import { appleDesignRootProps, isAppleDesignLocale } from '@/lib/apple-design-locales';
@@ -46,8 +48,6 @@ function isFolioIssueLocale(locale: IssueBoardLocale): locale is 'es' | 'fr' {
   return locale === 'es' || locale === 'fr';
 }
 
-type GuideLink = { href: string; label: string };
-
 function FolioIssueAttorney({ locale }: { locale: 'es' | 'fr' }) {
   const card = buildFolioAuthorityCard(locale);
   return (
@@ -63,7 +63,9 @@ function FolioIssueAttorney({ locale }: { locale: 'es' | 'fr' }) {
 /** Practice-area links chosen by topic (not category), per the issue-board advice. */
 function guideLinksFor(locale: IssueBoardLocale, post: ColumnPost): GuideLink[] {
   if (locale === 'vi') {
+    const business = seaBusinessLinkFor('vi', post);
     return [
+      ...(business ? [business] : []),
       { href: guidancePublicPath('vi', 'services'), label: guidanceContent.vi.nav.services },
       { href: guidancePublicPath('vi', 'lawyers'), label: guidanceContent.vi.nav.lawyers },
       { href: '/vi/columns', label: guidanceContent.vi.nav.columns },
@@ -76,14 +78,9 @@ function guideLinksFor(locale: IssueBoardLocale, post: ColumnPost): GuideLink[] 
       { href: `/${locale}/columns`, label: issueBoardCopy[locale].expertTab },
     ];
   }
-  const label = (ko: string, zh: string, en: string, ja: string) =>
-    locale === 'ko' ? ko : locale === 'zh-hant' ? zh : locale === 'ja' ? ja : en;
-  const lawyer = { href: `/${locale}/taiwan-lawyer`, label: label('대만 변호사', '台灣律師', 'Taiwan Lawyer', '台湾弁護士') };
-  const service = post.topic === 'litigation'
-    ? { href: `/${locale}/taiwan-litigation-lawyer`, label: label('대만 소송', '台灣訴訟', 'Taiwan Litigation', '台湾訴訟') }
-    : post.topic === 'company' || post.topic === 'tax'
-      ? { href: `/${locale}/taiwan-company-setup-lawyer`, label: label('대만 회사설립', '台灣公司設立', 'Taiwan Company Setup', '台湾会社設立') }
-      : null;
+  const lawyer = siteLandingLink(locale, 'lawyer');
+  const landing = landingKindForTopic(post.topic);
+  const service = landing ? siteLandingLink(locale, landing) : null;
   const expert = { href: `/${locale}/columns`, label: issueBoardCopy[locale].expertTab };
   return service ? [service, lawyer, expert] : [lawyer, expert];
 }
@@ -101,7 +98,7 @@ export async function generateMetadata(props: { params: Promise<{ locale: string
   if (!resolved) return {};
   const { locale, post } = resolved;
   // Written natively for one country: self-canonical, no hreflang cluster, no x-default.
-  return buildSeoMetadata({
+  return withSeoPageCopy(buildSeoMetadata({
     locale,
     title: post.seoTitle || post.title,
     description: post.summary,
@@ -111,7 +108,7 @@ export async function generateMetadata(props: { params: Promise<{ locale: string
     type: 'article',
     alternateLocales: [locale],
     xDefaultWithinCluster: true,
-  });
+  }), `/${locale}/columns/issues/${post.slug}`);
 }
 
 export default async function IssueColumnPage(props: { params: Promise<{ locale: string; slug: string }> }) {

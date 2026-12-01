@@ -751,6 +751,64 @@ export const WORLD_COLUMN_FILES_20261106: Readonly<Record<string, readonly strin
   ur: ['1150-taiwan-organ-removal-disability-insurance-diagnosis-timing.md'], // world-columns-20261106
 };
 
+/** Taiwan business columns Wave 2 across eight reader regions, published 2026-11-27. */
+export const GLOBAL_BIZ_W2_COLUMN_FILES_20261127: Readonly<Record<string, readonly string[]>> = {
+  'ar': [
+    '1536-middle-east-investors-taiwan-close-company-preferred-shares-transfer-restrictions.md',
+    '1537-middle-east-food-dates-halal-products-taiwan-import-registration-labeling-rules.md',
+    '1538-middle-east-subsidiary-taiwan-vat-corporate-tax-five-percent-surtax-fx-declaration.md',
+    '1539-middle-east-businesses-taiwan-commercial-lease-five-year-notarization-rent-withholding.md',
+    '1540-middle-east-companies-taiwan-trade-secrets-non-compete-software-ip-ownership.md',
+  ],
+  'en': [
+    '1511-us-hardware-iot-taiwan-bsmi-ncc-product-certification-import-rules.md',
+    '1512-us-brands-taiwan-resale-price-maintenance-map-vertical-restraints-fair-trade-act.md',
+    '1513-us-companies-taiwan-electronic-signatures-act-2024-corporate-seals.md',
+    '1514-us-medtech-taiwan-medical-device-registration-qms-tfda-rules.md',
+    '1515-us-exporters-taiwan-product-liability-importer-strict-liability-recalls.md',
+    '1521-singapore-subsidiaries-taiwan-work-rules-thirty-employees-labor-management-conference.md',
+    '1522-singapore-food-beverage-brands-taiwan-import-registration-labeling-health-food-rules.md',
+    '1523-singapore-brands-taiwan-influencer-endorsement-comparative-advertising-fair-trade-act.md',
+    '1524-singapore-owned-taiwan-subsidiary-company-act-22-1-beneficial-ownership-ctp-filing.md',
+    '1525-singapore-employers-taiwan-six-percent-labor-pension-foreign-professionals-rules.md',
+  ],
+  'ja': [
+    '1501-taiwan-bsmi-ncc-product-certification-japanese-electronics-iot-importers.md',
+    '1502-taiwan-electronic-signatures-act-2024-corporate-seals-japanese-subsidiaries.md',
+    '1503-japanese-sake-whisky-taiwan-alcohol-import-license-online-sales-ban.md',
+    '1504-taiwan-factory-registration-thresholds-zoning-japanese-manufacturers.md',
+    '1505-taiwan-influencer-endorsement-comparative-advertising-fair-trade-act-japanese-brands.md',
+  ],
+  'ko': [
+    '1506-taiwan-cross-border-ecommerce-seven-day-return-exceptions-korean-brands.md',
+    '1507-taiwan-work-rules-thirty-employees-labor-management-conference-korean-subsidiaries.md',
+    '1508-taiwan-bsmi-ncc-product-certification-korean-beauty-devices-electronics.md',
+    '1509-taiwan-product-liability-importer-strict-liability-recall-korean-exporters.md',
+    '1510-taiwan-influencer-kol-endorsement-false-advertising-fair-trade-act-korean-brands.md',
+  ],
+  'ms': [
+    '1516-malaysian-brands-taiwan-trademark-registration-opposition-customs-protection.md',
+    '1517-malaysian-businesses-taiwan-commercial-lease-five-year-notarization-rent-withholding.md',
+    '1518-malaysian-brands-franchising-taiwan-fair-trade-ten-day-disclosure-rules.md',
+    '1519-malaysian-subsidiary-taiwan-vat-uniform-invoices-corporate-tax-five-percent-surtax.md',
+    '1520-malaysian-exporters-taiwan-unpaid-invoices-payment-order-provisional-attachment.md',
+  ],
+  'vi': [
+    '1531-vietnamese-brands-taiwan-trademark-first-to-file-chinese-name-customs-protection.md',
+    '1532-vietnamese-businesses-taiwan-commercial-lease-five-year-notarization-rent-withholding.md',
+    '1533-vietnamese-subsidiary-taiwan-vat-uniform-invoices-corporate-tax-five-percent-surtax.md',
+    '1534-vietnamese-companies-enforcing-arbitral-awards-court-judgments-provisional-attachment-taiwan.md',
+    '1535-vietnamese-employers-taiwan-work-rules-labor-management-conference-six-percent-pension.md',
+  ],
+  'zh-hant': [
+    '1526-hong-kong-startups-taiwan-close-company-preferred-shares-transfer-restrictions.md',
+    '1527-hong-kong-brands-taiwan-trademark-first-to-file-chinese-name-customs-recordation.md',
+    '1528-hong-kong-food-supplements-taiwan-import-registration-labeling-health-food-rules.md',
+    '1529-hong-kong-employers-taiwan-work-rules-thirty-employees-labor-management-conference.md',
+    '1530-hong-kong-companies-taiwan-electronic-signatures-act-2024-corporate-seals.md',
+  ],
+};
+
 /** Taiwan business columns across eight reader regions, published 2026-11-24. */
 export const GLOBAL_BIZ_COLUMN_FILES_20261124: Readonly<Record<string, readonly string[]>> = {
   'ar': [
@@ -2167,6 +2225,7 @@ export const COUNTRY_COLUMN_FILES_20261030 = {
 function sameDayFilesOf(locale: string): readonly string[] {
   return [
     ...(WORLD_COLUMN_FILES_20261106[locale] ?? []),
+    ...(GLOBAL_BIZ_W2_COLUMN_FILES_20261127[locale] ?? []),
     ...(GLOBAL_BIZ_COLUMN_FILES_20261124[locale] ?? []),
     ...(COLUMN_FILES_20261124_NEON_SHELF_PARTIAL1[locale] ?? []),
     ...(COLUMN_FILES_20261124_NEON_PARTIAL2[locale] ?? []),
@@ -2358,6 +2417,7 @@ export function archiveLeadSlugsFor(locale: string): string[] {
 /** Locale is explicit because translated cases have a later publication date than their originals. */
 export function archiveLeadPublicationDate(slug: string, locale: string): string {
   if (Object.values(WORLD_COLUMN_FILES_20261106).flat().map(slugOf).includes(slug)) return '2026-11-06';
+  if (Object.values(GLOBAL_BIZ_W2_COLUMN_FILES_20261127).flat().map(slugOf).includes(slug)) return '2026-11-27';
   if (Object.values(GLOBAL_BIZ_COLUMN_FILES_20261124).flat().map(slugOf).includes(slug)) return '2026-11-24';
   if (Object.values(COLUMN_FILES_20261124_NEON_SHELF_PARTIAL1).flat().map(slugOf).includes(slug)) return '2026-11-24';
   if (Object.values(COLUMN_FILES_20261124_NEON_PARTIAL2).flat().map(slugOf).includes(slug)) return '2026-11-24';
@@ -2448,6 +2508,7 @@ export function allNativeFiles(locale: string): string[] {
 const EXPERTISE_SLUGS_20260930: ReadonlySet<string> = new Set(
   [
     ...Object.values(WORLD_COLUMN_FILES_20261106),
+    ...Object.values(GLOBAL_BIZ_W2_COLUMN_FILES_20261127),
     ...Object.values(GLOBAL_BIZ_COLUMN_FILES_20261124),
     ...Object.values(COLUMN_FILES_20261124_NEON_SHELF_PARTIAL1),
     ...Object.values(COLUMN_FILES_20261124_NEON_PARTIAL2),

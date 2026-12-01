@@ -973,6 +973,46 @@ const VERIFIED_PUBLICATION_DATES: Record<string, string> = {
   '1443': '2026-11-24',
   '1444': '2026-11-24',
   '1469': '2026-11-25',
+  '1501': '2026-11-27',
+  '1502': '2026-11-27',
+  '1503': '2026-11-27',
+  '1504': '2026-11-27',
+  '1505': '2026-11-27',
+  '1506': '2026-11-27',
+  '1507': '2026-11-27',
+  '1508': '2026-11-27',
+  '1509': '2026-11-27',
+  '1510': '2026-11-27',
+  '1511': '2026-11-27',
+  '1512': '2026-11-27',
+  '1513': '2026-11-27',
+  '1514': '2026-11-27',
+  '1515': '2026-11-27',
+  '1516': '2026-11-27',
+  '1517': '2026-11-27',
+  '1518': '2026-11-27',
+  '1519': '2026-11-27',
+  '1520': '2026-11-27',
+  '1521': '2026-11-27',
+  '1522': '2026-11-27',
+  '1523': '2026-11-27',
+  '1524': '2026-11-27',
+  '1525': '2026-11-27',
+  '1526': '2026-11-27',
+  '1527': '2026-11-27',
+  '1528': '2026-11-27',
+  '1529': '2026-11-27',
+  '1530': '2026-11-27',
+  '1531': '2026-11-27',
+  '1532': '2026-11-27',
+  '1533': '2026-11-27',
+  '1534': '2026-11-27',
+  '1535': '2026-11-27',
+  '1536': '2026-11-27',
+  '1537': '2026-11-27',
+  '1538': '2026-11-27',
+  '1539': '2026-11-27',
+  '1540': '2026-11-27',
 };
 
 /**
@@ -1033,6 +1073,7 @@ const REVIEWED_MAIN_COLUMN_SLUGS_20261106: Record<string, readonly string[]> = {
 function archiveLeadWithReviewedNov6(locale: string): string[] {
   const reviewedNov6 = REVIEWED_MAIN_COLUMN_SLUGS_20261106[locale] ?? [];
   const lead = archiveLeadSlugsFor(locale);
+  const d20261127 = lead.filter((slug) => archiveLeadPublicationDate(slug, locale) === '2026-11-27');
   const d20261125 = lead.filter((slug) => archiveLeadPublicationDate(slug, locale) === '2026-11-25');
   const d20261124 = lead.filter((slug) => archiveLeadPublicationDate(slug, locale) === '2026-11-24');
   const nov23 = lead.filter((slug) => archiveLeadPublicationDate(slug, locale) === '2026-11-23');
@@ -1041,9 +1082,9 @@ function archiveLeadWithReviewedNov6(locale: string): string[] {
   const nov11 = lead.filter((slug) => archiveLeadPublicationDate(slug, locale) === '2026-11-11');
   const nov10 = lead.filter((slug) => archiveLeadPublicationDate(slug, locale) === '2026-11-10');
   const rest = lead.filter(
-    (slug) => !d20261125.includes(slug) && !d20261124.includes(slug) && !nov23.includes(slug) && !nov18.includes(slug) && !nov17.includes(slug) && !nov11.includes(slug) && !nov10.includes(slug) && !reviewedNov6.includes(slug),
+    (slug) => !d20261127.includes(slug) && !d20261125.includes(slug) && !d20261124.includes(slug) && !nov23.includes(slug) && !nov18.includes(slug) && !nov17.includes(slug) && !nov11.includes(slug) && !nov10.includes(slug) && !reviewedNov6.includes(slug),
   );
-  return [...d20261125, ...d20261124, ...nov23, ...nov18, ...nov17, ...nov11, ...nov10, ...reviewedNov6, ...rest];
+  return [...d20261127, ...d20261125, ...d20261124, ...nov23, ...nov18, ...nov17, ...nov11, ...nov10, ...reviewedNov6, ...rest];
 }
 
 function expectedArchiveLeadPublicationDate(slug: string, locale: string): string {

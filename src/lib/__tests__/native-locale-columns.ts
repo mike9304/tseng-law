@@ -1338,6 +1338,43 @@ export const GEM_COLUMN_FILES_20261202_I1: Readonly<Record<string, readonly stri
   ],
 };
 
+/** Native-locale columns drafted with web Gemini (Neon), published 2026-12-02. */
+export const GEM_COLUMN_FILES_20261202_J1: Readonly<Record<string, readonly string[]>> = {
+  'en': [
+    '1847-taiwan-arc-expired-before-renewal-grace-period-fine-reentry-foreign-resident.md',
+  ],
+  'es': [
+    '1850-taiwan-spanish-exporter-unpaid-invoice-taiwanese-buyer-letter-of-credit-collection.md',
+    '1886-taiwan-spanish-company-distributor-agreement-exclusive-territory-termination.md',
+  ],
+  'fr': [
+    '1858-taiwan-french-brand-distributor-trademark-license-termination-stock-return.md',
+  ],
+  'ko': [
+    '1848-taiwan-visitation-rights-enforcement-child-refuses-after-divorce-korean-parent.md',
+    '1871-taiwan-roommate-dispute-co-tenant-leaves-lease-joint-liability-rent-shortfall.md',
+  ],
+  'th': [
+    '1857-taiwan-thai-worker-rent-room-eviction-notice-landlord-sudden-termination-rights.md',
+  ],
+  'vi': [
+    '1842-taiwan-traffic-accident-vietnamese-worker-company-motorcycle-employer-liability.md',
+    '1870-taiwan-vietnamese-spouse-citizenship-naturalization-arc-permanent-residence-steps.md',
+    '1875-taiwan-vietnamese-worker-employer-terminate-contract-early-return-home-airfare-severance.md',
+    '1876-taiwan-vietnamese-worker-runaway-report-employer-wrongly-reported-arc-revoked-appeal.md',
+    '1883-taiwan-vietnamese-online-scam-victim-chat-group-investment-police-report-evidence-save.md',
+  ],
+  'zh-hant': [
+    '1853-taiwan-fraud-account-lending-cashier-account-criminal-liability-foreigners-warning.md',
+    '1855-taiwan-foreign-spouse-citizenship-naturalization-requirements-language-income.md',
+    '1856-taiwan-custody-modification-change-of-circumstances-court-review-after-divorce.md',
+    '1860-taiwan-company-name-reservation-rejection-similar-name-foreign-founder.md',
+    '1863-taiwan-alien-residence-certificate-cancel-employer-reporting-workers-arc-cancellation.md',
+    '1867-taiwan-foreign-investor-approval-change-registration-chairman-representative.md',
+    '1868-taiwan-minor-offense-theft-return-property-settlement-prosecutor-deferred-prosecution.md',
+  ],
+};
+
 /** Market columns for Hong Kong (zh-hant), Singapore (en), Malaysia (ms) and Vietnam (vi) readers published 2026-11-23 (cols-1123-asia: Hong Kong residents' settlement, Hong Kong companies and mainland-capital review, Hong Kong judgments and awards; the 2027 Taiwan-Singapore tax agreement, short contract-performance trips, assigned employees' salary tax; Malaysian graduates' points-based work permits, Malaysian-Taiwanese marriage registration, fraud cash-collector arrests; Vietnamese spouses' naturalization, absconded migrant workers' voluntary surrender, underground remittance). */
 export const ASIA_MARKET_COLUMN_FILES_20261123: Readonly<Record<string, readonly string[]>> = {
   'en': [
@@ -2694,6 +2731,7 @@ function sameDayFilesOf(locale: string): readonly string[] {
     ...(GEM_COLUMN_FILES_20261202_G1[locale] ?? []),
     ...(GEM_COLUMN_FILES_20261202_H1[locale] ?? []),
     ...(GEM_COLUMN_FILES_20261202_I1[locale] ?? []),
+    ...(GEM_COLUMN_FILES_20261202_J1[locale] ?? []),
     ...(ASIA_MARKET_COLUMN_FILES_20261123[locale] ?? []),
     ...(COLS_EXPANSION_FILES_20261123[locale] ?? []),
     ...(COLS_EXPANSION_FILES_20261118[locale] ?? []),
@@ -2916,6 +2954,7 @@ export function archiveLeadPublicationDate(slug: string, locale: string): string
   if (Object.values(GEM_COLUMN_FILES_20261202_G1).flat().map(slugOf).includes(slug)) return '2026-12-02';
   if (Object.values(GEM_COLUMN_FILES_20261202_H1).flat().map(slugOf).includes(slug)) return '2026-12-02';
   if (Object.values(GEM_COLUMN_FILES_20261202_I1).flat().map(slugOf).includes(slug)) return '2026-12-02';
+  if (Object.values(GEM_COLUMN_FILES_20261202_J1).flat().map(slugOf).includes(slug)) return '2026-12-02';
   if (Object.values(ASIA_MARKET_COLUMN_FILES_20261123).flat().map(slugOf).includes(slug)) return '2026-11-23';
   if (Object.values(COLS_EXPANSION_FILES_20261123).flat().map(slugOf).includes(slug)) return '2026-11-23';
   if (Object.values(COLS_EXPANSION_FILES_20261118).flat().map(slugOf).includes(slug)) return '2026-11-18';
@@ -3037,6 +3076,7 @@ const EXPERTISE_SLUGS_20260930: ReadonlySet<string> = new Set(
     ...Object.values(GEM_COLUMN_FILES_20261202_G1),
     ...Object.values(GEM_COLUMN_FILES_20261202_H1),
     ...Object.values(GEM_COLUMN_FILES_20261202_I1),
+    ...Object.values(GEM_COLUMN_FILES_20261202_J1),
     ...Object.values(ASIA_MARKET_COLUMN_FILES_20261123),
     ...Object.values(COLS_EXPANSION_FILES_20261123),
     ...Object.values(COLS_EXPANSION_FILES_20261118),

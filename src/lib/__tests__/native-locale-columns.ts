@@ -1306,6 +1306,38 @@ export const GEM_COLUMN_FILES_20261202_H1: Readonly<Record<string, readonly stri
   ],
 };
 
+/** Native-locale columns drafted with web Gemini (Neon), published 2026-12-02. */
+export const GEM_COLUMN_FILES_20261202_I1: Readonly<Record<string, readonly string[]>> = {
+  'en': [
+    '1812-taiwan-foreign-investor-approval-threshold-inward-investment-restricted-sectors.md',
+    '1817-taiwan-visa-exemption-90-days-us-citizen-business-activity-allowed-prohibited.md',
+    '1837-taiwan-permanent-residency-vs-naturalization-us-citizen-rights-and-tradeoffs.md',
+  ],
+  'es': [
+    '1839-taiwan-spanish-heir-inheritance-taiwan-bank-account-foreign-heirs-process-documents.md',
+    '1840-taiwan-latin-american-tenant-short-term-rental-airbnb-minshuku-legal-registration-landlord.md',
+  ],
+  'fr': [
+    '1834-taiwan-french-resident-crypto-gains-tax-reporting-income-classification-taiwan.md',
+  ],
+  'ko': [
+    '1816-taiwan-subsidiary-expat-salary-expense-recognition-withholding-korean-parent-borne-cost.md',
+  ],
+  'vi': [
+    '1813-taiwan-vietnamese-worker-crypto-investment-scam-recover-funds-police-report-bank.md',
+    '1820-taiwan-vietnamese-renter-room-deposit-landlord-electricity-bill-overcharge-complain.md',
+    '1829-taiwan-vietnamese-spouse-inheritance-taiwanese-husband-death-property-rights-residence.md',
+    '1831-taiwan-vietnamese-worker-loan-sharking-interest-rate-cap-illegal-usury-recover.md',
+  ],
+  'zh-hant': [
+    '1808-taiwan-notarized-lease-compulsory-enforcement-landlord-tenant-eviction-simplified.md',
+    '1809-taiwan-subcontract-payment-delay-contractor-owner-direct-claim-construction-contract.md',
+    '1822-taiwan-traffic-accident-negligent-injury-criminal-complaint-probation-deferred-prosecution.md',
+    '1826-taiwan-employer-forced-resignation-voluntary-resignation-form-signed-revoke.md',
+    '1832-taiwan-traffic-accident-loss-of-earning-capacity-claim-future-income-calculation.md',
+  ],
+};
+
 /** Market columns for Hong Kong (zh-hant), Singapore (en), Malaysia (ms) and Vietnam (vi) readers published 2026-11-23 (cols-1123-asia: Hong Kong residents' settlement, Hong Kong companies and mainland-capital review, Hong Kong judgments and awards; the 2027 Taiwan-Singapore tax agreement, short contract-performance trips, assigned employees' salary tax; Malaysian graduates' points-based work permits, Malaysian-Taiwanese marriage registration, fraud cash-collector arrests; Vietnamese spouses' naturalization, absconded migrant workers' voluntary surrender, underground remittance). */
 export const ASIA_MARKET_COLUMN_FILES_20261123: Readonly<Record<string, readonly string[]>> = {
   'en': [
@@ -2661,6 +2693,7 @@ function sameDayFilesOf(locale: string): readonly string[] {
     ...(GEM_COLUMN_FILES_20261202_F1[locale] ?? []),
     ...(GEM_COLUMN_FILES_20261202_G1[locale] ?? []),
     ...(GEM_COLUMN_FILES_20261202_H1[locale] ?? []),
+    ...(GEM_COLUMN_FILES_20261202_I1[locale] ?? []),
     ...(ASIA_MARKET_COLUMN_FILES_20261123[locale] ?? []),
     ...(COLS_EXPANSION_FILES_20261123[locale] ?? []),
     ...(COLS_EXPANSION_FILES_20261118[locale] ?? []),
@@ -2882,6 +2915,7 @@ export function archiveLeadPublicationDate(slug: string, locale: string): string
   if (Object.values(GEM_COLUMN_FILES_20261202_F1).flat().map(slugOf).includes(slug)) return '2026-12-02';
   if (Object.values(GEM_COLUMN_FILES_20261202_G1).flat().map(slugOf).includes(slug)) return '2026-12-02';
   if (Object.values(GEM_COLUMN_FILES_20261202_H1).flat().map(slugOf).includes(slug)) return '2026-12-02';
+  if (Object.values(GEM_COLUMN_FILES_20261202_I1).flat().map(slugOf).includes(slug)) return '2026-12-02';
   if (Object.values(ASIA_MARKET_COLUMN_FILES_20261123).flat().map(slugOf).includes(slug)) return '2026-11-23';
   if (Object.values(COLS_EXPANSION_FILES_20261123).flat().map(slugOf).includes(slug)) return '2026-11-23';
   if (Object.values(COLS_EXPANSION_FILES_20261118).flat().map(slugOf).includes(slug)) return '2026-11-18';
@@ -3002,6 +3036,7 @@ const EXPERTISE_SLUGS_20260930: ReadonlySet<string> = new Set(
     ...Object.values(GEM_COLUMN_FILES_20261202_F1),
     ...Object.values(GEM_COLUMN_FILES_20261202_G1),
     ...Object.values(GEM_COLUMN_FILES_20261202_H1),
+    ...Object.values(GEM_COLUMN_FILES_20261202_I1),
     ...Object.values(ASIA_MARKET_COLUMN_FILES_20261123),
     ...Object.values(COLS_EXPANSION_FILES_20261123),
     ...Object.values(COLS_EXPANSION_FILES_20261118),

@@ -914,6 +914,48 @@ export const GEM_COLUMN_FILES_20261202: Readonly<Record<string, readonly string[
   ],
 };
 
+/** Native-locale columns drafted with web Gemini (Neon), published 2026-12-02. */
+export const GEM_COLUMN_FILES_20261202_D: Readonly<Record<string, readonly string[]>> = {
+  'en': [
+    '1603-taiwan-pedestrian-hit-by-car-crosswalk-fault-claim-evidence-foreign-visitor.md',
+    '1606-taiwan-foreign-individual-brokerage-account-securities-transaction-tax-capital-gains.md',
+    '1610-taiwan-deceased-parent-bank-account-access-inheritance-tax-clearance-foreign-heirs.md',
+    '1614-taiwan-employer-transfers-job-duties-or-location-five-principles-refuse-resignation-severance.md',
+  ],
+  'ja': [
+    '1602-taiwan-traffic-accident-apology-at-scene-admission-of-fault-police-report.md',
+    '1604-taiwan-subsidiary-representative-change-registration-seal-filing-japanese-parent.md',
+    '1609-taiwan-foreign-heir-inherits-taiwan-land-restrictions-disposal-japanese.md',
+  ],
+  'ko': [
+    '1600-taiwan-traffic-accident-settlement-signed-then-sequelae-additional-claim.md',
+    '1605-taiwan-verbal-order-no-written-contract-line-messages-payment-claim.md',
+    '1608-taiwan-crypto-exchange-account-frozen-suspicious-transaction-aml-response.md',
+    '1612-taiwan-criminal-complaint-six-month-deadline-from-knowing-offender-foreigner-victim.md',
+    '1620-taiwan-foreign-individual-sole-proprietorship-vs-limited-company-choice.md',
+    '1621-taiwan-futures-trading-tax-individual-index-futures-transaction-tax-loss-offset.md',
+    '1624-taiwan-corporate-income-tax-loss-carryforward-ten-years-conditions-korean-subsidiary.md',
+    '1625-taiwan-arc-extension-denied-reasons-appeal-window-korean-resident.md',
+    '1627-taiwan-custody-parental-authority-after-divorce-korean-parent-visitation-travel-abroad.md',
+    '1628-taiwan-holographic-will-requirements-handwritten-date-signature-korean-heir-validity.md',
+    '1629-taiwan-landlord-sells-house-during-lease-tenant-rights-sale-does-not-break-lease.md',
+    '1630-taiwan-payment-order-procedure-debtor-objection-twenty-days-korean-creditor.md',
+    '1631-taiwan-traffic-accident-police-report-record-request-korean-victim-documents.md',
+    '1633-taiwan-semiconductor-supplier-nda-trade-secret-korean-engineer-job-change-competitor.md',
+    '1636-taiwan-pet-import-quarantine-microchip-rabies-korean-owner-moving-dog.md',
+  ],
+  'vi': [
+    '1601-taiwan-traffic-accident-solatium-pain-and-suffering-amount-evidence.md',
+    '1611-taiwan-lost-or-stolen-arc-report-reissue-before-exit.md',
+    '1616-taiwan-rental-deposit-return-two-month-cap-landlord-refuses-deductions-vietnamese-tenant.md',
+  ],
+  'zh-hant': [
+    '1607-taiwan-resident-foreigner-dividend-income-combined-vs-separate-taxation.md',
+    '1615-taiwan-line-threat-messages-screenshot-evidence-intimidation-complaint.md',
+    '1619-taiwan-insurance-claim-two-year-limitation-notice-delay-denial.md',
+  ],
+};
+
 /** Market columns for Hong Kong (zh-hant), Singapore (en), Malaysia (ms) and Vietnam (vi) readers published 2026-11-23 (cols-1123-asia: Hong Kong residents' settlement, Hong Kong companies and mainland-capital review, Hong Kong judgments and awards; the 2027 Taiwan-Singapore tax agreement, short contract-performance trips, assigned employees' salary tax; Malaysian graduates' points-based work permits, Malaysian-Taiwanese marriage registration, fraud cash-collector arrests; Vietnamese spouses' naturalization, absconded migrant workers' voluntary surrender, underground remittance). */
 export const ASIA_MARKET_COLUMN_FILES_20261123: Readonly<Record<string, readonly string[]>> = {
   'en': [
@@ -2241,6 +2283,7 @@ function sameDayFilesOf(locale: string): readonly string[] {
     ...(NEON_BULK_COLUMN_FILES_20261125_B1_1125074127[locale] ?? []),
     ...(NEON_M_COLUMN_FILES_20261125_B2_1125080630[locale] ?? []),
     ...(GEM_COLUMN_FILES_20261202[locale] ?? []),
+    ...(GEM_COLUMN_FILES_20261202_D[locale] ?? []),
     ...(ASIA_MARKET_COLUMN_FILES_20261123[locale] ?? []),
     ...(COLS_EXPANSION_FILES_20261123[locale] ?? []),
     ...(COLS_EXPANSION_FILES_20261118[locale] ?? []),
@@ -2434,6 +2477,7 @@ export function archiveLeadPublicationDate(slug: string, locale: string): string
   if (Object.values(NEON_BULK_COLUMN_FILES_20261125_B1_1125074127).flat().map(slugOf).includes(slug)) return '2026-11-25';
   if (Object.values(NEON_M_COLUMN_FILES_20261125_B2_1125080630).flat().map(slugOf).includes(slug)) return '2026-11-25';
   if (Object.values(GEM_COLUMN_FILES_20261202).flat().map(slugOf).includes(slug)) return '2026-12-02';
+  if (Object.values(GEM_COLUMN_FILES_20261202_D).flat().map(slugOf).includes(slug)) return '2026-12-02';
   if (Object.values(ASIA_MARKET_COLUMN_FILES_20261123).flat().map(slugOf).includes(slug)) return '2026-11-23';
   if (Object.values(COLS_EXPANSION_FILES_20261123).flat().map(slugOf).includes(slug)) return '2026-11-23';
   if (Object.values(COLS_EXPANSION_FILES_20261118).flat().map(slugOf).includes(slug)) return '2026-11-18';
@@ -2526,6 +2570,7 @@ const EXPERTISE_SLUGS_20260930: ReadonlySet<string> = new Set(
     ...Object.values(NEON_BULK_COLUMN_FILES_20261125_B1_1125074127),
     ...Object.values(NEON_M_COLUMN_FILES_20261125_B2_1125080630),
     ...Object.values(GEM_COLUMN_FILES_20261202),
+    ...Object.values(GEM_COLUMN_FILES_20261202_D),
     ...Object.values(ASIA_MARKET_COLUMN_FILES_20261123),
     ...Object.values(COLS_EXPANSION_FILES_20261123),
     ...Object.values(COLS_EXPANSION_FILES_20261118),

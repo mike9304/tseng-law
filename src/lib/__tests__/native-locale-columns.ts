@@ -1217,6 +1217,22 @@ export const GEM_COLUMN_FILES_20261202_B1: Readonly<Record<string, readonly stri
   ],
 };
 
+/** Native-locale columns drafted with web Gemini (Neon), published 2026-12-02. */
+export const GEM_COLUMN_FILES_20261202_C1: Readonly<Record<string, readonly string[]>> = {
+  'en': [
+    '1767-taiwan-traffic-accident-foreigner-driving-license-foreign-international-permit-validity-crash.md',
+  ],
+  'es': [
+    '1770-taiwan-latin-american-visitor-hospital-emergency-nhi-not-covered-bill-payment-rights.md',
+  ],
+  'vi': [
+    '1768-taiwan-vietnamese-brand-trademark-registration-taiwan-first-to-file-enforcement.md',
+  ],
+  'zh-hant': [
+    '1769-taiwan-supplier-qualification-audit-esg-compliance-clause-vendor-termination-risk.md',
+  ],
+};
+
 /** Market columns for Hong Kong (zh-hant), Singapore (en), Malaysia (ms) and Vietnam (vi) readers published 2026-11-23 (cols-1123-asia: Hong Kong residents' settlement, Hong Kong companies and mainland-capital review, Hong Kong judgments and awards; the 2027 Taiwan-Singapore tax agreement, short contract-performance trips, assigned employees' salary tax; Malaysian graduates' points-based work permits, Malaysian-Taiwanese marriage registration, fraud cash-collector arrests; Vietnamese spouses' naturalization, absconded migrant workers' voluntary surrender, underground remittance). */
 export const ASIA_MARKET_COLUMN_FILES_20261123: Readonly<Record<string, readonly string[]>> = {
   'en': [
@@ -2566,6 +2582,7 @@ function sameDayFilesOf(locale: string): readonly string[] {
     ...(GEM_COLUMN_FILES_20261202_Z[locale] ?? []),
     ...(GEM_COLUMN_FILES_20261202_A1[locale] ?? []),
     ...(GEM_COLUMN_FILES_20261202_B1[locale] ?? []),
+    ...(GEM_COLUMN_FILES_20261202_C1[locale] ?? []),
     ...(ASIA_MARKET_COLUMN_FILES_20261123[locale] ?? []),
     ...(COLS_EXPANSION_FILES_20261123[locale] ?? []),
     ...(COLS_EXPANSION_FILES_20261118[locale] ?? []),
@@ -2781,6 +2798,7 @@ export function archiveLeadPublicationDate(slug: string, locale: string): string
   if (Object.values(GEM_COLUMN_FILES_20261202_Z).flat().map(slugOf).includes(slug)) return '2026-12-02';
   if (Object.values(GEM_COLUMN_FILES_20261202_A1).flat().map(slugOf).includes(slug)) return '2026-12-02';
   if (Object.values(GEM_COLUMN_FILES_20261202_B1).flat().map(slugOf).includes(slug)) return '2026-12-02';
+  if (Object.values(GEM_COLUMN_FILES_20261202_C1).flat().map(slugOf).includes(slug)) return '2026-12-02';
   if (Object.values(ASIA_MARKET_COLUMN_FILES_20261123).flat().map(slugOf).includes(slug)) return '2026-11-23';
   if (Object.values(COLS_EXPANSION_FILES_20261123).flat().map(slugOf).includes(slug)) return '2026-11-23';
   if (Object.values(COLS_EXPANSION_FILES_20261118).flat().map(slugOf).includes(slug)) return '2026-11-18';
@@ -2895,6 +2913,7 @@ const EXPERTISE_SLUGS_20260930: ReadonlySet<string> = new Set(
     ...Object.values(GEM_COLUMN_FILES_20261202_Z),
     ...Object.values(GEM_COLUMN_FILES_20261202_A1),
     ...Object.values(GEM_COLUMN_FILES_20261202_B1),
+    ...Object.values(GEM_COLUMN_FILES_20261202_C1),
     ...Object.values(ASIA_MARKET_COLUMN_FILES_20261123),
     ...Object.values(COLS_EXPANSION_FILES_20261123),
     ...Object.values(COLS_EXPANSION_FILES_20261118),

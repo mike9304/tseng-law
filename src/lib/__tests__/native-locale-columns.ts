@@ -956,6 +956,18 @@ export const GEM_COLUMN_FILES_20261202_D: Readonly<Record<string, readonly strin
   ],
 };
 
+/** Native-locale columns drafted with web Gemini (Neon), published 2026-12-02. */
+export const GEM_COLUMN_FILES_20261202_F: Readonly<Record<string, readonly string[]>> = {
+  'ko': [
+    '1637-taiwan-company-capital-reduction-creditor-notice-procedure-korean-parent.md',
+    '1642-taiwan-gold-card-employment-spouse-children-dependent-residence-rules-korean.md',
+    '1643-taiwan-foreign-professional-salary-income-tax-return-spouse-dependents-deduction.md',
+    '1644-taiwan-alimony-property-division-after-divorce-marital-property-korean-spouse-claim.md',
+    '1648-taiwan-traffic-accident-fault-ratio-expert-committee-review-appeal-korean-driver.md',
+    '1650-taiwan-semiconductor-equipment-supply-contract-delay-penalty-acceptance-test-korean.md',
+  ],
+};
+
 /** Market columns for Hong Kong (zh-hant), Singapore (en), Malaysia (ms) and Vietnam (vi) readers published 2026-11-23 (cols-1123-asia: Hong Kong residents' settlement, Hong Kong companies and mainland-capital review, Hong Kong judgments and awards; the 2027 Taiwan-Singapore tax agreement, short contract-performance trips, assigned employees' salary tax; Malaysian graduates' points-based work permits, Malaysian-Taiwanese marriage registration, fraud cash-collector arrests; Vietnamese spouses' naturalization, absconded migrant workers' voluntary surrender, underground remittance). */
 export const ASIA_MARKET_COLUMN_FILES_20261123: Readonly<Record<string, readonly string[]>> = {
   'en': [
@@ -2284,6 +2296,7 @@ function sameDayFilesOf(locale: string): readonly string[] {
     ...(NEON_M_COLUMN_FILES_20261125_B2_1125080630[locale] ?? []),
     ...(GEM_COLUMN_FILES_20261202[locale] ?? []),
     ...(GEM_COLUMN_FILES_20261202_D[locale] ?? []),
+    ...(GEM_COLUMN_FILES_20261202_F[locale] ?? []),
     ...(ASIA_MARKET_COLUMN_FILES_20261123[locale] ?? []),
     ...(COLS_EXPANSION_FILES_20261123[locale] ?? []),
     ...(COLS_EXPANSION_FILES_20261118[locale] ?? []),
@@ -2478,6 +2491,7 @@ export function archiveLeadPublicationDate(slug: string, locale: string): string
   if (Object.values(NEON_M_COLUMN_FILES_20261125_B2_1125080630).flat().map(slugOf).includes(slug)) return '2026-11-25';
   if (Object.values(GEM_COLUMN_FILES_20261202).flat().map(slugOf).includes(slug)) return '2026-12-02';
   if (Object.values(GEM_COLUMN_FILES_20261202_D).flat().map(slugOf).includes(slug)) return '2026-12-02';
+  if (Object.values(GEM_COLUMN_FILES_20261202_F).flat().map(slugOf).includes(slug)) return '2026-12-02';
   if (Object.values(ASIA_MARKET_COLUMN_FILES_20261123).flat().map(slugOf).includes(slug)) return '2026-11-23';
   if (Object.values(COLS_EXPANSION_FILES_20261123).flat().map(slugOf).includes(slug)) return '2026-11-23';
   if (Object.values(COLS_EXPANSION_FILES_20261118).flat().map(slugOf).includes(slug)) return '2026-11-18';
@@ -2571,6 +2585,7 @@ const EXPERTISE_SLUGS_20260930: ReadonlySet<string> = new Set(
     ...Object.values(NEON_M_COLUMN_FILES_20261125_B2_1125080630),
     ...Object.values(GEM_COLUMN_FILES_20261202),
     ...Object.values(GEM_COLUMN_FILES_20261202_D),
+    ...Object.values(GEM_COLUMN_FILES_20261202_F),
     ...Object.values(ASIA_MARKET_COLUMN_FILES_20261123),
     ...Object.values(COLS_EXPANSION_FILES_20261123),
     ...Object.values(COLS_EXPANSION_FILES_20261118),
